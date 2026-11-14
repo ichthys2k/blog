@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emoji Clicker - Idle Game</title>
+    <link rel="icon" type="image/png" href="./assets/favicon-UgYIWsgx.ico" sizes="any">
+    <link rel="icon" type="image/png" href="./assets/icon-192-CWTh4ia3.png" sizes="192x192">
+    <link rel="apple-touch-icon" href="./assets/apple-touch-icon-DHU7oqQO.png">
+    <link rel="manifest" href="./assets/site-Vuk8gSwf.webmanifest">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700;900&display=swap" rel="stylesheet">
+    <!-- Firebase -->
+    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-analytics-compat.js"></script>
+  <script type="module" crossorigin src="./assets/index-DtwsaTUD.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DnlbQjPH.css">
+</head>
+
+<body>
+    <div id="app">
+        <div id="crt-overlay" class="crt-overlay hidden"></div>
+        <div id="notification-container"></div>
+        <div id="tooltip-container" class="tooltip hidden"></div>
+        <div class="particles-container"></div>
+
+        <!-- Mobile Navigation Dots -->
+        <div id="mobile-nav-dots" class="mobile-nav-dots hidden">
+            <div class="nav-dot active" data-target="left-column"></div>
+            <div class="nav-dot" data-target="middle-column"></div>
+            <div class="nav-dot" data-target="right-column"></div>
+        </div>
+
+        <!-- Mobile Header Removed -->
+
+        <!-- Top Navigation Bar -->
+        <header id="top-bar">
+            <div class="header-left-group" style="display: flex; align-items: center; gap: 1rem;">
+                <div class="logo-area">Emoji Clicker <sup>v3.5.0</sup></div>
+
+                <!-- Profile Button Removed -->
+
+                <div class="save-menu-wrapper" style="position: relative;">
+                    <button id="btn-open-save-menu" class="tool-btn" title="Spielstand verwalten"
+                        style="width: 32px; height: 32px; font-size: 1rem;">💾
+                        <span id="sync-indicator" class="sync-indicator hidden">🔃</span>
+                    </button>
+
+                    <div id="save-dropdown" class="save-dropdown hidden">
+                        <div class="store-section">
+                            <h3 style="margin-top: 0;">Spielstand verwalten</h3>
+                            <div class="save-control-group">
+                                <label class="group-label">Lokal</label>
+                                <div class="btn-group">
+                                    <button id="btn-save" class="setting-btn compact"
+                                        title="Lokal Speichern">💾</button>
+                                    <button id="btn-export" class="setting-btn compact"
+                                        title="Exportieren (Zwischenablage)">📤</button>
+                                    <button id="btn-import" class="setting-btn compact"
+                                        title="Importieren (Text)">📥</button>
+                                    <button id="btn-hard-reset" class="setting-btn compact danger"
+                                        title="Spielstand löschen">🔥</button>
+                                </div>
+                            </div>
+
+                            <div class="save-control-group">
+                                <label class="group-label">Cloud Sync</label>
+                                <!-- Cloud auth is now per-profile, instructions updated in JS -->
+                                <div id="cloud-auth-section">
+                                    <p class="small-info">Profil mit Cloud verbinden:</p>
+                                    <div id="cloud-logged-out">
+                                        <div class="social-login-group">
+                                            <button id="btn-login-google" class="social-btn google"
+                                                title="Login mit Google">
+                                                <span class="social-icon">
+                                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                                                        width="18" height="18">
+                                                        <path
+                                                            d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"
+                                                            fill="#4285F4" />
+                                                        <path
+                                                            d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"
+                                                            fill="#34A853" />
+                                                        <path
+                                                            d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"
+                                                            fill="#FBBC05" />
+                                                        <path
+                                                            d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"
+                                                            fill="#EA4335" />
+                                                    </svg>
+                                                </span>
+                                                <span class="social-text">Google</span>
+                                            </button>
+                                            <button id="btn-login-microsoft" class="social-btn microsoft"
+                                                title="Login mit Microsoft">
+                                                <span class="social-icon">
+                                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 21 21"
+                                                        width="18" height="18">
+                                                        <rect x="1" y="1" width="9" height="9" fill="#F25022" />
+                                                        <rect x="1" y="11" width="9" height="9" fill="#00A4EF" />
+                                                        <rect x="11" y="1" width="9" height="9" fill="#7FBA00" />
+                                                        <rect x="11" y="11" width="9" height="9" fill="#FFB900" />
+                                                    </svg>
+                                                </span>
+                                                <span class="social-text">Microsoft</span>
+                                            </button>
+                                        </div>
+
+                                        <!-- NEW: Email/Password Auth Form -->
+                                        <div class="email-auth-form">
+                                            <div class="auth-separator">oder</div>
+                                            <input type="email" id="auth-email" class="auth-input"
+                                                placeholder="E-Mail-Adresse" autocomplete="email">
+                                            <input type="password" id="auth-password" class="auth-input"
+                                                placeholder="Passwort" autocomplete="current-password">
+                                            <div class="auth-btn-group">
+                                                <button id="btn-auth-signin" class="auth-btn primary">Login</button>
+                                                <button id="btn-auth-signup" class="auth-btn">Registrieren</button>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div id="cloud-logged-in" class="hidden">
+                                        <div class="user-status-card">
+                                            <div class="user-header">
+                                                <span class="status-dot online"></span>
+                                                <span id="user-display-name" class="user-email">...</span>
+                                                <button id="btn-edit-name" class="tool-btn" title="Namen ändern"
+                                                    style="width: 20px; height: 20px; font-size: 0.8rem; padding: 0; margin-left: 5px;">✏️</button>
+                                            </div>
+                                            <div class="cloud-actions">
+                                                <button id="btn-cloud-save" class="setting-btn compact"
+                                                    title="Hochladen">☁️
+                                                    ⬆️</button>
+                                                <button id="btn-cloud-load" class="setting-btn compact"
+                                                    title="Herunterladen">☁️
+                                                    ⬇️</button>
+                                                <button id="btn-logout" class="setting-btn compact danger"
+                                                    title="Abmelden">🚪</button>
+                                            </div>
+                                            <!-- NEW: Provider Linking Section -->
+                                            <div id="link-provider-section" class="link-provider-area">
+                                                <div class="auth-separator small">Konten verknüpfen</div>
+                                                <div class="social-login-group small-gap">
+                                                    <button id="btn-link-google" class="social-btn google small-btn"
+                                                        title="Google Konto verknüpfen">
+                                                        <span class="social-icon">
+                                                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                                                                width="14" height="14">
+                                                                <path
+                                                                    d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"
+                                                                    fill="#4285F4" />
+                                                                <path
+                                                                    d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"
+                                                                    fill="#34A853" />
+                                                                <path
+                                                                    d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"
+                                                                    fill="#FBBC05" />
+                                                                <path
+                                                                    d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"
+                                                                    fill="#EA4335" />
+                                                            </svg>
+                                                        </span>
+                                                    </button>
+                                                    <button id="btn-link-microsoft"
+                                                        class="social-btn microsoft small-btn"
+                                                        title="Microsoft Konto verknüpfen">
+                                                        <span class="social-icon">
+                                                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 21 21"
+                                                                width="14" height="14">
+                                                                <rect x="1" y="1" width="9" height="9" fill="#F25022" />
+                                                                <rect x="1" y="11" width="9" height="9"
+                                                                    fill="#00A4EF" />
+                                                                <rect x="11" y="1" width="9" height="9"
+                                                                    fill="#7FBA00" />
+                                                                <rect x="11" y="11" width="9" height="9"
+                                                                    fill="#FFB900" />
+                                                            </svg>
+                                                        </span>
+                                                    </button>
+                                                </div>
+                                            </div>
+                                            <div class="last-sync-info" id="last-sync-time">Bereit</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="top-tools">
+                <div class="coin-display" title="Lootboxen (1 Lootbox kostet eine Minigame-Belohnung)">
+                    💰 <span id="coin-count">48</span>/<span id="coin-max">48</span>
+                </div>
+
+                <button id="menu-toggle" class="menu-toggle" title="Menü öffnen">🍔</button>
+
+                <!-- Hamburger Dropdown Menu -->
+                <div id="hamburger-menu" class="hamburger-dropdown hidden">
+                    <button id="btn-open-impressum" class="tool-btn" title="Impressum">ℹ️ &nbsp;
+                        Impressum</button>
+                    <button id="btn-open-privacy" class="tool-btn" title="Datenschutz">🔒
+                        &nbsp; Datenschutz</button>
+                    <button id="btn-open-changelog" class="tool-btn" title="Changelog">📜
+                        &nbsp; Changelog</button>
+                    <button id="btn-open-achievements" class="tool-btn" title="Erfolge">🏆 &nbsp; Erfolge</button>
+                    <button id="btn-open-leaderboard" class="tool-btn" title="Bestenliste">👑 &nbsp;
+                        Bestenliste</button>
+                    <button id="btn-open-links" class="tool-btn" title="Links"
+                        onclick="window.location.href='links/index.html'">🔗 &nbsp; Links</button>
+                    <button id="btn-open-kochbuch" class="tool-btn" title="Kochbuch"
+                        onclick="window.open('https://thecrazygerman.de/kochbuch/', '_blank')">🍳 &nbsp;
+                        Kochbuch</button>
+                    <div class="menu-divider" style="height: 1px; background: #30363d; margin: 0.5rem 0;"></div>
+                    <div class="toggle-switch-group"
+                        style="padding: 0.8rem; display: flex; align-items: center; justify-content: space-between; color: var(--text-secondary);">
+                        <span class="toggle-label">📺 CRT Modus</span>
+                        <input type="checkbox" id="setting-retro-mode" class="toggle-checkbox">
+                    </div>
+                    <button id="btn-change-emoji" class="tool-btn" title="Emoji ändern">🎨 &nbsp; Emoji ändern</button>
+                    <button id="btn-open-ascension" class="tool-btn" title="Aufsteigen">🚀 &nbsp; Aufsteigen</button>
+                    <button id="btn-open-debug" class="tool-btn" title="Debug Tools">🐞 &nbsp; Debug Tools</button>
+                    <div id="active-skills-container" style="display: flex; gap: 5px; margin-left: 10px;"></div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Game Area (3 Columns) -->
+        <div class="game-layout">
+            <!-- LEFT COLUMN: Big Emoji & Interaction -->
+            <section id="left-column" class="column">
+                <div id="juice-container">
+                    <div id="juice-waves">
+                        <div class="juice-wave wave1"></div>
+                        <div class="juice-wave wave2"></div>
+                    </div>
+                    <div id="juice-fill"></div>
+                </div>
+
+                <div class="header-info">
+                    <h1 id="emoji-count">0</h1>
+                    <p class="cps-display">pro Sekunde: <span id="cps">0.0</span></p>
+                </div>
+                <div id="buffs-container"></div>
+
+                <div class="big-emoji-container">
+                    <div id="visual-cursors"></div>
+                    <div id="click-prompt" class="click-prompt hidden">Klick mich! 👇</div>
+                    <div id="washing-machine" class="hidden">
+                        <div class="machine-body">
+                            <div class="machine-window">
+                                <div class="machine-liquid"></div>
+                            </div>
+                            <div class="machine-controls">
+                                <div class="machine-knob"></div>
+                                <div class="machine-display"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <button id="big-emoji">😂</button>
+                    <!-- Tools moved below/near emoji or keep floating? User wanted emoji left. -->
+                </div>
+
+                <!-- Golden Emoji Probability -->
+                <div id="golden-fortune-display" class="golden-fortune">Chance (10s): 0%</div>
+
+            </section>
+
+            <!-- MIDDLE COLUMN: Visuals -->
+            <section id="middle-column" class="column">
+                <div id="visuals-view">
+                    <div class="visuals-header">
+                        <h2>Deine Gebäude</h2>
+                    </div>
+                    <div id="minimized-buildings-bar" class="minimized-bar hidden"></div>
+                    <div id="buildings-visual-container">
+                        <!-- Javascript will populate this with building rows -->
+                    </div>
+                </div>
+
+                <div id="achievements-view" class="hidden">
+                    <div class="visuals-header"
+                        style="display: flex; justify-content: space-between; align-items: center;">
+                        <h2>Erfolge (<span id="achievement-count">0</span>/<span id="achievement-total">0</span>)</h2>
+                        <button id="btn-close-achievements" class="close-btn" title="Schließen"
+                            style="font-size: 1.5rem;">×</button>
+                    </div>
+                    <div id="statistics-container" class="statistics-panel"
+                        style="padding: 1rem; border-bottom: 2px solid #30363d; margin-bottom: 1rem; display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; font-size: 0.9rem;">
+                    </div>
+                    <div class="achievement-grid" id="achievement-grid">
+                        <!-- Javascript will populate this -->
+                    </div>
+                </div>
+
+                <div id="ascension-view" class="hidden">
+                    <div class="visuals-header"
+                        style="display: flex; justify-content: space-between; align-items: center;">
+                        <h2>Galaxie Karte</h2>
+                        <div style="display: flex; gap: 10px; align-items: center;">
+                            <span class="fsk-display" title="Fruchtsaftkonzentrat">🧃 <span
+                                    id="fsk-count">0</span></span>
+                            <button id="btn-ascend-action" class="store-btn warning"
+                                style="font-size: 0.9rem; padding: 5px 10px; margin-right: 5px;">SAFT PRESSE
+                                STARTEN</button>
+                            <button id="btn-close-ascension" class="close-btn" title="Schließen"
+                                style="font-size: 1.5rem;">×</button>
+                        </div>
+                    </div>
+                    <div class="ascension-container"
+                        style="position: relative; flex: 1; overflow: hidden; background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('./assets/starmap-BfqeAoJO.jpg') no-repeat center center; background-size: cover; cursor: grab;">
+                        <div id="galaxy-map-wrapper"
+                            style="position: absolute; top: 0; left: 0; width: 2000px; height: 2000px; transition: transform 0.1s ease-out;">
+                            <canvas id="galaxy-canvas"
+                                style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"></canvas>
+                            <div id="galaxy-nodes-container"
+                                style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;">
+                                <!-- Planeten werden hier injiziert -->
+                            </div>
+                        </div>
+                        <div id="ascension-info-panel" class="hidden"
+                            style="position: absolute; bottom: 0; left: 0; right: 0; background: rgba(0,0,0,0.9); padding: 1rem; border-top: 1px solid var(--accent-color);">
+                            <h3 id="planet-name">Planet Name</h3>
+                            <p id="planet-quote" class="planet-quote italic hidden"
+                                style="color: #8b949e; font-size: 0.9rem; margin-bottom: 0.5rem;"></p>
+                            <p id="planet-desc">Beschreibung...</p>
+                            <button id="btn-buy-planet" class="store-btn success">Reisen (Kosten: 10 FSK)</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Leaderboard View -->
+                <div id="leaderboard-view" class="hidden">
+                    <div class="visuals-header"
+                        style="display: flex; justify-content: space-between; align-items: center;">
+                        <h2>🏆 Top 10 Bestenliste</h2>
+                        <button id="btn-close-leaderboard" class="close-btn" title="Schließen"
+                            style="font-size: 1.5rem;">×</button>
+                    </div>
+                    <div id="leaderboard-content" style="padding: 1rem; overflow-y: auto;">
+                        <table class="leaderboard-table">
+                            <thead>
+                                <tr>
+                                    <th>#</th>
+                                    <th>Name</th>
+                                    <th>Emojis (Lifetime)</th>
+                                </tr>
+                            </thead>
+                            <tbody id="leaderboard-body">
+                                <tr>
+                                    <td colspan="3">Lade Daten...</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <div style="margin-top: 1rem; font-size: 0.9em; color: #8b949e; text-align: center;">
+                            Dein Highscore wird automatisch synchronisiert.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Info Views -->
+                <div id="impressum-view" class="hidden" style="padding: 1rem; color: #ccc;">
+                    <div class="visuals-header"
+                        style="display: flex; justify-content: space-between; align-items: center;">
+                        <h2>Impressum</h2>
+                        <button id="btn-close-impressum" class="close-btn" title="Schließen"
+                            style="font-size: 1.5rem;">×</button>
+                    </div>
+                    <div id="impressum-content" style="padding: 1rem; overflow-y: auto;">Laden...</div>
+                </div>
+
+                <div id="privacy-view" class="hidden" style="padding: 1rem; color: #ccc;">
+                    <div class="visuals-header"
+                        style="display: flex; justify-content: space-between; align-items: center;">
+                        <h2>Datenschutz</h2>
+                        <button id="btn-close-privacy" class="close-btn" title="Schließen"
+                            style="font-size: 1.5rem;">×</button>
+                    </div>
+                    <div id="privacy-content" style="padding: 1rem; overflow-y: auto;">Laden...</div>
+                </div>
+
+                <div id="changelog-view" class="hidden" style="padding: 1rem; color: #ccc;">
+                    <div class="visuals-header"
+                        style="display: flex; justify-content: space-between; align-items: center;">
+                        <h2>Changelog</h2>
+                        <button id="btn-close-changelog" class="close-btn" title="Schließen"
+                            style="font-size: 1.5rem;">×</button>
+                    </div>
+                    <div id="changelog-content" style="padding: 1rem; overflow-y: auto;">Laden...</div>
+                </div>
+
+                <!-- Emoji Selector View (formerly Modal) -->
+                <div id="emoji-selector-view" class="hidden">
+                    <div class="visuals-header"
+                        style="display: flex; justify-content: space-between; align-items: center;">
+                        <h2>Wähle dein Emoji</h2>
+                        <button id="btn-close-emoji-selector" class="close-btn" title="Schließen"
+                            style="font-size: 1.5rem;">×</button>
+                    </div>
+                    <div class="emoji-grid" id="emoji-selector-grid">
+                        <!-- Javascript will populate this -->
+                    </div>
+                </div>
+
+                <!-- Debug Tools View (formerly Modal) -->
+                <div id="debug-view" class="hidden">
+                    <div class="visuals-header"
+                        style="display: flex; justify-content: space-between; align-items: center;">
+                        <h2>Debug Tools</h2>
+                        <button id="btn-close-debug" class="close-btn" title="Schließen"
+                            style="font-size: 1.5rem;">×</button>
+                    </div>
+
+                    <!-- Profiles Section Removed -->
+
+
+                    <div class="store-section" style="padding: 1.5rem;">
+                        <div id="debug-auth">
+                            <p style="margin-bottom: 0.5rem; color: #8b949e;">Admin Zugriff (Passwort):</p>
+                            <div class="settings-grid">
+                                <input type="password" id="debug-password-input" class="setting-input"
+                                    placeholder="Passwort...">
+                                <button id="btn-debug-auth" class="setting-btn">Login</button>
+                            </div>
+                        </div>
+
+                        <div id="debug-tools-real" class="hidden">
+                            <p style="margin-bottom: 0.5rem; color: #8b949e;">Anzahl Emojis setzen:</p>
+                            <div class="settings-grid">
+                                <input type="number" id="debug-emoji-input" placeholder="Emojis setzen"
+                                    class="setting-input">
+                                <button id="btn-debug-set" class="setting-btn">Setzen</button>
+                            </div>
+
+                            <p style="margin-bottom: 0.5rem; color: #8b949e; margin-top: 1rem;">Lootboxen setzen:</p>
+                            <div class="settings-grid">
+                                <input type="number" id="debug-coin-input" placeholder="Lootboxen setzen"
+                                    class="setting-input">
+                                <button id="btn-debug-set-coins" class="setting-btn">Setzen</button>
+                            </div>
+
+                            <p style="margin-bottom: 0.5rem; color: #8b949e; margin-top: 1rem;">Golden Emoji Timer
+                                (Sekunden):</p>
+                            <div class="settings-grid">
+                                <input type="number" id="debug-golden-timer" placeholder="Sekunden..."
+                                    class="setting-input">
+                                <button id="btn-debug-golden-timer" class="setting-btn">Timer Setzen</button>
+                            </div>
+
+                            <p style="margin-bottom: 0.5rem; color: #8b949e; margin-top: 1rem;">Events:</p>
+                            <div class="settings-grid">
+                                <button id="btn-debug-storm" class="setting-btn compact" title="Emoji Storm starten">⚡
+                                    Storm</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- RIGHT COLUMN: Store -->
+            <aside id="right-column" class="column store-panel">
+
+
+
+                <div class="store-section" id="upgrades-section">
+                    <h3>Upgrades</h3>
+                    <div class="upgrade-grid" id="upgrade-grid">
+                        <!-- Upgrades injected here -->
+                    </div>
+                </div>
+
+                <div class="store-section" id="buildings-section">
+                    <h3>Gebäude</h3>
+
+                    <div class="store-controls" id="store-controls" style="margin-bottom: 1rem;">
+                        <div class="store-mode-group">
+                            <button id="btn-mode-buy" class="store-btn active" title="Kaufen">Kaufen</button>
+                            <button id="btn-mode-sell" class="store-btn" title="Verkaufen">Verkaufen</button>
+                        </div>
+                        <div class="store-bulk-group">
+                            <button id="btn-bulk-1" class="store-btn active">1</button>
+                            <button id="btn-bulk-10" class="store-btn">10</button>
+                            <button id="btn-bulk-100" class="store-btn">100</button>
+                        </div>
+                    </div>
+                    <div class="building-list" id="building-list">
+                        <!-- Buildings injected here -->
+                    </div>
+                </div>
+
+
+                <!-- Settings and Data moved to Modal -->
+
+                <!-- Settings and Data moved to Modal -->
+            </aside>
+            </aside>
+        </div>
+
+
+
+
+
+
+        <div id="sync-conflict-modal" class="modal hidden" style="z-index: 2000;">
+            <div class="modal-content" style="max-width: 500px;">
+                <div class="modal-header">
+                    <h3>⚠️ Spielstand-Konflikt</h3>
+                </div>
+                <div class="modal-body" style="padding: 1.5rem; text-align: center;">
+                    <p style="margin-bottom: 1.5rem; color: var(--text-secondary);">Es wurden unterschiedliche
+                        Spielstände gefunden. Welchen möchtest du behalten?</p>
+
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 2rem;">
+                        <!-- Local Option -->
+                        <div id="sync-option-local"
+                            style="background: var(--panel-bg); padding: 1rem; border-radius: 8px; border: 1px solid var(--border-color); cursor: pointer; transition: all 0.2s;">
+                            <h4 style="color: var(--accent-color); margin-bottom: 0.5rem;">💻 Lokal (Gerät)</h4>
+                            <div style="font-size: 0.9rem; margin-bottom: 0.5rem;">
+                                <div>Emojis: <span id="sync-local-emojis"
+                                        style="font-weight: bold; color: var(--text-primary);">0</span></div>
+                                <div>Zeit: <span id="sync-local-time" style="color: var(--text-secondary);">...</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Cloud Option -->
+                        <div id="sync-option-cloud"
+                            style="background: var(--panel-bg); padding: 1rem; border-radius: 8px; border: 1px solid var(--border-color); cursor: pointer; transition: all 0.2s;">
+                            <h4 style="color: var(--accent-color); margin-bottom: 0.5rem;">☁️ Cloud</h4>
+                            <div style="font-size: 0.9rem; margin-bottom: 0.5rem;">
+                                <div>Emojis: <span id="sync-cloud-emojis"
+                                        style="font-weight: bold; color: var(--text-primary);">0</span></div>
+                                <div>Zeit: <span id="sync-cloud-time" style="color: var(--text-secondary);">...</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <p style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 1rem;">Der andere Spielstand
+                        geht verloren.</p>
+
+                    <div style="display: flex; gap: 1rem; justify-content: center;">
+                        <button id="btn-sync-keep-local" class="auth-btn" style="flex: 1;">Lokal behalten</button>
+                        <button id="btn-sync-keep-cloud" class="auth-btn primary" style="flex: 1;">Cloud laden</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="minigame-modal" class="modal hidden">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3 id="minigame-title">Mini-Game</h3>
+                    <span id="minigame-emoji-count" class="minigame-emoji-count center-stat">0</span>
+                    <div class="header-right-group">
+                        <span id="minigame-coin-display">💰 <span id="minigame-coin-count">48</span></span>
+                        <button id="btn-close-minigame" class="close-btn">×</button>
+                    </div>
+                </div>
+                <div id="minigame-container" class="minigame-area">
+                    <!-- Game content injected here -->
+                </div>
+                <div id="minigame-status" class="minigame-status"></div>
+            </div>
+        </div>
+
+    </div>
+</body>
+
+</html>
+```

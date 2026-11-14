@@ -1,0 +1,526 @@
+<title>Artikel-Werkstatt</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: Material (Recherche) links, Schreibfläche rechts. Auf dem Handy per Reiter umschaltbar. */
+:root {
+  --bg: #eef1f4;
+  --surface: #ffffff;
+  --surface-2: #e4e9ee;
+  --fg: #16212b;
+  --muted: #5a6876;
+  --line: #cfd7df;
+  --accent: #0a6c8a;
+  --accent-fg: #ffffff;
+  --mark: #ffe48a;
+  --good: #1f7a4d;
+  --warn: #a8570b;
+  --font-display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0f161c; --surface: #17212a; --surface-2: #1f2c37; --fg: #e6ecf1; --muted: #93a3b1;
+    --line: #2b3a47; --accent: #5cc3e0; --accent-fg: #06222c; --mark: #5b4d12; --good: #5fd09a; --warn: #f0a35c;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0f161c; --surface: #17212a; --surface-2: #1f2c37; --fg: #e6ecf1; --muted: #93a3b1;
+  --line: #2b3a47; --accent: #5cc3e0; --accent-fg: #06222c; --mark: #5b4d12; --good: #5fd09a; --warn: #f0a35c;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  background: var(--bg); color: var(--fg); font-family: var(--font-body); font-size: 16px; line-height: 1.55;
+  padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.wrap { max-width: 1280px; margin: 0 auto; display: flex; flex-direction: column; gap: 20px; }
+h1, h2, h3, .ui { font-family: var(--font-display); }
+header.top { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 8px 24px; }
+header.top h1 { margin: 0; font-size: clamp(1.6rem, 4vw, 2.3rem); line-height: 1.1; text-wrap: balance; }
+header.top p { margin: 4px 0 0; color: var(--muted); max-width: 60ch; }
+.status { font-family: var(--font-mono); font-size: 12px; color: var(--muted); }
+.tabs-main { display: none; gap: 8px; }
+.tabs-main button, .seg button, .tabs-mat button {
+  font-family: var(--font-display); font-weight: 500; font-size: 14px; cursor: pointer;
+  border: 1px solid var(--line); background: var(--surface); color: var(--fg); padding: 8px 14px; border-radius: 6px;
+}
+.tabs-main button[aria-selected="true"], .seg button[aria-selected="true"], .tabs-mat button[aria-selected="true"] {
+  background: var(--accent); color: var(--accent-fg); border-color: var(--accent);
+}
+.grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 20px; align-items: start; }
+.panel { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; min-width: 0; }
+.panel-head { padding: 14px 18px 0; display: flex; flex-direction: column; gap: 12px; }
+.panel-head h2 { margin: 0; font-size: 1.05rem; letter-spacing: .01em; }
+.tabs-mat { display: flex; flex-wrap: wrap; gap: 6px; }
+.tabs-mat button { padding: 6px 11px; font-size: 13px; }
+.mat { padding: 14px 18px 20px; font-size: 15.5px; }
+.mat[hidden] { display: none; }
+.mat h3 { font-size: .95rem; margin: 18px 0 6px; }
+.mat h3:first-child { margin-top: 0; }
+.mat p { margin: 0 0 10px; }
+.mat ul { margin: 0 0 10px; padding-left: 1.2em; }
+.mat li { margin-bottom: 5px; }
+.kv { display: grid; grid-template-columns: max-content 1fr; gap: 4px 14px; margin: 0 0 12px; font-size: 14.5px; }
+.kv dt { color: var(--muted); font-family: var(--font-mono); font-size: 12px; padding-top: 2px; }
+.kv dd { margin: 0; }
+.tbl-wrap { overflow-x: auto; margin-bottom: 10px; }
+table { border-collapse: collapse; width: 100%; font-size: 14px; min-width: 460px; }
+th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--line); }
+th { font-family: var(--font-display); font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+.pill { display: inline-block; font-family: var(--font-mono); font-size: 11px; padding: 1px 7px; border-radius: 99px; border: 1px solid var(--line); color: var(--muted); }
+.pro { color: var(--good); } .con { color: var(--warn); }
+.check { display: flex; gap: 10px; align-items: flex-start; margin-bottom: 8px; }
+.check input { margin-top: 5px; accent-color: var(--accent); }
+.check label { cursor: pointer; }
+.check input:checked + label { color: var(--muted); text-decoration: line-through; }
+.note { font-size: 13.5px; color: var(--muted); border-left: 3px solid var(--line); padding-left: 10px; margin: 12px 0 0; }
+.snip { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0 12px; }
+.btn {
+  font-family: var(--font-display); font-weight: 500; font-size: 13.5px; cursor: pointer;
+  border: 1px solid var(--line); background: var(--surface-2); color: var(--fg); padding: 7px 12px; border-radius: 6px;
+}
+.btn:hover { border-color: var(--accent); }
+.btn.primary { background: var(--accent); color: var(--accent-fg); border-color: var(--accent); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.editor { display: flex; flex-direction: column; }
+.fm { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; padding: 16px 18px; border-bottom: 1px solid var(--line); }
+.fm .full { grid-column: 1 / -1; }
+.field { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.field label { font-family: var(--font-mono); font-size: 11.5px; color: var(--muted); letter-spacing: .04em; }
+.field input, .field textarea {
+  font: inherit; font-size: 15px; color: var(--fg); background: var(--bg); border: 1px solid var(--line);
+  border-radius: 6px; padding: 8px 10px; width: 100%; min-width: 0;
+}
+.field textarea { resize: vertical; min-height: 64px; }
+.bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; padding: 12px 18px; border-bottom: 1px solid var(--line); }
+.seg { display: flex; gap: 6px; }
+.seg button { padding: 6px 12px; }
+.counts { font-family: var(--font-mono); font-size: 12px; color: var(--muted); display: flex; gap: 14px; flex-wrap: wrap; }
+#body {
+  display: block; width: 100%; min-height: 560px; resize: vertical; border: 0; background: var(--surface); color: var(--fg);
+  font-family: var(--font-mono); font-size: 14px; line-height: 1.65; padding: 18px; border-radius: 0 0 10px 10px;
+}
+#body:focus-visible { outline-offset: -3px; }
+.preview { padding: 18px 22px 28px; min-height: 560px; font-size: 17px; max-width: 70ch; }
+.preview h1, .preview h2, .preview h3 { text-wrap: balance; line-height: 1.2; }
+.preview h1 { font-size: 1.8rem; } .preview h2 { font-size: 1.35rem; margin: 1.6em 0 .5em; } .preview h3 { font-size: 1.1rem; }
+.preview blockquote { margin: 1em 0; padding: 2px 0 2px 14px; border-left: 3px solid var(--accent); color: var(--muted); }
+.preview hr { border: 0; border-top: 1px solid var(--line); margin: 1.6em 0; }
+.preview a { color: var(--accent); }
+.preview code { font-family: var(--font-mono); font-size: .88em; background: var(--surface-2); padding: 1px 5px; border-radius: 4px; }
+.preview .todo { background: var(--mark); padding: 0 4px; border-radius: 3px; font-style: italic; }
+.foot { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; padding: 12px 18px; border-top: 1px solid var(--line); }
+.foot .path { font-family: var(--font-mono); font-size: 12px; color: var(--muted); overflow-wrap: anywhere; flex: 1 1 220px; min-width: 0; }
+.foot label.opt { font-size: 13px; display: flex; gap: 6px; align-items: center; font-family: var(--font-display); }
+.toast { font-family: var(--font-mono); font-size: 12px; color: var(--good); min-height: 1em; }
+@media (max-width: 900px) {
+  .grid { grid-template-columns: minmax(0, 1fr); }
+  .tabs-main { display: flex; }
+  .grid[data-view="mat"] .editor-col { display: none; }
+  .grid[data-view="edit"] .mat-col { display: none; }
+  .fm { grid-template-columns: minmax(0, 1fr); }
+  #body, .preview { min-height: 420px; }
+}
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; transition: none !important; } }
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <div>
+      <h1>Artikel-Werkstatt</h1>
+      <p>Beitrag zu Golo Rodens Kommentar „Photoshop per KI nachgebaut“. Links die Recherche, rechts deine Schreibfläche.</p>
+    </div>
+    <div class="status" id="status">Entwurf wird lokal in diesem Browser gespeichert.</div>
+  </header>
+
+  <div class="tabs-main" role="tablist" aria-label="Ansicht">
+    <button role="tab" id="tab-mat" aria-selected="true" data-view="mat">Material</button>
+    <button role="tab" id="tab-edit" aria-selected="false" data-view="edit">Schreiben</button>
+  </div>
+
+  <div class="grid" id="grid" data-view="mat">
+
+    <!-- MATERIAL -->
+    <section class="panel mat-col" aria-label="Material">
+      <div class="panel-head">
+        <h2>Material</h2>
+        <div class="tabs-mat" role="tablist" aria-label="Materialbereiche">
+          <button role="tab" aria-selected="true" data-m="quelle">Quelle</button>
+          <button role="tab" aria-selected="false" data-m="bewertung">Einschätzung</button>
+          <button role="tab" aria-selected="false" data-m="bezug">Dein Bezug</button>
+          <button role="tab" aria-selected="false" data-m="plan">Plan &amp; Prüfung</button>
+        </div>
+      </div>
+
+      <div class="mat" id="m-quelle">
+        <dl class="kv">
+          <dt>Titel</dt><dd>Kommentar: Photoshop per KI nachgebaut – Kopieren ist billig, Entscheiden nicht</dd>
+          <dt>Autor</dt><dd>Golo Roden, Gründer und CTO der the native web GmbH</dd>
+          <dt>Erschienen</dt><dd>28.10.2026, heise developer (Blog)</dd>
+          <dt>Link</dt><dd><a href="https://www.heise.de/blog/Kommentar-Photoshop-per-KI-nachgebaut-Kopieren-ist-billig-Entscheiden-nicht-11495511.html" target="_blank" rel="noopener">heise.de/blog/…-11495511.html</a></dd>
+        </dl>
+        <h3>Anlass</h3>
+        <p>Brandon Thomas veröffentlichte unter dem Namen <em>ArtCraft</em> zunächst sieben, inzwischen 13 Nachbauten von Adobe-Programmen in Rust. Der Code stammt im Wesentlichen von einer KI. Der Photoshop-Klon <em>PhotoCraft</em> sammelte binnen Tagen Zehntausende GitHub-Sterne. Thomas schrieb dazu auf Reddit: „Software is over“.</p>
+        <h3>Rodens Argumentation</h3>
+        <ul>
+          <li><strong>Idealfall:</strong> Agenten sind stark, wo sich Ergebnisse maschinell prüfen lassen. Photoshop liefert ein Original zum Vergleichen und ein öffentliches Dateiformat. Man muss nichts entscheiden, nur abgleichen.</li>
+          <li><strong>Abgeschaut ist nicht entschieden:</strong> In Photoshop stecken über 30 Jahre Designentscheidungen. PhotoCraft deckt laut Selbstbewertung etwa 45 % der Praxis ab. Typografie und professionelle Workflows gelten als große Lücken.</li>
+          <li><strong>Normalfall ohne Vorlage:</strong> Die meiste Software entsteht für eine Branche oder Behörde, ohne Original. Sein Beispiel: 2,5 Jahre Projekt für einen Energieversorger. Der Engpass war nie das Programmieren, sondern das Verstehen.</li>
+          <li><strong>Wertedebatte:</strong> Ein 1:1-Klon ist keine Weiterentwicklung. Wer fremde Entscheidungsarbeit kostenlos verteilt, signalisiert, sie sei nichts wert. Vergleich mit dem Schmähpreis Plagiarius (seit 1977).</li>
+          <li><strong>Selbstkritik der Branche:</strong> Die Erwartung „gute Software kostet nichts“ habe die Branche selbst geschaffen. KI beschleunige das nur.</li>
+        </ul>
+        <p><strong>Kernsatz:</strong> Kopieren ist billig geworden, Entscheiden nicht.</p>
+        <h3>Zahlen aus dem Artikel</h3>
+        <div class="tbl-wrap"><table>
+          <tr><th>Angabe</th><th>Wert</th></tr>
+          <tr><td>Tests in PhotoCraft</td><td>über 1700</td></tr>
+          <tr><td>Commits bis Mitte Oktober</td><td>rund 2400</td></tr>
+          <tr><td>Nutzbarkeit für echte Arbeit (Selbstschätzung)</td><td>ca. 45 %</td></tr>
+          <tr><td>Geschätzter Restaufwand</td><td>2300 bis 4100 Agentenstunden</td></tr>
+          <tr><td>Referenzdateien mit Abweichung</td><td>gut ein Viertel</td></tr>
+          <tr><td>Zielmarke von Thomas (Hacker News)</td><td>„99 Prozent“ in Monaten statt Jahren</td></tr>
+        </table></div>
+        <p class="note">Alle Zahlen sind Selbstangaben des Projekts (README, Paritätsliste), wie Roden sie wiedergibt. Sie wurden über eine Auswertung des Artikels übernommen und noch nicht gegen das Original geprüft.</p>
+      </div>
+
+      <div class="mat" id="m-bewertung" hidden>
+        <h3>Was überzeugt</h3>
+        <ul>
+          <li class="pro">Das Idealfall-Argument ist der stärkste Punkt: Prüfbarkeit ist der Hebel, nicht Intelligenz.</li>
+          <li class="pro">„Engpass ist Verstehen, nicht Tippen“ deckt sich mit der Praxis jedes, der mit KI baut.</li>
+          <li class="pro">Der Text ist fair: Er würdigt die Leistung und überlässt die Rechtsfrage anderen.</li>
+        </ul>
+        <h3>Wo man widersprechen kann</h3>
+        <ul>
+          <li class="con"><strong>Interessenlage:</strong> Roden ist CTO einer Softwarefirma, die von bezahlter Entscheidungsarbeit lebt. Das entkräftet nichts, gehört aber erwähnt.</li>
+          <li class="con"><strong>„Kostenlos heißt wertlos“</strong> ist eine Behauptung. Linux, Wikipedia und viel freie Software sprechen dagegen. Zudem trifft er damit pauschal auch Open Source.</li>
+          <li class="con"><strong>Plagiarius-Vergleich:</strong> Funktionsnachbau von Software ist etwas anderes als eine gefälschte Produktkopie. Roden räumt ein, dass es ihm ums Prinzip geht.</li>
+          <li class="con"><strong>Selbstangaben:</strong> Die Prozentwerte stammen vom Projekt selbst, nicht aus unabhängiger Prüfung.</li>
+          <li class="con"><strong>Offene Frage:</strong> Was schützt Entscheidungsarbeit, wenn Klonen nur Agentenstunden kostet? Lizenz, Marke, Gemeinschaft, Service? Darauf antwortet Roden nicht.</li>
+        </ul>
+      </div>
+
+      <div class="mat" id="m-bezug" hidden>
+        <h3>Aus deiner Praxis</h3>
+        <ul>
+          <li><strong>Klassenzimmer:</strong> Abschreiben war immer billig, Urteilen ist die Leistung. Das gilt für KI-Hausaufgaben wie für Code. Anknüpfung an „KI im Bildungswesen“ und „Passagier oder KI-Profi“.</li>
+          <li><strong>Eigene Projekte:</strong> Bei Stroodle, Todo.txt-WebApp, Großer Preis und Brett &amp; Blatt war der schwere Teil nie der Code, sondern die Entscheidung, was sie können sollen und was nicht.</li>
+          <li><strong>CC BY-SA:</strong> Du veröffentlichst deine Sounds frei. Wie passt das zu Rodens These, Verschenken entwerte Arbeit? Das ist der persönlichste Teil des Beitrags.</li>
+          <li><strong>Selbstversuch:</strong> PhotoCraft ist in deiner Umgebung als Werkzeug eingebunden. Ein kurzer Test (was geht, wo musste ein Mensch entscheiden) macht den Beitrag greifbarer.</li>
+        </ul>
+        <h3>Glaube</h3>
+        <ul>
+          <li><strong>Lk 10,7:</strong> „Ein Arbeiter ist seines Lohnes wert.“</li>
+          <li><strong>Ex 31,1–5:</strong> Bezalel, vom Geist Gottes erfüllt mit Weisheit und handwerklichem Geschick.</li>
+          <li><strong>Koh 1,9:</strong> „Es geschieht nichts Neues unter der Sonne.“ Gegenpol zum Erfinden.</li>
+          <li><strong>Mt 25,14–30:</strong> Talente-Gleichnis: Anvertrautes einsetzen, nicht vergraben und nicht verschleudern.</li>
+        </ul>
+        <p class="note">Bibelstellen vor dem Zitieren in deiner Übersetzung (Lutherbibel, BasisBibel …) nachschlagen und wörtlich einfügen.</p>
+      </div>
+
+      <div class="mat" id="m-plan" hidden>
+        <h3>Gliederung</h3>
+        <ul>
+          <li>Einstieg: „Software is over“ und die Reaktion darauf</li>
+          <li>Was wirklich passiert ist (mit Hinweis auf Selbstangaben)</li>
+          <li>Warum es ein Idealfall ist</li>
+          <li>Verstehen als Engpass, mit Beispiel aus deiner Praxis</li>
+          <li>Wo ich Roden widerspreche: „kostenlos = wertlos“ und meine Sounds</li>
+          <li>Parallele im Klassenzimmer und im Glauben</li>
+          <li>Schluss: Was ist mir Arbeit wert?</li>
+        </ul>
+        <div class="snip">
+          <button class="btn" id="insOutline" type="button">Gliederung in Entwurf einfügen</button>
+        </div>
+        <h3>Vor der Veröffentlichung</h3>
+        <div id="checks"></div>
+        <p class="note">Rodens Text nur paraphrasieren, höchstens ein kurzes Zitat, immer mit Link. Die Argumentation ist seine geistige Leistung.</p>
+      </div>
+    </section>
+
+    <!-- EDITOR -->
+    <section class="panel editor editor-col" aria-label="Schreibfläche">
+      <div class="fm">
+        <div class="field full">
+          <label for="f-title">title</label>
+          <input id="f-title" type="text" autocomplete="off" placeholder="Titel des Beitrags">
+        </div>
+        <div class="field">
+          <label for="f-date">date</label>
+          <input id="f-date" type="date">
+        </div>
+        <div class="field">
+          <label for="f-slug">Dateiname (Slug)</label>
+          <input id="f-slug" type="text" autocomplete="off" spellcheck="false">
+        </div>
+        <div class="field full">
+          <label for="f-excerpt">excerpt (Vorspann für Liste und Vorschau)</label>
+          <textarea id="f-excerpt" rows="2"></textarea>
+        </div>
+        <div class="field full">
+          <label for="f-image">image (optional, z. B. /blog/blog/titelbild.jpg)</label>
+          <input id="f-image" type="text" autocomplete="off" spellcheck="false" placeholder="/blog/blog/…">
+        </div>
+      </div>
+      <div class="bar">
+        <div class="seg" role="tablist" aria-label="Editor oder Vorschau">
+          <button role="tab" id="seg-edit" aria-selected="true" type="button">Markdown</button>
+          <button role="tab" id="seg-prev" aria-selected="false" type="button">Vorschau</button>
+        </div>
+        <div class="counts"><span id="cWords">0 Wörter</span><span id="cRead">0 Min.</span><span id="cTodo"></span></div>
+      </div>
+      <div class="snip" style="margin:0; padding:10px 18px 0;">
+        <button class="btn" type="button" data-ins="**fett**">Fett</button>
+        <button class="btn" type="button" data-ins="[Linktext](https://)">Link</button>
+        <button class="btn" type="button" data-ins="\n> Zitat oder Bibelvers\n">Zitat</button>
+        <button class="btn" type="button" data-ins="\n---\n\n### Zwischenüberschrift\n\n">Abschnitt</button>
+        <button class="btn" type="button" data-ins="\n<!-- TODO: -->\n">Merker</button>
+        <button class="btn" type="button" data-ins="\nQuelle: Golo Roden, [Kommentar: Photoshop per KI nachgebaut – Kopieren ist billig, Entscheiden nicht](https://www.heise.de/blog/Kommentar-Photoshop-per-KI-nachgebaut-Kopieren-ist-billig-Entscheiden-nicht-11495511.html), heise developer, 28.10.2026.\n">Quellenangabe</button>
+      </div>
+      <textarea id="body" spellcheck="true" aria-label="Beitragstext in Markdown"></textarea>
+      <div class="preview" id="preview" hidden></div>
+      <div class="foot">
+        <div class="path" id="path"></div>
+        <label class="opt"><input type="checkbox" id="stripTodo" checked> Merker beim Kopieren entfernen</label>
+        <button class="btn primary" id="copyAll" type="button">Ganze Datei kopieren</button>
+        <button class="btn" id="copyBody" type="button">Nur Text</button>
+        <button class="btn" id="reset" type="button">Neu beginnen</button>
+        <span class="toast" id="toast" role="status"></span>
+      </div>
+    </section>
+  </div>
+</div>
+
+<script>
+(function () {
+  var KEY = "artikel-werkstatt-v1";
+  var $ = function (id) { return document.getElementById(id); };
+
+  var STARTER = [
+    "![Titelbild-Beschreibung](/blog/blog/titelbild.jpg)",
+    "",
+    "<!-- TODO: Einstieg. Der Satz „Software is over“ und deine erste Reaktion darauf. Zwei, drei Sätze. -->",
+    "",
+    "---",
+    "",
+    "### Was wirklich passiert ist",
+    "",
+    "<!-- TODO: ArtCraft/PhotoCraft in eigenen Worten. Zahlen nur mit Hinweis, dass sie vom Projekt selbst stammen. -->",
+    "",
+    "### Ein Idealfall",
+    "",
+    "<!-- TODO: Warum Prüfbarkeit der Hebel ist. Original zum Vergleichen, öffentliches Format, nichts muss entschieden werden. -->",
+    "",
+    "### Verstehen ist der Engpass",
+    "",
+    "<!-- TODO: Beispiel aus deiner Praxis (Stroodle, Großer Preis, Todo.txt …): Wo war die schwere Entscheidung? -->",
+    "",
+    "### Wo ich widerspreche",
+    "",
+    "<!-- TODO: „Kostenlos heißt wertlos“? Deine Sounds unter CC BY-SA. Was gibst du gern frei, was nicht? -->",
+    "",
+    "### Im Klassenzimmer und im Glauben",
+    "",
+    "<!-- TODO: Abschreiben vs. Urteilen. Lk 10,7 / Ex 31 / Mt 25 im Wortlaut deiner Bibelübersetzung. -->",
+    "",
+    "### Was ist mir Arbeit wert?",
+    "",
+    "<!-- TODO: Schluss. Zurück zur Frage vom Anfang. -->",
+    "",
+    "<!-- Quellenangabe über den Knopf „Quellenangabe“ einfügen. -->",
+    ""
+  ].join("\n");
+
+  var OUTLINE = [
+    "", "### Einstieg", "", "<!-- TODO -->", "",
+    "### Was wirklich passiert ist", "", "<!-- TODO -->", "",
+    "### Ein Idealfall", "", "<!-- TODO -->", "",
+    "### Verstehen ist der Engpass", "", "<!-- TODO -->", "",
+    "### Wo ich widerspreche", "", "<!-- TODO -->", "",
+    "### Im Klassenzimmer und im Glauben", "", "<!-- TODO -->", "",
+    "### Was ist mir Arbeit wert?", "", "<!-- TODO -->", ""
+  ].join("\n");
+
+  var CHECKS = [
+    "Zahlen gegen den Originalartikel und die PhotoCraft-README geprüft",
+    "Rodens Gedanken in eigenen Worten formuliert, höchstens ein kurzes Zitat",
+    "Quelle mit Autor, Datum und Link angegeben",
+    "Bibelstellen wörtlich aus deiner Übersetzung eingefügt",
+    "Eigene Praxisbeispiele eingebaut (Stroodle, Großer Preis …)",
+    "Titelbild gewählt und nach public/ kopiert (Rechte geklärt)",
+    "Alle Merker (TODO) abgearbeitet",
+    "Datum und Dateiname geprüft, Datei in src/content/blog/ abgelegt"
+  ];
+
+  var state = { title: "", date: "", slug: "", slugTouched: false, excerpt: "", image: "", body: STARTER, checks: [] };
+
+  function today() { var d = new Date(); return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); }
+  function load() {
+    try { var raw = localStorage.getItem(KEY); if (raw) { var o = JSON.parse(raw); for (var k in o) if (k in state) state[k] = o[k]; } } catch (e) {}
+    if (!state.date) state.date = today();
+  }
+  var saveTimer;
+  function save() {
+    clearTimeout(saveTimer);
+    saveTimer = setTimeout(function () {
+      try { localStorage.setItem(KEY, JSON.stringify(state)); $("status").textContent = "Gespeichert in diesem Browser, " + new Date().toLocaleTimeString("de-DE", { hour: "2-digit", minute: "2-digit" }) + " Uhr."; }
+      catch (e) { $("status").textContent = "Speichern im Browser nicht möglich. Bitte regelmäßig kopieren."; }
+    }, 400);
+  }
+
+  function slugify(t) {
+    return t.toLowerCase().replace(/ä/g, "ae").replace(/ö/g, "oe").replace(/ü/g, "ue").replace(/ß/g, "ss")
+      .replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 70).replace(/-+$/g, "");
+  }
+  function yq(s) { return '"' + String(s).replace(/\\/g, "\\\\").replace(/"/g, '\\"').replace(/\n/g, " ") + '"'; }
+
+  function stripTodos(t) { return t.replace(/<!--[\s\S]*?-->\s*\n?/g, ""); }
+
+  function buildFile(strip) {
+    var body = strip ? stripTodos(state.body) : state.body;
+    var fm = ["---", "title: " + yq(state.title), 'date: "' + state.date + '"', "excerpt: " + yq(state.excerpt)];
+    if (state.image.trim()) fm.push("image: " + yq(state.image.trim()));
+    fm.push("---", "", body.replace(/^\s+/, ""));
+    return fm.join("\n").replace(/\s+$/, "") + "\n";
+  }
+
+  function refresh() {
+    var slug = state.slug || "dateiname";
+    $("path").textContent = "src/content/blog/" + slug + ".md";
+    var visible = stripTodos(state.body);
+    var words = (visible.match(/[\p{L}\p{N}][\p{L}\p{N}'’-]*/gu) || []).length;
+    $("cWords").textContent = words + " Wörter";
+    $("cRead").textContent = Math.max(1, Math.round(words / 200)) + " Min. Lesezeit";
+    var todos = (state.body.match(/<!--\s*TODO/g) || []).length;
+    $("cTodo").textContent = todos ? todos + " offene Merker" : "keine Merker offen";
+  }
+
+  /* kleiner Markdown-Renderer für die Vorschau */
+  function esc(s) { return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
+  function inline(s) {
+    s = esc(s);
+    s = s.replace(/!\[([^\]]*)\]\(([^)\s]+)\)/g, function (m, a) { return '<span class="pill">Bild: ' + a + "</span>"; });
+    s = s.replace(/\[([^\]]+)\]\(((?:https?:\/\/|\/)[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
+    s = s.replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
+    s = s.replace(/(^|[^*])\*([^*\n]+)\*/g, "$1<em>$2</em>");
+    s = s.replace(/`([^`]+)`/g, "<code>$1</code>");
+    return s;
+  }
+  function render(md) {
+    var out = [], para = [], list = null;
+    function flushP() { if (para.length) { out.push("<p>" + inline(para.join(" ")) + "</p>"); para = []; } }
+    function flushL() { if (list) { out.push("<" + list.t + ">" + list.items.map(function (i) { return "<li>" + inline(i) + "</li>"; }).join("") + "</" + list.t + ">"); list = null; } }
+    md = md.replace(/<!--\s*TODO:?([\s\S]*?)-->/g, function (m, t) { return "\n@@TODO@@" + t.trim().replace(/\n/g, " ") + "\n"; })
+           .replace(/<!--[\s\S]*?-->/g, "");
+    md.split("\n").forEach(function (line) {
+      var m;
+      if (/^\s*$/.test(line)) { flushP(); flushL(); return; }
+      if ((m = line.match(/^@@TODO@@(.*)$/))) { flushP(); flushL(); out.push('<p><span class="todo">Merker: ' + esc(m[1] || "offen") + "</span></p>"); return; }
+      if ((m = line.match(/^(#{1,3})\s+(.*)$/))) { flushP(); flushL(); out.push("<h" + m[1].length + ">" + inline(m[2]) + "</h" + m[1].length + ">"); return; }
+      if (/^-{3,}\s*$/.test(line)) { flushP(); flushL(); out.push("<hr>"); return; }
+      if ((m = line.match(/^>\s?(.*)$/))) { flushP(); flushL(); out.push("<blockquote>" + inline(m[1]) + "</blockquote>"); return; }
+      if ((m = line.match(/^\s*[-*]\s+(.*)$/))) { flushP(); if (!list || list.t !== "ul") { flushL(); list = { t: "ul", items: [] }; } list.items.push(m[1]); return; }
+      if ((m = line.match(/^\s*\d+\.\s+(.*)$/))) { flushP(); if (!list || list.t !== "ol") { flushL(); list = { t: "ol", items: [] }; } list.items.push(m[1]); return; }
+      flushL(); para.push(line.trim());
+    });
+    flushP(); flushL();
+    return out.join("\n");
+  }
+  function renderPreview() {
+    var h = '<h1>' + esc(state.title || "Titel fehlt") + '</h1><p class="pill">' + esc(state.date) + "</p>";
+    if (state.excerpt) h += '<p><em>' + esc(state.excerpt) + "</em></p>";
+    $("preview").innerHTML = h + render(state.body);
+  }
+
+  function toast(msg) { $("toast").textContent = msg; setTimeout(function () { $("toast").textContent = ""; }, 2500); }
+  function copy(text, okMsg) {
+    function fallback() { var ta = $("body"); toast("Kopieren blockiert. Text markieren und mit Strg+C kopieren."); }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { toast(okMsg); }, fallback);
+    } else fallback();
+  }
+
+  function insertAtCursor(text) {
+    var ta = $("body"), s = ta.selectionStart, e = ta.selectionEnd, v = ta.value;
+    var t = text.replace(/\\n/g, "\n");
+    ta.value = v.slice(0, s) + t + v.slice(e);
+    ta.focus(); ta.selectionStart = ta.selectionEnd = s + t.length;
+    state.body = ta.value; save(); refresh();
+  }
+
+  /* Aufbau */
+  load();
+  $("f-title").value = state.title; $("f-date").value = state.date; $("f-slug").value = state.slug;
+  $("f-excerpt").value = state.excerpt; $("f-image").value = state.image; $("body").value = state.body;
+
+  var checks = $("checks");
+  CHECKS.forEach(function (txt, i) {
+    var d = document.createElement("div"); d.className = "check";
+    var cb = document.createElement("input"); cb.type = "checkbox"; cb.id = "chk" + i; cb.checked = !!state.checks[i];
+    var lb = document.createElement("label"); lb.htmlFor = cb.id; lb.textContent = txt;
+    cb.addEventListener("change", function () { state.checks[i] = cb.checked; save(); });
+    d.appendChild(cb); d.appendChild(lb); checks.appendChild(d);
+  });
+
+  $("f-title").addEventListener("input", function (e) {
+    state.title = e.target.value;
+    if (!state.slugTouched) { state.slug = slugify(state.title); $("f-slug").value = state.slug; }
+    save(); refresh();
+  });
+  $("f-slug").addEventListener("input", function (e) { state.slug = e.target.value.replace(/[^a-z0-9-]/g, ""); state.slugTouched = true; e.target.value = state.slug; save(); refresh(); });
+  $("f-date").addEventListener("input", function (e) { state.date = e.target.value; save(); });
+  $("f-excerpt").addEventListener("input", function (e) { state.excerpt = e.target.value; save(); });
+  $("f-image").addEventListener("input", function (e) { state.image = e.target.value; save(); });
+  $("body").addEventListener("input", function (e) { state.body = e.target.value; save(); refresh(); });
+
+  Array.prototype.forEach.call(document.querySelectorAll("[data-ins]"), function (b) {
+    b.addEventListener("click", function () { insertAtCursor(b.getAttribute("data-ins")); });
+  });
+  $("insOutline").addEventListener("click", function () {
+    var ta = $("body"); ta.value = ta.value.replace(/\s*$/, "\n") + OUTLINE; state.body = ta.value; save(); refresh(); toast("Gliederung angehängt.");
+  });
+
+  function setSeg(prev) {
+    $("seg-edit").setAttribute("aria-selected", String(!prev)); $("seg-prev").setAttribute("aria-selected", String(prev));
+    $("body").hidden = prev; $("preview").hidden = !prev;
+    if (prev) renderPreview();
+  }
+  $("seg-edit").addEventListener("click", function () { setSeg(false); });
+  $("seg-prev").addEventListener("click", function () { setSeg(true); });
+
+  $("copyAll").addEventListener("click", function () { copy(buildFile($("stripTodo") ? $("stripTodo").checked : true), "Ganze Datei kopiert."); });
+  $("copyBody").addEventListener("click", function () { copy($("stripTodo").checked ? stripTodos(state.body) : state.body, "Text kopiert."); });
+  var confirmReset = false;
+  $("reset").addEventListener("click", function () {
+    var b = $("reset");
+    if (!confirmReset) { confirmReset = true; b.textContent = "Wirklich verwerfen?"; setTimeout(function () { confirmReset = false; b.textContent = "Neu beginnen"; }, 3000); return; }
+    state = { title: "", date: today(), slug: "", slugTouched: false, excerpt: "", image: "", body: STARTER, checks: [] };
+    $("f-title").value = ""; $("f-date").value = state.date; $("f-slug").value = ""; $("f-excerpt").value = ""; $("f-image").value = ""; $("body").value = STARTER;
+    Array.prototype.forEach.call(checks.querySelectorAll("input"), function (c) { c.checked = false; });
+    confirmReset = false; b.textContent = "Neu beginnen"; save(); refresh(); setSeg(false);
+  });
+
+  /* Materialreiter */
+  var mats = ["quelle", "bewertung", "bezug", "plan"];
+  Array.prototype.forEach.call(document.querySelectorAll(".tabs-mat button"), function (b) {
+    b.addEventListener("click", function () {
+      mats.forEach(function (m) { $("m-" + m).hidden = (m !== b.dataset.m); });
+      Array.prototype.forEach.call(document.querySelectorAll(".tabs-mat button"), function (x) { x.setAttribute("aria-selected", String(x === b)); });
+    });
+  });
+  /* Hauptreiter (Handy) */
+  Array.prototype.forEach.call(document.querySelectorAll(".tabs-main button"), function (b) {
+    b.addEventListener("click", function () {
+      $("grid").dataset.view = b.dataset.view;
+      Array.prototype.forEach.call(document.querySelectorAll(".tabs-main button"), function (x) { x.setAttribute("aria-selected", String(x === b)); });
+    });
+  });
+
+  refresh();
+})();
+</script>
