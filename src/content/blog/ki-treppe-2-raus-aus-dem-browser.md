@@ -1,6 +1,6 @@
 ---
 title: "Meine KI-Treppe, Teil 2: Raus aus dem Browser – die KI bekommt einen eigenen Ordner"
-date: "2026-12-06"
+date: "2026-11-25"
 excerpt: "Im Browser-Chat kopierst du ständig hin und her. Ein KI-Programm auf dem Computer kann direkt in einem Ordner arbeiten, Dateien lesen und neue anlegen. So richtest du dir in 20 Minuten eine sichere Testumgebung ein."
 image: "/blog/blog/sym-telefon-schreibtisch.png"
 ---

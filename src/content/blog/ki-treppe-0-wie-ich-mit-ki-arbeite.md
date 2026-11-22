@@ -46,7 +46,7 @@ Für die erste Stufe brauchst du nur ein kostenloses Konto bei einem KI-Anbieter
 
 ## Wie die Reihe aufgebaut ist
 
-Jede Woche erscheint ein Teil. Damit du dich schnell zurechtfindest, sind alle Teile gleich aufgebaut:
+Zweimal pro Woche erscheint ein neuer Teil, sonntags und mittwochs. Damit du dich schnell zurechtfindest, sind alle Teile gleich aufgebaut:
 
 - **Das Problem:** eine Situation, die du wahrscheinlich kennst.
 - **Die Idee:** in einem Satz, mit einem Vergleich aus dem Alltag.

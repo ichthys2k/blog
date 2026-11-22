@@ -10,7 +10,7 @@ Neue Blogreihe: Meine KI-Treppe 🪜
 
 „Wie machst du das eigentlich mit KI?“ Das werde ich oft gefragt. Mein ganzes Setup auf einmal überfordert aber eher, das habe ich gemerkt. Deshalb erzähle ich es Stufe für Stufe.
 
-Sechs Stufen, jede klein, jede für sich nützlich. Du musst nicht oben ankommen, damit es sich lohnt. Ab jetzt jede Woche ein Teil, mit Beispielen aus der Schule, aber für alle verständlich.
+Sechs Stufen, jede klein, jede für sich nützlich. Du musst nicht oben ankommen, damit es sich lohnt. Ab jetzt zwei Teile pro Woche, mit Beispielen aus der Schule, aber für alle verständlich.
 
 👉 Link in Bio
 
@@ -18,7 +18,7 @@ Sechs Stufen, jede klein, jede für sich nützlich. Du musst nicht oben ankommen
 
 ---
 
-## Teil 1 · 29.11.2026 · insta-ki-treppe-1.png
+## Teil 1 · 22.11.2026 · insta-ki-treppe-1.png
 
 Stufe 1: Besser fragen.
 
@@ -32,7 +32,7 @@ Das empfiehlt inzwischen sogar Anthropic selbst, die Firma hinter Claude. Kostet
 
 ---
 
-## Teil 2 · 06.12.2026 · insta-ki-treppe-2.png
+## Teil 2 · 25.11.2026 · insta-ki-treppe-2.png
 
 Stufe 2: Raus aus dem Browser.
 
@@ -44,7 +44,7 @@ Schluss mit Kopieren, Einfügen, Herunterladen. Ein KI-Programm auf dem Computer
 
 ---
 
-## Teil 3 · 13.12.2026 · insta-ki-treppe-3.png
+## Teil 3 · 29.11.2026 · insta-ki-treppe-3.png
 
 Stufe 3: Spielregeln aufschreiben.
 
@@ -56,7 +56,7 @@ Jedes Mal erklärst du der KI aufs Neue, wer du bist und wie du es haben willst?
 
 ---
 
-## Teil 4 · 20.12.2026 · insta-ki-treppe-4.png
+## Teil 4 · 02.12.2026 · insta-ki-treppe-4.png
 
 Stufe 4: Ordnung, die die KI versteht. 🍫
 
@@ -68,7 +68,7 @@ Eine Tafel Schokolade ohne Verpackung isst du sofort. Eine in Zeitungspapier ver
 
 ---
 
-## Teil 5 · 27.12.2026 · insta-ki-treppe-5.png
+## Teil 5 · 06.12.2026 · insta-ki-treppe-5.png
 
 Stufe 5: Einmal erklären, immer wieder nutzen.
 
@@ -80,7 +80,7 @@ Elternbrief, Arbeitsblatt, Protokoll: Manche Aufgaben kommen immer wieder. Schre
 
 ---
 
-## Teil 6 · 03.01.2027 · insta-ki-treppe-6.png
+## Teil 6 · 09.12.2026 · insta-ki-treppe-6.png
 
 Stufe 6: Für Neugierige, mein komplettes System.
 

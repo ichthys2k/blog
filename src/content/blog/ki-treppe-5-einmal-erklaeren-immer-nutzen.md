@@ -1,6 +1,6 @@
 ---
 title: "Meine KI-Treppe, Teil 5: Einmal erklären, immer wieder nutzen"
-date: "2026-12-27"
+date: "2026-12-06"
 excerpt: "Elternbrief, Arbeitsblatt, Protokoll: Manche Aufgaben kommen immer wieder. Statt sie jedes Mal neu zu erklären, schreibst du sie einmal als Anleitung auf. So baust du deine erste Vorlage."
 image: "/blog/blog/sym-rezept.png"
 ---

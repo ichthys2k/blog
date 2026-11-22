@@ -1,6 +1,6 @@
 ---
 title: "Meine KI-Treppe, Teil 3: Spielregeln aufschreiben statt wiederholen"
-date: "2026-12-13"
+date: "2026-11-29"
 excerpt: "Jedes Mal erklärst du der KI aufs Neue, wer du bist und wie du es haben willst? Eine kleine Textdatei im Ordner erledigt das für dich. So schreibst du deine erste Regeldatei."
 image: "/blog/blog/sym-einarbeitungsmappe.png"
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Meine KI-Treppe, Teil 4: Ordnung, die die KI versteht"
-date: "2026-12-20"
+date: "2026-12-02"
 excerpt: "Warum eine Tafel Schokolade ohne Verpackung erklärt, welche Dateiformate sich für die Arbeit mit KI eignen. Und wie ein paar einfache Ordner- und Namensregeln dir und der KI viel Suchen ersparen."
 image: "/blog/blog/sym-schokolade.png"
 ---

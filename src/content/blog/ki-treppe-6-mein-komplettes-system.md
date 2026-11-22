@@ -1,6 +1,6 @@
 ---
 title: "Meine KI-Treppe, Teil 6: Für Neugierige – mein komplettes System"
-date: "2027-01-03"
+date: "2026-12-09"
 excerpt: "Zum Abschluss der Reihe zeige ich, wie meine Arbeit mit KI nach zwei Jahren aussieht: ein Ordnersystem für alles, Planung mit Status, automatischer Stundenplan. Kein Muss, sondern ein Blick nach oben auf der Treppe."
 image: "/blog/blog/sym-system.png"
 ---
