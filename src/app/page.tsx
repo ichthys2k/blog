@@ -112,7 +112,7 @@ export default async function Home() {
         </Link>
 
         {/* Großer Preis - Spans 2 columns */}
-        <Link href="https://lipponer.de/grosser-preis/" target="_blank" className="glass-card md:col-span-2 row-span-1 p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between group relative overflow-hidden gap-4">
+        <Link href="https://www.lipponer.de/grosser-preis/" target="_blank" className="glass-card md:col-span-2 row-span-1 p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between group relative overflow-hidden gap-4">
           <div className="absolute inset-0 bg-cover bg-left-top opacity-30 group-hover:opacity-60 transition-opacity duration-500 z-0" style={{ backgroundImage: "url('/blog/grosser-preis.png')" }}></div>
           <div className="absolute inset-0 bg-gradient-to-r from-zinc-900/90 via-zinc-900/80 to-transparent z-0"></div>
           

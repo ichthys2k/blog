@@ -31,7 +31,7 @@ export default function Navbar() {
   const projects = [
     { name: "Stroodle", description: "Smarter Event-Planer", url: "https://www.lipponer.de/stroodle/" },
     { name: "Todo.txt WebApp", description: "Aufgabenverwaltung", url: "https://www.lipponer.de/2do/" },
-    { name: "Großer Preis", description: "Unterrichts-Quizspiel", url: "https://lipponer.de/grosser-preis/" },
+    { name: "Großer Preis", description: "Unterrichts-Quizspiel", url: "https://www.lipponer.de/grosser-preis/" },
     { name: "Minigames & Clicker", description: "Spiele & Idle Games", url: "https://thecrazygerman.de/" }
   ];
 

@@ -9,7 +9,7 @@ excerpt: "Quiz-Spaß für den Unterricht: Mein neues Projekt 'Der Große Preis' 
 
 Es gibt Neuigkeiten! Ich freue mich, euch mein neuestes kleines Projekt vorstellen zu können, an dem ich in letzter Zeit gebastelt habe. 
 
-Vielleicht kennt ihr noch das klassische TV-Format oder habt im Unterricht schon mal ein "Jeopardy"-ähnliches Quiz gespielt. Genau dafür habe ich jetzt eine eigene, webbasierte Lösung entwickelt: **[Der Große Preis!](https://lipponer.de/grosser-preis/)**
+Vielleicht kennt ihr noch das klassische TV-Format oder habt im Unterricht schon mal ein "Jeopardy"-ähnliches Quiz gespielt. Genau dafür habe ich jetzt eine eigene, webbasierte Lösung entwickelt: **[Der Große Preis!](https://www.lipponer.de/grosser-preis/)**
 
 ### Worum geht's?
 "Der Große Preis" ist eine interaktive Quiz-Anwendung. Das Konzept ist simpel, aber bewährt: Es gibt verschiedene Kategorien mit Fragen in unterschiedlichen Schwierigkeitsgraden (und entsprechend unterschiedlichen Punktewerten von 20 bis 100). Die Schülerinnen und Schüler können in Teams (z.B. Team Rot gegen Team Blau) gegeneinander antreten, Kategorien wählen und ihr Wissen auf die Probe stellen.
@@ -23,7 +23,7 @@ Mit diesem Tool habe ich nun eine saubere, schnelle und einfach zu bedienende Ob
 
 ### Probiert es aus!
 Das Tool ist live und kann ab sofort genutzt werden. Schaut es euch gerne an:
-👉 **[Hier geht's zum Großen Preis](https://lipponer.de/grosser-preis/)**
+👉 **[Hier geht's zum Großen Preis](https://www.lipponer.de/grosser-preis/)**
 
 Ich bin gespannt auf euer Feedback! Wie immer gilt: Wenn ihr Fehler findet oder coole Ideen für neue Features habt, lasst es mich in den Kommentaren wissen oder sprecht mich direkt an. 
 
