@@ -47,7 +47,7 @@ Viele Spiele funktionieren auch mit **vielen Spielern**: Das Bibel-Quiz, der Kat
 
 - **Anleitung für jedes Spiel:** Wer eine Regel nicht kennt, findet sie direkt vor dem Start unter „So geht’s“.
 - **Als App installierbar:** Brett & Blatt lässt sich wie eine App auf den Startbildschirm legen und funktioniert danach größtenteils auch ohne Internet.
-- **Passende Stimmung:** Das Aussehen folgt dem Motto einer mittelalterlichen Taverne. Dazu gibt es Klänge und Hintergrundmusik. Die Stücke habe ich selbst mit Suno erzeugt (mehr dazu in meinem [Artikel über KI-Musik](/blog/der-geist-in-der-maschine-ki-musik/)).
+- **Passende Stimmung:** Das Aussehen folgt dem Motto einer mittelalterlichen Taverne. Dazu gibt es Klänge und Hintergrundmusik. Die Stücke habe ich selbst mit Suno erzeugt (mehr dazu in meinem [Artikel über KI-Musik](/blog/blog/der-geist-in-der-maschine-ki-musik/)).
 - **Datensparsam:** Keine Konten, kein freier Chat, keine Werbung, die Daten bleiben in der EU. Gerade bei Spielen für Kinder und Jugendliche ist mir das wichtig.
 
 ### Auch auf dem Handy

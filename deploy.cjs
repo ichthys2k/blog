@@ -3,9 +3,14 @@ const sftp = new Client();
 const path = require('path');
 const https = require('https');
 
+// Zielordner auf dem Server (SFTP-Wurzel = cornelius.lipponer.de) und Adresse von unzip.php.
+// Nach dem SSL-Zertifikat: UNZIP_URL=https://cornelius.lipponer.de/blog/unzip.php in .env
+const REMOTE_DIR = process.env.BLOG_REMOTE_DIR || '/blog';
+const UNZIP_URL = process.env.UNZIP_URL || 'http://cornelius.lipponer.de/blog/unzip.php';
+
 function triggerUnzip() {
   return new Promise((resolve, reject) => {
-    https.get('https://www.lipponer.de/blog/unzip.php', (res) => {
+    (UNZIP_URL.startsWith('http:') ? require('http') : https).get(UNZIP_URL, (res) => {
       let data = '';
       res.on('data', (d) => { data += d.toString(); });
       res.on('end', () => { resolve(data); });
@@ -31,8 +36,8 @@ async function main() {
     const phpLocal = path.join(__dirname, 'unzip.php');
     
     console.log('Uploading out.zip and unzip.php...');
-    await sftp.fastPut(zipLocal, '/out.zip');
-    await sftp.fastPut(phpLocal, '/unzip.php');
+    await sftp.fastPut(zipLocal, REMOTE_DIR + '/out.zip');
+    await sftp.fastPut(phpLocal, REMOTE_DIR + '/unzip.php');
     
     console.log('Upload complete! Triggering unzip...');
     const response = await triggerUnzip();
@@ -43,11 +48,11 @@ async function main() {
     }
 
     console.log('Cleaning up remote unzip.php and out.zip...');
-    if (await sftp.exists('/unzip.php')) {
-      await sftp.delete('/unzip.php');
+    if (await sftp.exists(REMOTE_DIR + '/unzip.php')) {
+      await sftp.delete(REMOTE_DIR + '/unzip.php');
     }
-    if (await sftp.exists('/out.zip')) {
-      await sftp.delete('/out.zip');
+    if (await sftp.exists(REMOTE_DIR + '/out.zip')) {
+      await sftp.delete(REMOTE_DIR + '/out.zip');
     }
     console.log('Cleanup complete! Server is clean and secure.');
   } catch (err) {

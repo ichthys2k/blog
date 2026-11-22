@@ -17,7 +17,7 @@ Vorweg ganz deutlich: **Du brauchst das nicht.** Wer auf Stufe 3 oder 5 stehen b
 
 Statt einer kleinen KI-Werkstatt habe ich inzwischen einen großen Ordner voller Markdown-Dateien. Ich bearbeite ihn mit dem kostenlosen Programm Obsidian, das solche Ordner „Vault“ nennt, also Tresor. Er liegt in einem Cloud-Speicher, damit ich ihn auf allen Geräten habe.
 
-Darin gibt es für jedes Fach Unterordner für Klassen, Stunden und Material, dazu Ordner für Projekte, Vorlagen, Andachten und Methoden. Weil alles einfacher Text ist (siehe [Teil 4](/blog/ki-treppe-4-ordnung-die-die-ki-versteht/)), kann die KI darin schnell suchen, lesen und neue Dateien anlegen.
+Darin gibt es für jedes Fach Unterordner für Klassen, Stunden und Material, dazu Ordner für Projekte, Vorlagen, Andachten und Methoden. Weil alles einfacher Text ist (siehe [Teil 4](/blog/blog/ki-treppe-4-ordnung-die-die-ki-versteht/)), kann die KI darin schnell suchen, lesen und neue Dateien anlegen.
 
 ## Was die KI von mir bekommt
 
@@ -45,7 +45,7 @@ Aus diesen Bausteinen ergibt sich eine Kette: Bildungsplan, dann eine Übersicht
 - **Aufgaben:** Meine Aufgabenliste ist eine einzige Textdatei, die ich mit der KI gemeinsam pflege.
 - **Erinnerung:** Claude kann sich merken, wer ich bin und wie ich arbeite. Ich kann einsehen und löschen, was es sich merkt. Schülerdaten gehören nicht hinein.
 
-Die Regeldateien aus [Teil 3](/blog/ki-treppe-3-spielregeln-aufschreiben/) habe ich für mehrere Programme mit gleichem Inhalt. So kann ich zwischen Claude und Gemini wechseln, ohne dass meine Regeln verloren gehen.
+Die Regeldateien aus [Teil 3](/blog/blog/ki-treppe-3-spielregeln-aufschreiben/) habe ich für mehrere Programme mit gleichem Inhalt. So kann ich zwischen Claude und Gemini wechseln, ohne dass meine Regeln verloren gehen.
 
 ## Was das kostet
 
@@ -70,10 +70,10 @@ Ich freue mich über Rückmeldungen: Auf welcher Stufe stehst du? Was hat funkti
 
 ![Die KI-Treppe, Stufe 6 „Mein System“ ist markiert](/blog/blog/ki-treppe-6.png)
 
-0. [Wie ich mit KI arbeite und warum du nicht alles davon brauchst](/blog/ki-treppe-0-wie-ich-mit-ki-arbeite/)
-1. [Besser fragen](/blog/ki-treppe-1-besser-fragen/)
-2. [Raus aus dem Browser](/blog/ki-treppe-2-raus-aus-dem-browser/)
-3. [Spielregeln aufschreiben](/blog/ki-treppe-3-spielregeln-aufschreiben/)
-4. [Ordnung, die die KI versteht](/blog/ki-treppe-4-ordnung-die-die-ki-versteht/)
-5. [Einmal erklären, immer wieder nutzen](/blog/ki-treppe-5-einmal-erklaeren-immer-nutzen/)
+0. [Wie ich mit KI arbeite und warum du nicht alles davon brauchst](/blog/blog/ki-treppe-0-wie-ich-mit-ki-arbeite/)
+1. [Besser fragen](/blog/blog/ki-treppe-1-besser-fragen/)
+2. [Raus aus dem Browser](/blog/blog/ki-treppe-2-raus-aus-dem-browser/)
+3. [Spielregeln aufschreiben](/blog/blog/ki-treppe-3-spielregeln-aufschreiben/)
+4. [Ordnung, die die KI versteht](/blog/blog/ki-treppe-4-ordnung-die-die-ki-versteht/)
+5. [Einmal erklären, immer wieder nutzen](/blog/blog/ki-treppe-5-einmal-erklaeren-immer-nutzen/)
 6. **Mein komplettes System** ← hier bist du jetzt

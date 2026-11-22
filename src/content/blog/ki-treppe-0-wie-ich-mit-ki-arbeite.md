@@ -67,4 +67,4 @@ Am Ende jedes Teils siehst du, auf welcher Stufe du gerade stehst.
 
 Keine Technikkenntnisse. Ein bisschen Neugier, ab und zu eine Viertelstunde Zeit und die Bereitschaft, etwas auszuprobieren, das am Anfang vielleicht nicht perfekt klappt.
 
-Weiter geht es direkt mit Stufe 1: [**Besser fragen**](/blog/ki-treppe-1-besser-fragen/). Wenn du Fragen hast oder mir erzählen willst, wo du gerade stehst, schreib mir gern.
+Weiter geht es direkt mit Stufe 1: [**Besser fragen**](/blog/blog/ki-treppe-1-besser-fragen/). Wenn du Fragen hast oder mir erzählen willst, wo du gerade stehst, schreib mir gern.

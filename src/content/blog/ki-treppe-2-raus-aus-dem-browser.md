@@ -9,7 +9,7 @@ image: "/blog/blog/sym-telefon-schreibtisch.png"
 
 ## Stufe 2 der Treppe
 
-In [Teil 1](/blog/ki-treppe-1-besser-fragen/) ging es darum, besser zu fragen. Heute machen wir den ersten Schritt aus dem Browser heraus: Die KI bekommt einen eigenen Arbeitsplatz auf deinem Computer.
+In [Teil 1](/blog/blog/ki-treppe-1-besser-fragen/) ging es darum, besser zu fragen. Heute machen wir den ersten Schritt aus dem Browser heraus: Die KI bekommt einen eigenen Arbeitsplatz auf deinem Computer.
 
 ## Das Problem: Kopieren, Einfügen, Herunterladen, Umbenennen
 

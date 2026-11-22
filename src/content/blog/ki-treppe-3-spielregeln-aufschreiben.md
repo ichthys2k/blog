@@ -9,7 +9,7 @@ image: "/blog/blog/sym-einarbeitungsmappe.png"
 
 ## Stufe 3 der Treppe
 
-In [Teil 2](/blog/ki-treppe-2-raus-aus-dem-browser/) hat die KI einen eigenen Ordner bekommen. Heute legen wir in diesen Ordner eine kleine Datei, die alles verändert: die Spielregeln.
+In [Teil 2](/blog/blog/ki-treppe-2-raus-aus-dem-browser/) hat die KI einen eigenen Ordner bekommen. Heute legen wir in diesen Ordner eine kleine Datei, die alles verändert: die Spielregeln.
 
 ## Das Problem: Jeden Tag dieselbe Einleitung
 

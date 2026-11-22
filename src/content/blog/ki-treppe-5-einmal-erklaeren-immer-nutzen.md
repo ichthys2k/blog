@@ -9,7 +9,7 @@ image: "/blog/blog/sym-rezept.png"
 
 ## Stufe 5 der Treppe
 
-In [Teil 4](/blog/ki-treppe-4-ordnung-die-die-ki-versteht/) hast du Ordnung in deinen Ordner gebracht. Heute geht es um Aufgaben, die immer wiederkommen, und wie du sie der KI ein für alle Mal erklärst.
+In [Teil 4](/blog/blog/ki-treppe-4-ordnung-die-die-ki-versteht/) hast du Ordnung in deinen Ordner gebracht. Heute geht es um Aufgaben, die immer wiederkommen, und wie du sie der KI ein für alle Mal erklärst.
 
 ## Das Problem: Der gute Auftrag ist weg
 

@@ -6,13 +6,13 @@ This version has breaking changes — APIs, conventions, and file structure may 
 
 # Blog-Workflow für KI-Agenten
 
-Dieses Repository enthält den statischen Next.js-Blog (`output: 'export'`, `basePath: '/blog'`), der unter `https://www.lipponer.de/blog` bei Strato gehostet wird.
+Dieses Repository enthält den statischen Next.js-Blog (`output: 'export'`, `basePath: '/blog'`), der unter `https://cornelius.lipponer.de/blog` bei Strato gehostet wird.
 
 ## Neuen Blog-Eintrag erstellen
 
 1. **Dateipfad & Slug:**
    - Neue Artikel als Markdown-Datei unter `src/content/blog/<slug>.md` anlegen.
-   - Der Dateiname (ohne `.md`) ist direkt der URL-Slug (`/blog/<slug>/`). Daher nur Kleinbuchstaben, Ziffern und Bindestriche verwenden (keine Leerzeichen, keine Umlaute).
+   - Der Dateiname (ohne `.md`) ist direkt der URL-Slug (`/blog/blog/<slug>/`). Daher nur Kleinbuchstaben, Ziffern und Bindestriche verwenden (keine Leerzeichen, keine Umlaute).
 2. **Frontmatter (YAML):**
    Jeder Artikel benötigt am Dateianfang folgendes Frontmatter (siehe [src/lib/posts.ts](src/lib/posts.ts)):
    ```yaml
@@ -41,7 +41,7 @@ Wenn ein Artikel erstellt oder geändert wurde und veröffentlicht werden soll:
    ```bash
    node zip.js && node --env-file=.env deploy.cjs
    ```
-   *(Lädt `out.zip` und `unzip.php` per SFTP hoch, entpackt auf `www.lipponer.de/blog` und räumt die temporären Dateien auf dem Server wieder auf.)*
+   *(Lädt `out.zip` und `unzip.php` per SFTP hoch, entpackt auf `www.lipponer.de/cornelius` (Adresse für unzip.php: `UNZIP_URL` in `.env`, Standard `https://cornelius.lipponer.de/blog/unzip.php`) und räumt die temporären Dateien auf dem Server wieder auf.)*
 3. **In das private Git-Repository pushen:**
    ```bash
    git add -A && git commit -m "Neuer Artikel: <Titel oder Slug>" && git push

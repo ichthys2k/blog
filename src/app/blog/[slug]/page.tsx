@@ -27,7 +27,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       }
     }
     
-    const siteUrl = 'https://www.lipponer.de';
+    const siteUrl = 'https://cornelius.lipponer.de';
     // If the image path is relative (e.g. starts with /blog), make it absolute
     const absoluteImageUrl = imageUrl 
       ? (imageUrl.startsWith('http') ? imageUrl : `${siteUrl}${imageUrl}`) 
@@ -39,7 +39,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       openGraph: {
         title: postData.title,
         description: postData.excerpt,
-        url: `${siteUrl}/blog/${slug}/`,
+        url: `${siteUrl}/blog/blog/${slug}/`,
         type: 'article',
         publishedTime: postData.date,
         images: [

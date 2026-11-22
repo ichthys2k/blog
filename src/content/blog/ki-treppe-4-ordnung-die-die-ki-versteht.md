@@ -9,7 +9,7 @@ image: "/blog/blog/sym-schokolade.png"
 
 ## Stufe 4 der Treppe
 
-In [Teil 3](/blog/ki-treppe-3-spielregeln-aufschreiben/) hast du der KI deine Regeln aufgeschrieben. Jetzt, wo sie in deinem Ordner arbeitet, wird eine Frage wichtig, die vorher egal war: Wie liegen die Dateien darin?
+In [Teil 3](/blog/blog/ki-treppe-3-spielregeln-aufschreiben/) hast du der KI deine Regeln aufgeschrieben. Jetzt, wo sie in deinem Ordner arbeitet, wird eine Frage wichtig, die vorher egal war: Wie liegen die Dateien darin?
 
 ## Das Problem: „Neues Dokument (3) final_neu.docx“
 

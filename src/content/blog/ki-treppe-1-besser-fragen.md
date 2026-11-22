@@ -9,7 +9,7 @@ image: "/blog/blog/sym-automat-kollegin.png"
 
 ## Stufe 1 der Treppe
 
-Im [Überblick zur Reihe](/blog/ki-treppe-0-wie-ich-mit-ki-arbeite/) habe ich die Treppe vorgestellt, über die wir Stufe für Stufe zu einer guten Arbeitsweise mit KI kommen. Heute geht es um die erste Stufe. Sie braucht keine Installation, kein Abo und keine Technik. Nur eine andere Art zu fragen.
+Im [Überblick zur Reihe](/blog/blog/ki-treppe-0-wie-ich-mit-ki-arbeite/) habe ich die Treppe vorgestellt, über die wir Stufe für Stufe zu einer guten Arbeitsweise mit KI kommen. Heute geht es um die erste Stufe. Sie braucht keine Installation, kein Abo und keine Technik. Nur eine andere Art zu fragen.
 
 ## Das Problem: Wir reden mit der KI wie mit einem Automaten
 
