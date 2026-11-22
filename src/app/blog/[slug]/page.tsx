@@ -31,7 +31,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     // If the image path is relative (e.g. starts with /blog), make it absolute
     const absoluteImageUrl = imageUrl 
       ? (imageUrl.startsWith('http') ? imageUrl : `${siteUrl}${imageUrl}`) 
-      : `${siteUrl}/blog/kochbuch_bg.png`; // Fallback image
+      : `${siteUrl}/kochbuch_bg.png`; // Fallback image
 
     return {
       title: `${postData.title} | Cornelius Lipponer`,
@@ -39,7 +39,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       openGraph: {
         title: postData.title,
         description: postData.excerpt,
-        url: `${siteUrl}/blog/blog/${slug}/`,
+        url: `${siteUrl}/blog/${slug}/`,
         type: 'article',
         publishedTime: postData.date,
         images: [

@@ -4,9 +4,9 @@ const path = require('path');
 const https = require('https');
 
 // Zielordner auf dem Server (SFTP-Wurzel = cornelius.lipponer.de) und Adresse von unzip.php.
-// Nach dem SSL-Zertifikat: UNZIP_URL=https://cornelius.lipponer.de/blog/unzip.php in .env
-const REMOTE_DIR = process.env.BLOG_REMOTE_DIR || '/blog';
-const UNZIP_URL = process.env.UNZIP_URL || 'http://cornelius.lipponer.de/blog/unzip.php';
+// Nach dem SSL-Zertifikat: UNZIP_URL=https://cornelius.lipponer.de/unzip.php in .env
+const REMOTE_DIR = process.env.BLOG_REMOTE_DIR || '';
+const UNZIP_URL = process.env.UNZIP_URL || 'http://cornelius.lipponer.de/unzip.php';
 
 function triggerUnzip() {
   return new Promise((resolve, reject) => {

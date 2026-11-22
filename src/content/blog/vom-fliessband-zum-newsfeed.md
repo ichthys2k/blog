@@ -4,7 +4,7 @@ date: "2026-07-14"
 excerpt: "Manchmal dreht sich die Welt schneller, als wir laufen können. Warum der Übergang von der Industrie- zur Digitalzeit unsere Seele überfordert."
 ---
 
-![Digitaler Schwindel](/blog/blog/digitaler-schwindel.jpg)
+![Digitaler Schwindel](/blog/digitaler-schwindel.jpg)
 
 Manchmal stehe ich im Trubel des Alltags und habe das Gefühl, die Welt dreht sich wesentlich schneller, als ich eigentlich laufen kann. Zwischen unzähligen Benachrichtigungen, ständiger Erreichbarkeit und dem Versuch, allem und jedem gerecht zu werden, stellt sich oft ein leises, aber spürbares Gefühl der Desorientierung ein. Ein innerer Schwindel. 
 

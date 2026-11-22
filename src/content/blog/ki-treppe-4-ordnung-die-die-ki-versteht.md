@@ -2,20 +2,20 @@
 title: "Meine KI-Treppe, Teil 4: Ordnung, die die KI versteht"
 date: "2026-12-02"
 excerpt: "Warum eine Tafel Schokolade ohne Verpackung erklärt, welche Dateiformate sich für die Arbeit mit KI eignen. Und wie ein paar einfache Ordner- und Namensregeln dir und der KI viel Suchen ersparen."
-image: "/blog/blog/sym-schokolade.png"
+image: "/blog/sym-schokolade.png"
 ---
 
-![Links eine ausgepackte Tafel Schokolade für offene Formate, rechts eine verschnürte Packung für proprietäre Formate](/blog/blog/sym-schokolade.png)
+![Links eine ausgepackte Tafel Schokolade für offene Formate, rechts eine verschnürte Packung für proprietäre Formate](/blog/sym-schokolade.png)
 
 ## Stufe 4 der Treppe
 
-In [Teil 3](/blog/blog/ki-treppe-3-spielregeln-aufschreiben/) hast du der KI deine Regeln aufgeschrieben. Jetzt, wo sie in deinem Ordner arbeitet, wird eine Frage wichtig, die vorher egal war: Wie liegen die Dateien darin?
+In [Teil 3](/blog/ki-treppe-3-spielregeln-aufschreiben/) hast du der KI deine Regeln aufgeschrieben. Jetzt, wo sie in deinem Ordner arbeitet, wird eine Frage wichtig, die vorher egal war: Wie liegen die Dateien darin?
 
 ## Das Problem: „Neues Dokument (3) final_neu.docx“
 
 Die meisten Ordner wachsen wild. Dateinamen wie „Arbeitsblatt neu“, „Arbeitsblatt neu 2“ oder „Entwurf final final“ kennt jeder. Für dich ist das lästig. Für die KI ist es noch schwieriger: Sie muss raten, welche Datei die richtige ist.
 
-![Vorher chaotische Dateinamen, nachher Dateinamen mit Datum vorn und sprechendem Namen](/blog/blog/sym-dateinamen.png)
+![Vorher chaotische Dateinamen, nachher Dateinamen mit Datum vorn und sprechendem Namen](/blog/sym-dateinamen.png)
 
 ## Die Idee: Schokolade ohne Verpackung
 
@@ -72,7 +72,7 @@ Die KI liest und schreibt nicht in ganzen Wörtern, sondern in kleinen Stücken,
 
 ## Wo stehst du jetzt?
 
-![Die KI-Treppe, Stufe 4 „Ordnung“ ist markiert](/blog/blog/ki-treppe-4.png)
+![Die KI-Treppe, Stufe 4 „Ordnung“ ist markiert](/blog/ki-treppe-4.png)
 
 1. Besser fragen
 2. Raus aus dem Browser

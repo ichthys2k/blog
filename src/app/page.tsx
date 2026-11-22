@@ -43,7 +43,7 @@ export default async function Home() {
 
         {/* Stroodle Project */}
         <Link href="https://www.lipponer.de/stroodle/" target="_blank" className="glass-card md:col-span-1 md:row-span-2 p-8 flex flex-col justify-between group overflow-hidden relative">
-          <div className="absolute inset-0 bg-cover bg-center opacity-30 group-hover:opacity-50 transition-opacity duration-500 z-0" style={{ backgroundImage: "url('/blog/stroodle_bg.png')" }}></div>
+          <div className="absolute inset-0 bg-cover bg-center opacity-30 group-hover:opacity-50 transition-opacity duration-500 z-0" style={{ backgroundImage: "url('/stroodle_bg.png')" }}></div>
           <div className="absolute inset-0 bg-gradient-to-t from-zinc-900/90 to-zinc-900/20 z-0"></div>
           
           <div className="absolute -right-6 -top-6 text-[100px] opacity-10 group-hover:scale-110 transition-transform duration-500 z-10">📅</div>
@@ -101,7 +101,7 @@ export default async function Home() {
 
         {/* Kochbuch */}
         <Link href="https://thecrazygerman.de/kochbuch/" target="_blank" className="glass-card col-span-1 row-span-1 p-6 flex flex-col justify-between group relative overflow-hidden">
-          <div className="absolute inset-0 bg-cover bg-center opacity-30 group-hover:opacity-60 transition-opacity duration-500 z-0" style={{ backgroundImage: "url('/blog/kochbuch_bg.png')" }}></div>
+          <div className="absolute inset-0 bg-cover bg-center opacity-30 group-hover:opacity-60 transition-opacity duration-500 z-0" style={{ backgroundImage: "url('/kochbuch_bg.png')" }}></div>
           <div className="absolute inset-0 bg-gradient-to-t from-zinc-900/90 to-transparent z-0"></div>
           
           <div className="text-3xl relative z-10 drop-shadow-lg">👨‍🍳</div>
@@ -133,7 +133,7 @@ export default async function Home() {
 
         {/* Brett & Blatt - Spielesammlung */}
         <div className="glass-card md:col-span-3 lg:col-span-4 p-5 md:p-6 flex flex-col lg:flex-row items-start lg:items-center justify-between group relative overflow-hidden gap-5 border border-amber-600/30 hover:border-amber-500/60 transition-all duration-500">
-          <div className="absolute inset-0 bg-cover bg-center opacity-50 group-hover:opacity-70 transition-opacity duration-700 z-0 pointer-events-none" style={{ backgroundImage: "url('/blog/blog/brett-und-blatt-poker.jpg')" }} />
+          <div className="absolute inset-0 bg-cover bg-center opacity-50 group-hover:opacity-70 transition-opacity duration-700 z-0 pointer-events-none" style={{ backgroundImage: "url('/blog/brett-und-blatt-poker.jpg')" }} />
           <div className="absolute inset-0 bg-gradient-to-r from-zinc-950/95 via-zinc-900/70 to-zinc-950/20 z-0 pointer-events-none" />
 
           <div className="relative z-10 max-w-2xl">

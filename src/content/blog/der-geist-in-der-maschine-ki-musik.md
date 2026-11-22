@@ -2,10 +2,10 @@
 title: "Der Geist in der Maschine: Zwischen Schöpfung, Ethik und Cyber-Gospel mit Suno"
 date: "2026-09-04"
 excerpt: "Wenn Algorithmen komponieren, gerät unser Kunstbegriff ins Wanken. Ein Erfahrungsbericht über generative KI-Musik zwischen Urheberrechtsfragen, dem Verlust des Handwerks und dem Versuch, der Maschine eine theologische Seele einzuhauchen."
-image: "/blog/blog/ki_musik_suno_header.jpg"
+image: "/blog/ki_musik_suno_header.jpg"
 ---
 
-![Der Geist in der Maschine: Zwischen historischer Sakralkunst und cybernetischer Klangerzeugung](/blog/blog/ki_musik_suno_header.jpg)
+![Der Geist in der Maschine: Zwischen historischer Sakralkunst und cybernetischer Klangerzeugung](/blog/ki_musik_suno_header.jpg)
 
 Die Sommerferien boten mir in diesem Jahr neben der nötigen Erholung und Vorbereitung auf das neue Schuljahr ein Experimentierfeld ganz eigener Art: Ich habe mir ein Premium-Abonnement bei der KI-Musikplattform **Suno** geholt. 
 
@@ -117,7 +117,7 @@ Die Bibel idealisiert ihre Protagonisten nicht, sondern stellt auch menschliche 
 
 ### Säule 2: Ein ganzes Bibelbuch als elektronische Klangreise – Das Hohelied Salomos in 20 Facetten
 
-![Songs of Salomon – The Sulamith Collective: Kosmische und irdische Liebe im Hohelied Salomos](/blog/blog/Gemini_Generated_Image_ktarbmktarbmktar.jpeg)
+![Songs of Salomon – The Sulamith Collective: Kosmische und irdische Liebe im Hohelied Salomos](/blog/Gemini_Generated_Image_ktarbmktarbmktar.jpeg)
 
 Wie weit kann man die kreative Freiheit treiben, wenn man ein einzelnes biblisches Buch nicht nur punktuell zitiert, sondern systematisch klanglich durchdekliniert?
 

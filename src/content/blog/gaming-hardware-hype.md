@@ -4,7 +4,7 @@ date: "2026-05-17"
 excerpt: "Brauchst du wirklich eine 150-Euro-Maus und einen Racing-Seat für mehr FPS? Warum das Label 'Gaming' oft nur Marketing ist."
 ---
 
-![Die große Gaming-Lüge](/blog/blog/gaming_hardware_header.jpg)
+![Die große Gaming-Lüge](/blog/gaming_hardware_header.jpg)
 
 Kennt ihr das? Ihr schaut YouTube oder Twitch und seht diese krassen Setups: Alles leuchtet in bunten RGB-Farben, der Streamer sitzt im fetten Racing-Seat und zockt mit der neuesten „Pro-Esports“-Maus. Man bekommt sofort das Gefühl: *„Wenn ich das Zeug auch hätte, wäre ich in Valorant oder Fortnite direkt doppelt so gut!“*
 

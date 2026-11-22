@@ -2,14 +2,14 @@
 title: "Meine KI-Treppe, Teil 1: Besser fragen – Absicht statt Einzelanweisungen"
 date: "2026-11-22"
 excerpt: "Du brauchst kein kompliziertes Setup, um mit KI besser zu arbeiten. Die erste Stufe kostet nichts und dauert 15 Minuten: der KI sagen, was du eigentlich willst. Sogar Anthropic rät inzwischen, alte Prompt-Tricks abzulegen."
-image: "/blog/blog/sym-automat-kollegin.png"
+image: "/blog/sym-automat-kollegin.png"
 ---
 
-![Links ein Fahrkartenautomat mit Knöpfen, rechts zwei Personen mit einer Sprechblase: Für wen ist es? Wozu brauche ich es? Woran hakt es?](/blog/blog/sym-automat-kollegin.png)
+![Links ein Fahrkartenautomat mit Knöpfen, rechts zwei Personen mit einer Sprechblase: Für wen ist es? Wozu brauche ich es? Woran hakt es?](/blog/sym-automat-kollegin.png)
 
 ## Stufe 1 der Treppe
 
-Im [Überblick zur Reihe](/blog/blog/ki-treppe-0-wie-ich-mit-ki-arbeite/) habe ich die Treppe vorgestellt, über die wir Stufe für Stufe zu einer guten Arbeitsweise mit KI kommen. Heute geht es um die erste Stufe. Sie braucht keine Installation, kein Abo und keine Technik. Nur eine andere Art zu fragen.
+Im [Überblick zur Reihe](/blog/ki-treppe-0-wie-ich-mit-ki-arbeite/) habe ich die Treppe vorgestellt, über die wir Stufe für Stufe zu einer guten Arbeitsweise mit KI kommen. Heute geht es um die erste Stufe. Sie braucht keine Installation, kein Abo und keine Technik. Nur eine andere Art zu fragen.
 
 ## Das Problem: Wir reden mit der KI wie mit einem Automaten
 
@@ -67,7 +67,7 @@ So macht die KI nicht deine Hausaufgaben, sondern übt mit dir.
 3. **Format:** Arbeitsblatt, Tabelle, Elternbrief, Folien? Wie lang?
 4. **Wann nachfragen:** „Wenn dir etwas fehlt, frag nach.“ Dieser eine Satz verhindert viele Fehlschüsse.
 
-![Vier Karten: Ziel und Zweck, Rahmen, Format, Wann nachfragen](/blog/blog/sym-vier-zutaten.png)
+![Vier Karten: Ziel und Zweck, Rahmen, Format, Wann nachfragen](/blog/sym-vier-zutaten.png)
 
 ## In 15 Minuten ausprobieren
 
@@ -98,7 +98,7 @@ In Claude und in Google Antigravity kannst du einstellen, wie viel Aufwand das M
 
 ## Wo stehst du jetzt?
 
-![Die KI-Treppe, Stufe 1 „Besser fragen“ ist markiert](/blog/blog/ki-treppe-1.png)
+![Die KI-Treppe, Stufe 1 „Besser fragen“ ist markiert](/blog/ki-treppe-1.png)
 
 1. **Besser fragen** ← hier bist du jetzt
 2. Raus aus dem Browser: Die KI bekommt einen eigenen Ordner

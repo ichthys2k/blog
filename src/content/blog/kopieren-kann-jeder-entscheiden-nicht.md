@@ -2,7 +2,7 @@
 title: "Kopieren kann jeder, Entscheiden nicht"
 date: "2026-11-08"
 excerpt: "Ein Entwickler baut mit KI Photoshop nach, Fans bauen Konsolenspiele auf den PC um. Heißt das, dass Programmieren bald überflüssig ist? Eher nicht. Warum, erkläre ich hier."
-image: "/blog/blog/photocraft-oberflaeche.jpg"
+image: "/blog/photocraft-oberflaeche.jpg"
 ---
 
 ## Ein Programm in ein paar Tagen nachgebaut?
@@ -18,12 +18,12 @@ PhotoCraft sieht Photoshop ähnlich und hat viele bekannte Funktionen, zum Beisp
 Wichtig: Die meisten Zahlen kommen vom Projekt selbst. Niemand Unabhängiges hat sie genau nachgeprüft. Du solltest also vorsichtig sein, wenn jemand sagt, etwas sei „99 Prozent fertig“.
 
 <figure>
-  <img src="/blog/blog/photoshop-oberflaeche.jpg" alt="Die Oberfläche von Adobe Photoshop 2026 mit einem geöffneten Foto, Werkzeugleiste links und Ebenen-Bedienfeld rechts" />
+  <img src="/blog/photoshop-oberflaeche.jpg" alt="Die Oberfläche von Adobe Photoshop 2026 mit einem geöffneten Foto, Werkzeugleiste links und Ebenen-Bedienfeld rechts" />
   <figcaption>Abbildung 1: So sieht Adobe Photoshop 2026 aus. Quelle: <a href="https://commons.wikimedia.org/wiki/File:Photoshop-screenshot.jpg">Wikimedia Commons</a>.</figcaption>
 </figure>
 
 <figure>
-  <img src="/blog/blog/photocraft-oberflaeche.jpg" alt="Die Oberfläche von PhotoCraft Version 0.9.0 mit geöffnetem Info-Fenster, Werkzeugleiste links und Ebenen-Bedienfeld rechts" />
+  <img src="/blog/photocraft-oberflaeche.jpg" alt="Die Oberfläche von PhotoCraft Version 0.9.0 mit geöffnetem Info-Fenster, Werkzeugleiste links und Ebenen-Bedienfeld rechts" />
   <figcaption>Abbildung 2: Der Nachbau PhotoCraft in Version 0.9.0 (Stand 14. Oktober 2026). Die Oberfläche ähnelt Photoshop deutlich. Quelle: <a href="https://commons.wikimedia.org/wiki/File:2026-10-15_Photocraft_Screenshot_2026-10-15_161509.png">Wikimedia Commons</a>.</figcaption>
 </figure>
 

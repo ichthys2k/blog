@@ -2,14 +2,14 @@
 title: "Meine KI-Treppe, Teil 2: Raus aus dem Browser – die KI bekommt einen eigenen Ordner"
 date: "2026-11-25"
 excerpt: "Im Browser-Chat kopierst du ständig hin und her. Ein KI-Programm auf dem Computer kann direkt in einem Ordner arbeiten, Dateien lesen und neue anlegen. So richtest du dir in 20 Minuten eine sichere Testumgebung ein."
-image: "/blog/blog/sym-telefon-schreibtisch.png"
+image: "/blog/sym-telefon-schreibtisch.png"
 ---
 
-![Links ein Smartphone mit Chatblasen, rechts ein Schreibtisch mit den Ordnern Material und Entwürfe](/blog/blog/sym-telefon-schreibtisch.png)
+![Links ein Smartphone mit Chatblasen, rechts ein Schreibtisch mit den Ordnern Material und Entwürfe](/blog/sym-telefon-schreibtisch.png)
 
 ## Stufe 2 der Treppe
 
-In [Teil 1](/blog/blog/ki-treppe-1-besser-fragen/) ging es darum, besser zu fragen. Heute machen wir den ersten Schritt aus dem Browser heraus: Die KI bekommt einen eigenen Arbeitsplatz auf deinem Computer.
+In [Teil 1](/blog/ki-treppe-1-besser-fragen/) ging es darum, besser zu fragen. Heute machen wir den ersten Schritt aus dem Browser heraus: Die KI bekommt einen eigenen Arbeitsplatz auf deinem Computer.
 
 ## Das Problem: Kopieren, Einfügen, Herunterladen, Umbenennen
 
@@ -71,7 +71,7 @@ Ein **Chatbot** antwortet im Gespräch. Ein **Agent** kann selbst etwas tun: Dat
 
 ## Wo stehst du jetzt?
 
-![Die KI-Treppe, Stufe 2 „Eigener Ordner“ ist markiert](/blog/blog/ki-treppe-2.png)
+![Die KI-Treppe, Stufe 2 „Eigener Ordner“ ist markiert](/blog/ki-treppe-2.png)
 
 1. Besser fragen
 2. **Raus aus dem Browser** ← hier bist du jetzt

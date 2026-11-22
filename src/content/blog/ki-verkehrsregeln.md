@@ -4,7 +4,7 @@ date: "2026-06-29"
 excerpt: "Fühlt sich das Thema KI für dich bedrohlich und chaotisch an? Gut so, dein Instinkt täuscht dich nicht. Aber warum bloßes Wegschauen jetzt der gefährlichste Fehler ist."
 ---
 
-![Chaos der frühen Autos](/blog/blog/Gemini_Generated_Image_k9b6huk9b6huk9b6.png)
+![Chaos der frühen Autos](/blog/Gemini_Generated_Image_k9b6huk9b6huk9b6.png)
 
 Stell dir vor, du lebst Anfang des 20. Jahrhunderts. Deine Stadt ist für Fußgänger, Pferdekutschen und Handkarren gebaut. Das Leben läuft in einem gemächlichen, berechenbaren Rhythmus. Und plötzlich tauchen diese lauten, schnellen, nach Benzin stinkenden Maschinen auf: die ersten Automobile.
 

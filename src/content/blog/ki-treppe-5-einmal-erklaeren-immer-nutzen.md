@@ -2,14 +2,14 @@
 title: "Meine KI-Treppe, Teil 5: Einmal erklären, immer wieder nutzen"
 date: "2026-12-06"
 excerpt: "Elternbrief, Arbeitsblatt, Protokoll: Manche Aufgaben kommen immer wieder. Statt sie jedes Mal neu zu erklären, schreibst du sie einmal als Anleitung auf. So baust du deine erste Vorlage."
-image: "/blog/blog/sym-rezept.png"
+image: "/blog/sym-rezept.png"
 ---
 
-![Eine Rezeptkarte „Vorlage: Elternbrief“, aus der mehrere fertige Elternbriefe entstehen](/blog/blog/sym-rezept.png)
+![Eine Rezeptkarte „Vorlage: Elternbrief“, aus der mehrere fertige Elternbriefe entstehen](/blog/sym-rezept.png)
 
 ## Stufe 5 der Treppe
 
-In [Teil 4](/blog/blog/ki-treppe-4-ordnung-die-die-ki-versteht/) hast du Ordnung in deinen Ordner gebracht. Heute geht es um Aufgaben, die immer wiederkommen, und wie du sie der KI ein für alle Mal erklärst.
+In [Teil 4](/blog/ki-treppe-4-ordnung-die-die-ki-versteht/) hast du Ordnung in deinen Ordner gebracht. Heute geht es um Aufgaben, die immer wiederkommen, und wie du sie der KI ein für alle Mal erklärst.
 
 ## Das Problem: Der gute Auftrag ist weg
 
@@ -86,7 +86,7 @@ Manchmal erfindet eine KI etwas, das überzeugend klingt, aber falsch ist: eine 
 
 ## Wo stehst du jetzt?
 
-![Die KI-Treppe, Stufe 5 „Vorlagen“ ist markiert](/blog/blog/ki-treppe-5.png)
+![Die KI-Treppe, Stufe 5 „Vorlagen“ ist markiert](/blog/ki-treppe-5.png)
 
 1. Besser fragen
 2. Raus aus dem Browser
