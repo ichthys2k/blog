@@ -2,10 +2,10 @@
 title: "Meine KI-Treppe, Teil 5: Einmal erklären, immer wieder nutzen"
 date: "2026-12-27"
 excerpt: "Elternbrief, Arbeitsblatt, Protokoll: Manche Aufgaben kommen immer wieder. Statt sie jedes Mal neu zu erklären, schreibst du sie einmal als Anleitung auf. So baust du deine erste Vorlage."
-image: "/blog/blog/ki-treppe-5.png"
+image: "/blog/blog/sym-rezept.png"
 ---
 
-![Die KI-Treppe, Stufe 5 „Vorlagen“ ist markiert](/blog/blog/ki-treppe-5.png)
+![Eine Rezeptkarte „Vorlage: Elternbrief“, aus der mehrere fertige Elternbriefe entstehen](/blog/blog/sym-rezept.png)
 
 ## Stufe 5 der Treppe
 
@@ -20,8 +20,6 @@ Du hast endlich einen Auftrag formuliert, mit dem das Arbeitsblatt richtig gut g
 Wer ein Gericht oft kocht, schreibt sich irgendwann das Rezept auf. Dann gelingt es jedes Mal gleich, und man kann es sogar jemand anderem in die Hand drücken.
 
 Genau das machst du für die KI: Für jede wiederkehrende Aufgabe schreibst du eine kurze Anleitung in eine Textdatei. Wenn du die Aufgabe brauchst, sagst du nur noch: „Mach das nach der Anleitung.“
-
-![Eine Rezeptkarte „Vorlage: Elternbrief“, aus der mehrere fertige Elternbriefe entstehen](/blog/blog/sym-rezept.png)
 
 ## Unterschied zur Regeldatei
 
@@ -87,6 +85,8 @@ Vorlagen beschreiben Abläufe, keine Personen. Keine echten Namen, Adressen oder
 Manchmal erfindet eine KI etwas, das überzeugend klingt, aber falsch ist: eine Quelle, eine Zahl, ein Zitat. Das nennt man **Halluzination**. Gute Modelle tun das seltener als früher, aber es passiert. Eine gute Vorlage kann vorbeugen, etwa mit der Zeile: „Wenn du dir bei einer Angabe nicht sicher bist, schreib das dazu.“ Prüfen musst du trotzdem selbst.
 
 ## Wo stehst du jetzt?
+
+![Die KI-Treppe, Stufe 5 „Vorlagen“ ist markiert](/blog/blog/ki-treppe-5.png)
 
 1. Besser fragen
 2. Raus aus dem Browser

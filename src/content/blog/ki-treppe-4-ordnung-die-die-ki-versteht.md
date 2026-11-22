@@ -2,10 +2,10 @@
 title: "Meine KI-Treppe, Teil 4: Ordnung, die die KI versteht"
 date: "2026-12-20"
 excerpt: "Warum eine Tafel Schokolade ohne Verpackung erklärt, welche Dateiformate sich für die Arbeit mit KI eignen. Und wie ein paar einfache Ordner- und Namensregeln dir und der KI viel Suchen ersparen."
-image: "/blog/blog/ki-treppe-4.png"
+image: "/blog/blog/sym-schokolade.png"
 ---
 
-![Die KI-Treppe, Stufe 4 „Ordnung“ ist markiert](/blog/blog/ki-treppe-4.png)
+![Links eine ausgepackte Tafel Schokolade für offene Formate, rechts eine verschnürte Packung für proprietäre Formate](/blog/blog/sym-schokolade.png)
 
 ## Stufe 4 der Treppe
 
@@ -20,8 +20,6 @@ Die meisten Ordner wachsen wild. Dateinamen wie „Arbeitsblatt neu“, „Arbei
 ## Die Idee: Schokolade ohne Verpackung
 
 Stell dir zwei Tafeln Schokolade vor. Die eine liegt ausgepackt vor dir, du kannst sofort ein Stück abbrechen. Die andere ist in Zeitungspapier gewickelt und verschnürt. Essen kannst du sie auch, aber erst nach mühsamem Auspacken.
-
-![Links eine ausgepackte Tafel Schokolade für offene Formate, rechts eine verschnürte Packung für proprietäre Formate](/blog/blog/sym-schokolade.png)
 
 So geht es der KI mit Dateien:
 
@@ -73,6 +71,8 @@ Auch mit guter Ordnung gilt: keine persönlichen Daten anderer Menschen und kein
 Die KI liest und schreibt nicht in ganzen Wörtern, sondern in kleinen Stücken, den **Token**. Ein langes deutsches Wort wie „Unterrichtsvorbereitung“ zerfällt in mehrere davon. Nach Token wird abgerechnet und begrenzt. Darum ist die ausgepackte Schokolade auch günstiger: Offene Formate brauchen weniger Token als verschnürte.
 
 ## Wo stehst du jetzt?
+
+![Die KI-Treppe, Stufe 4 „Ordnung“ ist markiert](/blog/blog/ki-treppe-4.png)
 
 1. Besser fragen
 2. Raus aus dem Browser

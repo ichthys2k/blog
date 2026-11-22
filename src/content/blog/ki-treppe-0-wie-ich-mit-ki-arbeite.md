@@ -2,10 +2,10 @@
 title: "Meine KI-Treppe, Teil 0: Wie ich mit KI arbeite und warum du nicht alles davon brauchst"
 date: "2026-11-22"
 excerpt: "Ich arbeite seit zwei Jahren täglich mit KI. Mein Setup wirkt von außen kompliziert, ist aber Stufe für Stufe gewachsen. In dieser Reihe zeige ich dir die Treppe: jede Stufe klein, jede für sich nützlich."
-image: "/blog/blog/ki-treppe-0.png"
+image: "/blog/blog/sym-haus-treppe.png"
 ---
 
-![Die KI-Treppe mit sechs Stufen: Besser fragen, eigener Ordner, Spielregeln, Ordnung, Vorlagen, mein System](/blog/blog/ki-treppe-0.png)
+![Links ein Haus mit vielen Räumen, rechts eine Treppe mit sechs Stufen, auf der ersten steht eine Person](/blog/blog/sym-haus-treppe.png)
 
 ## „Wie machst du das eigentlich?“
 
@@ -31,7 +31,7 @@ Mein Zeitgewinn liegt nicht darin, dass ich weniger denke. Ich verbringe weniger
 
 Statt dir das ganze Haus zu zeigen, gehen wir in dieser Reihe Stufe für Stufe nach oben. Jede Stufe ist für sich nützlich. Du kannst auf jeder Stufe stehen bleiben, und es hat sich trotzdem gelohnt.
 
-![Links ein Haus mit vielen Räumen, rechts eine Treppe mit sechs Stufen, auf der ersten steht eine Person](/blog/blog/sym-haus-treppe.png)
+![Die KI-Treppe mit sechs Stufen: Besser fragen, eigener Ordner, Spielregeln, Ordnung, Vorlagen, mein System](/blog/blog/ki-treppe-0.png)
 
 | Stufe | Thema | Was du danach kannst |
 |---|---|---|

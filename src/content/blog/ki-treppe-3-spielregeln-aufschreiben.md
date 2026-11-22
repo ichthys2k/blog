@@ -2,10 +2,10 @@
 title: "Meine KI-Treppe, Teil 3: Spielregeln aufschreiben statt wiederholen"
 date: "2026-12-13"
 excerpt: "Jedes Mal erklärst du der KI aufs Neue, wer du bist und wie du es haben willst? Eine kleine Textdatei im Ordner erledigt das für dich. So schreibst du deine erste Regeldatei."
-image: "/blog/blog/ki-treppe-3.png"
+image: "/blog/blog/sym-einarbeitungsmappe.png"
 ---
 
-![Die KI-Treppe, Stufe 3 „Spielregeln“ ist markiert](/blog/blog/ki-treppe-3.png)
+![Eine Mappe CLAUDE.md mit fünf abgehakten Punkten, die die KI bei jedem Start liest](/blog/blog/sym-einarbeitungsmappe.png)
 
 ## Stufe 3 der Treppe
 
@@ -20,8 +20,6 @@ In [Teil 2](/blog/ki-treppe-2-raus-aus-dem-browser/) hat die KI einen eigenen Or
 Wenn eine neue Kollegin anfängt, bekommt sie eine Einarbeitungsmappe: wie wir hier arbeiten, was wichtig ist, was tabu ist. Sie liest sie einmal und weiß Bescheid.
 
 Für KI-Programme gibt es genau das: eine einfache Textdatei im Arbeitsordner, die das Programm bei jedem Start von selbst liest. Was darin steht, gilt für jedes Gespräch in diesem Ordner.
-
-![Eine Mappe CLAUDE.md mit fünf abgehakten Punkten, die die KI bei jedem Start liest](/blog/blog/sym-einarbeitungsmappe.png)
 
 ## Wie heißt die Datei?
 
@@ -82,6 +80,8 @@ Die Regeldatei ist kein Ort für Passwörter, Namenslisten oder andere persönli
 Das **Kontextfenster** ist alles, was die KI in einem Gespräch gleichzeitig im Blick hat: deine Nachrichten, ihre Antworten, gelesene Dateien und eben auch die Regeldatei. Stell es dir wie einen Schreibtisch vor: Was nicht mehr draufpasst, rutscht herunter. Deshalb lohnt sich ein neuer Chat für jede neue Aufgabe, und deshalb sollte die Regeldatei kurz sein.
 
 ## Wo stehst du jetzt?
+
+![Die KI-Treppe, Stufe 3 „Spielregeln“ ist markiert](/blog/blog/ki-treppe-3.png)
 
 1. Besser fragen
 2. Raus aus dem Browser

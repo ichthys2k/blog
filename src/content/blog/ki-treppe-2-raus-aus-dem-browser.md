@@ -2,10 +2,10 @@
 title: "Meine KI-Treppe, Teil 2: Raus aus dem Browser – die KI bekommt einen eigenen Ordner"
 date: "2026-12-06"
 excerpt: "Im Browser-Chat kopierst du ständig hin und her. Ein KI-Programm auf dem Computer kann direkt in einem Ordner arbeiten, Dateien lesen und neue anlegen. So richtest du dir in 20 Minuten eine sichere Testumgebung ein."
-image: "/blog/blog/ki-treppe-2.png"
+image: "/blog/blog/sym-telefon-schreibtisch.png"
 ---
 
-![Die KI-Treppe, Stufe 2 „Eigener Ordner“ ist markiert](/blog/blog/ki-treppe-2.png)
+![Links ein Smartphone mit Chatblasen, rechts ein Schreibtisch mit den Ordnern Material und Entwürfe](/blog/blog/sym-telefon-schreibtisch.png)
 
 ## Stufe 2 der Treppe
 
@@ -20,8 +20,6 @@ Wer mit KI im Browser arbeitet, kennt das: Text aus einem Dokument kopieren, in 
 Ein Chat im Browser ist wie ein Telefonat: Du erzählst, die KI antwortet, und alles, was sie wissen soll, musst du ihr vorlesen. Ein KI-Programm auf dem Computer ist eher wie eine Assistenz, der du einen eigenen Schreibtisch gibst. Sie kann die Unterlagen darauf selbst lesen und legt ihre Ergebnisse in eine Ablage, wo du sie wiederfindest.
 
 Wichtig dabei: **Du bestimmst, welcher Schreibtisch das ist.** Die KI bekommt nicht deinen ganzen Computer, sondern genau einen Ordner.
-
-![Links ein Smartphone mit Chatblasen, rechts ein Schreibtisch mit den Ordnern Material und Entwürfe](/blog/blog/sym-telefon-schreibtisch.png)
 
 ## Welches Programm?
 
@@ -72,6 +70,8 @@ In „Material“ lag ein Arbeitsblatt, das ich selbst geschrieben hatte. Mein e
 Ein **Chatbot** antwortet im Gespräch. Ein **Agent** kann selbst etwas tun: Dateien öffnen, lesen, anlegen und mehrere Schritte hintereinander erledigen. Genau das passiert, wenn du der KI einen Ordner gibst. Der Unterschied ist ungefähr wie zwischen einer Auskunft am Telefon und einer Assistenz, die ins Büro kommt und die Ablage macht.
 
 ## Wo stehst du jetzt?
+
+![Die KI-Treppe, Stufe 2 „Eigener Ordner“ ist markiert](/blog/blog/ki-treppe-2.png)
 
 1. Besser fragen
 2. **Raus aus dem Browser** ← hier bist du jetzt

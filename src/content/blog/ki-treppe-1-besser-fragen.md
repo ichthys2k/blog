@@ -2,10 +2,10 @@
 title: "Meine KI-Treppe, Teil 1: Besser fragen – Absicht statt Einzelanweisungen"
 date: "2026-11-22"
 excerpt: "Du brauchst kein kompliziertes Setup, um mit KI besser zu arbeiten. Die erste Stufe kostet nichts und dauert 15 Minuten: der KI sagen, was du eigentlich willst. Sogar Anthropic rät inzwischen, alte Prompt-Tricks abzulegen."
-image: "/blog/blog/ki-treppe-1.png"
+image: "/blog/blog/sym-automat-kollegin.png"
 ---
 
-![Die KI-Treppe, Stufe 1 „Besser fragen“ ist markiert](/blog/blog/ki-treppe-1.png)
+![Links ein Fahrkartenautomat mit Knöpfen, rechts zwei Personen mit einer Sprechblase: Für wen ist es? Wozu brauche ich es? Woran hakt es?](/blog/blog/sym-automat-kollegin.png)
 
 ## Stufe 1 der Treppe
 
@@ -22,8 +22,6 @@ Das Ergebnis ist dann oft korrekt, aber beliebig. Die KI tut, was da steht, und 
 Stell dir vor, eine neue Kollegin soll dir ein Übungsblatt vorbereiten. Du würdest ihr nicht diktieren, wie sie die Aufgaben nummeriert. Du würdest ihr sagen, **für wen** das Blatt ist, **wozu** du es brauchst und **woran es hakt**. Den Rest traust du ihr zu, und wenn etwas nicht passt, sagst du es.
 
 Genau so funktionieren gute KI-Modelle heute am besten.
-
-![Links ein Fahrkartenautomat mit Knöpfen, rechts zwei Personen mit einer Sprechblase: Für wen ist es? Wozu brauche ich es? Woran hakt es?](/blog/blog/sym-automat-kollegin.png)
 
 ## Das sagt inzwischen auch Anthropic selbst
 
@@ -99,6 +97,8 @@ Ein **Prompt** ist einfach der Auftrag, den du der KI schreibst. Das Wort klingt
 In Claude und in Google Antigravity kannst du einstellen, wie viel Aufwand das Modell betreiben soll. Für Claude sagt Anthropic: Die mittlere Stufe ist ein guter Startpunkt. Höher stellen lohnt sich erst, wenn ein Ergebnis wirklich nicht reicht.
 
 ## Wo stehst du jetzt?
+
+![Die KI-Treppe, Stufe 1 „Besser fragen“ ist markiert](/blog/blog/ki-treppe-1.png)
 
 1. **Besser fragen** ← hier bist du jetzt
 2. Raus aus dem Browser: Die KI bekommt einen eigenen Ordner

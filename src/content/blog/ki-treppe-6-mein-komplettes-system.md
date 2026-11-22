@@ -2,10 +2,10 @@
 title: "Meine KI-Treppe, Teil 6: Für Neugierige – mein komplettes System"
 date: "2027-01-03"
 excerpt: "Zum Abschluss der Reihe zeige ich, wie meine Arbeit mit KI nach zwei Jahren aussieht: ein Ordnersystem für alles, Planung mit Status, automatischer Stundenplan. Kein Muss, sondern ein Blick nach oben auf der Treppe."
-image: "/blog/blog/ki-treppe-6.png"
+image: "/blog/blog/sym-system.png"
 ---
 
-![Die KI-Treppe, Stufe 6 „Mein System“ ist markiert](/blog/blog/ki-treppe-6.png)
+![Der Vault in der Mitte, verbunden mit Bildungsplänen, Fachregeln, Schulprofil, Terminen, Vorlagen, Regeldateien, Aufgabenliste und Stundenplan](/blog/blog/sym-system.png)
 
 ## Ein Blick von oben
 
@@ -18,8 +18,6 @@ Vorweg ganz deutlich: **Du brauchst das nicht.** Wer auf Stufe 3 oder 5 stehen b
 Statt einer kleinen KI-Werkstatt habe ich inzwischen einen großen Ordner voller Markdown-Dateien. Ich bearbeite ihn mit dem kostenlosen Programm Obsidian, das solche Ordner „Vault“ nennt, also Tresor. Er liegt in einem Cloud-Speicher, damit ich ihn auf allen Geräten habe.
 
 Darin gibt es für jedes Fach Unterordner für Klassen, Stunden und Material, dazu Ordner für Projekte, Vorlagen, Andachten und Methoden. Weil alles einfacher Text ist (siehe [Teil 4](/blog/ki-treppe-4-ordnung-die-die-ki-versteht/)), kann die KI darin schnell suchen, lesen und neue Dateien anlegen.
-
-![Der Vault in der Mitte, verbunden mit Bildungsplänen, Fachregeln, Schulprofil, Terminen, Vorlagen, Regeldateien, Aufgabenliste und Stundenplan](/blog/blog/sym-system.png)
 
 ## Was die KI von mir bekommt
 
@@ -69,6 +67,8 @@ Wenn du nur eine Sache aus dieser Reihe mitnimmst, dann diese: Such dir die Stuf
 Ich freue mich über Rückmeldungen: Auf welcher Stufe stehst du? Was hat funktioniert, wo hakt es? Schreib mir gern.
 
 ## Die ganze Reihe
+
+![Die KI-Treppe, Stufe 6 „Mein System“ ist markiert](/blog/blog/ki-treppe-6.png)
 
 0. [Wie ich mit KI arbeite und warum du nicht alles davon brauchst](/blog/ki-treppe-0-wie-ich-mit-ki-arbeite/)
 1. [Besser fragen](/blog/ki-treppe-1-besser-fragen/)
