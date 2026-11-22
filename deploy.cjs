@@ -6,16 +6,24 @@ const https = require('https');
 // Zielordner auf dem Webspace (Ordner der Subdomain cornelius.lipponer.de)
 const remoteDir = (process.env.SFTP_REMOTE_DIR || '/cornelius').replace(/\/+$/, '');
 
-function triggerUnzip() {
+function request(protocol) {
   return new Promise((resolve, reject) => {
-    https.get('https://cornelius.lipponer.de/unzip.php', (res) => {
+    require(protocol).get(`${protocol}://cornelius.lipponer.de/unzip.php`, (res) => {
       let data = '';
       res.on('data', (d) => { data += d.toString(); });
       res.on('end', () => { resolve(data); });
-    }).on('error', (e) => {
-      reject(e);
-    });
+    }).on('error', reject);
   });
+}
+
+// Zuerst HTTPS; falls kein (gültiges) SSL-Zertifikat vorhanden ist, Fallback auf HTTP.
+async function triggerUnzip() {
+  try {
+    return await request('https');
+  } catch (e) {
+    console.warn(`HTTPS fehlgeschlagen (${e.code || e.message}), versuche HTTP ...`);
+    return await request('http');
+  }
 }
 
 async function main() {
