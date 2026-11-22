@@ -41,7 +41,7 @@ Wenn ein Artikel erstellt oder geändert wurde und veröffentlicht werden soll:
    ```bash
    node zip.js && node --env-file=.env deploy.cjs
    ```
-   *(Lädt `out.zip` und `unzip.php` per SFTP hoch, entpackt auf `cornelius.lipponer.de` und räumt die temporären Dateien auf dem Server wieder auf.)*
+   *(Lädt `out.zip` und `unzip.php` per SFTP in `SFTP_REMOTE_DIR` (Standard `/cornelius`) hoch, entpackt auf `cornelius.lipponer.de` und räumt die temporären Dateien auf dem Server wieder auf.)*
 3. **In das private Git-Repository pushen:**
    ```bash
    git add -A && git commit -m "Neuer Artikel: <Titel oder Slug>" && git push
