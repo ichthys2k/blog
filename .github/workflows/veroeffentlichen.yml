@@ -1,0 +1,33 @@
+# Baut den Blog und lädt ihn zu Strato hoch.
+# Artikel mit einem Datum in der Zukunft blendet src/lib/posts.ts aus,
+# daher erscheint jeder Artikel beim ersten Lauf an oder nach seinem Datum.
+name: Blog veröffentlichen
+
+on:
+  schedule:
+    - cron: "0 5 * * 0,3"   # sonntags und mittwochs, 05:00 UTC = 06:00 Uhr deutsche Winterzeit
+  push:
+    branches: [main]        # jeder Push veröffentlicht sofort
+  workflow_dispatch:        # manuell über den Tab „Actions“
+
+concurrency:
+  group: blog-deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - run: node zip.js
+      - run: node deploy.cjs
+        env:
+          SFTP_HOST: ${{ secrets.SFTP_HOST }}
+          SFTP_USER: ${{ secrets.SFTP_USER }}
+          SFTP_PASSWORD: ${{ secrets.SFTP_PASSWORD }}
