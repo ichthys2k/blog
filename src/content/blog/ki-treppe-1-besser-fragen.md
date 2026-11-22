@@ -94,9 +94,9 @@ So macht die KI nicht deine Hausaufgaben, sondern übt mit dir.
 
 Ein **Prompt** ist einfach der Auftrag, den du der KI schreibst. Das Wort klingt technisch, gemeint ist aber nichts anderes als eine gute Arbeitsanweisung, wie du sie auch einem Menschen geben würdest.
 
-## Kleiner Extra-Tipp für Claude-Nutzer
+## Kleiner Extra-Tipp für Claude und Google Antigravity
 
-In Claude kannst du neben dem Senden-Knopf einstellen, wie viel Aufwand das Modell betreiben soll. Laut Anthropic ist die mittlere Stufe ein guter Startpunkt. Höher stellen lohnt sich erst, wenn ein Ergebnis wirklich nicht reicht.
+In Claude und in Google Antigravity kannst du einstellen, wie viel Aufwand das Modell betreiben soll. Für Claude sagt Anthropic: Die mittlere Stufe ist ein guter Startpunkt. Höher stellen lohnt sich erst, wenn ein Ergebnis wirklich nicht reicht.
 
 ## Wo stehst du jetzt?
 
