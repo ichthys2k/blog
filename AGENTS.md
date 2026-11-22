@@ -52,3 +52,14 @@ Wenn ein Artikel erstellt oder geändert wurde und veröffentlicht werden soll:
 - `.env` enthält SFTP-Zugangsdaten: **niemals** ausgeben, loggen oder aus `.gitignore` entfernen.
 - `out/`, `out.zip`, `.next/` und `node_modules/` werden über `.gitignore` ausgeschlossen und nicht committet.
 - Wenn der Nutzer ausdrücklich nur einen Entwurf wünscht, erstelle nur die Markdown-Datei (ohne `deploy.cjs` auszuführen).
+
+## Zeitgesteuert veröffentlichen (lokal)
+
+`./publish.sh` baut, packt, lädt hoch und pusht. Artikel mit Datum in der Zukunft blendet `src/lib/posts.ts` aus (lokale Vorschau aller Artikel: `SHOW_FUTURE_POSTS=1 npm run dev`).
+Automatisch sonntags und mittwochs um 6 Uhr per `crontab -e`:
+
+```
+0 6 * * 0,3 /home/clipponer/code/blog/publish.sh >> /home/clipponer/code/blog/publish.log 2>&1
+```
+
+Der GitHub-Workflow `.github/workflows/veroeffentlichen.yml` ist nur manuell auslösbar, bis die Secrets passen.

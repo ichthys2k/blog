@@ -4,11 +4,14 @@
 name: Blog veröffentlichen
 
 on:
-  schedule:
-    - cron: "0 5 * * 0,3"   # sonntags und mittwochs, 05:00 UTC = 06:00 Uhr deutsche Winterzeit
-  push:
-    branches: [main]        # jeder Push veröffentlicht sofort
-  workflow_dispatch:        # manuell über den Tab „Actions“
+  # Automatik vorerst aus: Der Upload aus GitHub landet nicht im Blog-Ordner
+  # (unzip.php liefert 404). Veröffentlicht wird lokal mit ./publish.sh.
+  # Wieder einschalten, sobald die Secrets passen:
+  # schedule:
+  #   - cron: "0 5 * * 0,3"
+  # push:
+  #   branches: [main]
+  workflow_dispatch:
 
 concurrency:
   group: blog-deploy
