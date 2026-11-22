@@ -52,3 +52,7 @@ Wenn ein Artikel erstellt oder geändert wurde und veröffentlicht werden soll:
 - `.env` enthält SFTP-Zugangsdaten: **niemals** ausgeben, loggen oder aus `.gitignore` entfernen.
 - `out/`, `out.zip`, `.next/` und `node_modules/` werden über `.gitignore` ausgeschlossen und nicht committet.
 - Wenn der Nutzer ausdrücklich nur einen Entwurf wünscht, erstelle nur die Markdown-Datei (ohne `deploy.cjs` auszuführen).
+
+## Weiterleitung vom alten Blog
+
+`redirect-alt/.htaccess` leitet `www.lipponer.de/blog/…` per 301 auf `cornelius.lipponer.de/…` um (Präfix `/blog/` entfällt). Die Datei wird einmalig manuell in den alten Blog-Ordner auf dem Webspace gelegt, nicht in den Export und nicht in die neue Subdomain.
