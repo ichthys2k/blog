@@ -42,7 +42,7 @@ export default async function Home() {
         </div>
 
         {/* Stroodle Project */}
-        <Link href="https://www.lipponer.de/stroodle/" target="_blank" className="glass-card md:col-span-1 md:row-span-2 p-8 flex flex-col justify-between group overflow-hidden relative">
+        <Link href="https://stroodle.lipponer.de/" target="_blank" className="glass-card md:col-span-1 md:row-span-2 p-8 flex flex-col justify-between group overflow-hidden relative">
           <div className="absolute inset-0 bg-cover bg-center opacity-30 group-hover:opacity-50 transition-opacity duration-500 z-0" style={{ backgroundImage: "url('/stroodle_bg.png')" }}></div>
           <div className="absolute inset-0 bg-gradient-to-t from-zinc-900/90 to-zinc-900/20 z-0"></div>
           
@@ -112,7 +112,7 @@ export default async function Home() {
         </Link>
 
         {/* Großer Preis - Spans 2 columns */}
-        <Link href="https://www.lipponer.de/grosser-preis/" target="_blank" className="glass-card md:col-span-2 row-span-1 p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between group relative overflow-hidden gap-4">
+        <Link href="https://grosser-preis.lipponer.de/" target="_blank" className="glass-card md:col-span-2 row-span-1 p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between group relative overflow-hidden gap-4">
           <div className="absolute inset-0 bg-cover bg-left-top opacity-30 group-hover:opacity-60 transition-opacity duration-500 z-0" style={{ backgroundImage: "url('/blog/grosser-preis.png')" }}></div>
           <div className="absolute inset-0 bg-gradient-to-r from-zinc-900/90 via-zinc-900/80 to-transparent z-0"></div>
           
