@@ -37,6 +37,10 @@ async function main() {
     console.log('Upload complete! Triggering unzip...');
     const response = await triggerUnzip();
     console.log('Unzip response:', response);
+    if (String(response).trim() !== 'ok') {
+      console.error('Entpacken auf dem Server fehlgeschlagen (erwartet: ok).');
+      process.exitCode = 1;
+    }
 
     console.log('Cleaning up remote unzip.php and out.zip...');
     if (await sftp.exists('/unzip.php')) {
