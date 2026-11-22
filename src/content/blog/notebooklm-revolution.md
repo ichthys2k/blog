@@ -14,19 +14,19 @@ Der größte Unterschied zu ChatGPT & Co.: NotebookLM ist "quellengebunden". Das
 
 Egal ob PDF-Skripte, Webseiten oder Notizen – die KI antwortet nur auf Basis deines Stoffs. Wenn etwas nicht in deinen Quellen steht, erfindet sie nichts dazu. Das gibt dir eine enorme Sicherheit.
 
-![NotebookLM auf einem Laptop](/blog/blog/notebooklm-laptop.jpg)
+![NotebookLM auf einem Laptop](/blog/notebooklm-laptop.jpg)
 
 ## Die 3 Top-Features für Schüler & Studenten
 
 ### 1. Der KI-Podcast (Audio Overviews)
 Das ist aktuell das absolute Killer-Feature. NotebookLM kann deine trockenen Skripte in ein lockeres Gespräch zwischen zwei KI-Moderatoren verwandeln. Es klingt wie ein echter Podcast! Perfekt, um sich den Stoff auf dem Weg zur Schule oder Uni nochmal reinzuziehen.
 
-![NotebookLM Interface (Deutsch) - Analyse von Sekten-Kriterien](/blog/blog/notebooklm-chat-de.png)
+![NotebookLM Interface (Deutsch) - Analyse von Sekten-Kriterien](/blog/notebooklm-chat-de.png)
 
 ### 2. Zitate für den Check
 Jede Antwort der KI enthält kleine Nummern. Wenn du draufklickst, zeigt dir das Tool exakt die Textstelle in deinem PDF, aus der die Info stammt. Kein langes Suchen mehr – du hast die volle Kontrolle über deine Quellen.
 
-![NotebookLM Quellenbelege und Verweise](/blog/blog/notebooklm-citations-new.png)
+![NotebookLM Quellenbelege und Verweise](/blog/notebooklm-citations-new.png)
 
 ### 3. Intelligente Suche
 Statt mit `Strg + F` nach einzelnen Wörtern zu suchen, kannst du Fragen stellen wie: *"Was ist der Kernunterschied zwischen X und Y in diesem Dokument?"* Die KI versteht den Kontext und findet die Antwort in Sekunden, selbst in 100-seitigen Dokumenten.

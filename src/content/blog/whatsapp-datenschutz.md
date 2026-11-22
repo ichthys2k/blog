@@ -4,7 +4,7 @@ date: "2026-06-30"
 excerpt: "Bisher galt bei WhatsApp die eiserne Regel: Wer mit dir chatten will, braucht deine Handynummer. Damit ist jetzt Schluss! WhatsApp hat angekündigt, dass du dir ab sofort einen eigenen Benutzernamen einrichten kannst."
 ---
 
-![WhatsApp ohne Handynummer](/blog/blog/whatsapp-header.png)
+![WhatsApp ohne Handynummer](/blog/whatsapp-header.png)
 
 Bisher galt bei WhatsApp die eiserne Regel: Wer mit dir chatten will, braucht deine Handynummer. Damit ist jetzt Schluss! WhatsApp hat angekündigt, dass du dir ab sofort einen eigenen Benutzernamen (wie @dein_name) einrichten kannst. 
 

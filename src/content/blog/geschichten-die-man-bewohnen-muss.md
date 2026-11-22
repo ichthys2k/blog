@@ -2,10 +2,10 @@
 title: "Geschichten, die man bewohnen muss: Warum die größte Literatur des 21. Jahrhunderts auf dem Controller stattfindet"
 date: "2026-09-04"
 excerpt: "Mit GTA 6 kochen die Debatten über Videospiele wieder hoch. Doch Rockstar hat mit Red Dead Redemption 2 längst bewiesen, dass Games zu tiefer Demut, Reue und Weltliteratur fähig sind."
-image: "/blog/blog/rdr2_header_opt1_portrait.jpg"
+image: "/blog/rdr2_header_opt1_portrait.jpg"
 ---
 
-![Arthur Morgan: Zwischen Melancholie und Weite](/blog/blog/rdr2_header_opt1_portrait.jpg)
+![Arthur Morgan: Zwischen Melancholie und Weite](/blog/rdr2_header_opt1_portrait.jpg)
 
 <iframe src="https://www.youtube-nocookie.com/embed/eaW0tYpxyp0" title="Red Dead Redemption 2 Official Launch Trailer" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 
@@ -23,7 +23,7 @@ Als ich das Spiel startete, war mein erster Impuls: Frustration. Arthur Morgan s
 
 Genau hier liegt die Genialität des Spielgefühls. RDR2 verweigert uns den schnellen Dopamin-Kick, an den wir durch moderne Medien so gewöhnt sind. Es zwingt uns in die Entschleunigung des Jahres 1899. Jede Handlung hat Gewicht. Wenn man Stunden damit verbringt, sein Pferd zu striegeln, Waffen zu ölen oder einem Fremden am Wegesrand das Schlangengift aus dem Bein zu saugen, begreift man: Zeitverschwendung fühlt sich hier nicht wie Zeitverschwendung an. Das Spiel erzieht uns zur Achtsamkeit. Wir lenken keine Spielfigur, wir bewohnen einen Menschen aus Fleisch und Blut.
 
-![Weite, Stille und Entschleunigung: Horseshoe Overlook](/blog/blog/rdr2_horseshoe_overlook.jpg)
+![Weite, Stille und Entschleunigung: Horseshoe Overlook](/blog/rdr2_horseshoe_overlook.jpg)
 
 ## Das Privileg der Interaktivität: Warum Spiele anders wirken als Bücher
 
@@ -36,7 +36,7 @@ Das erzeugt eine psychologische Ebene, die kein Buch der Welt bieten kann: **Kom
 * **Die Last der Entscheidung:** Wenn Arthur in der ersten Spielhälfte einen unschuldigen Schuldner verprügelt, bin *ich* es, der die Tasten drückt. Die moralische Schuld bleibt nicht auf den Seiten eines Buches, sie überträgt sich auf denjenigen, der den Controller hält.
 * **Gelebte Zeit:** Ein Film gibt uns zwei Stunden, um Charaktere kennenzulernen. In RDR2 verbringen wir 60 bis 80 Stunden mit der Van-der-Linde-Gang. Wir sitzen abends am virtuellen Lagerfeuer, lauschen den beiläufigen, ungeskripteten Gesprächen, hören ihre Ängste und Lieder. Es entsteht eine echte Beziehungsbasis, die einen Verrat später umso schmerzhafter macht.
 
-![Gemeinschaft und Melancholie am virtuellen Lagerfeuer](/blog/blog/rdr2_lagerfeuer.jpg)
+![Gemeinschaft und Melancholie am virtuellen Lagerfeuer](/blog/rdr2_lagerfeuer.jpg)
 
 * **Aktive Erlösung:** Wenn ein Buch-Charakter Buße tut, bewundern wir den Autor für den schönen Bogen. Wenn Arthur Morgan Buße tut, spüren wir eine echte Läuterung, weil *wir* uns aktiv dafür entscheiden müssen, den hart verdienten In-Game-Dollar nicht zu behalten, sondern der Witwe zu geben. Wir müssen die richtige Entscheidung selbst treffen und durchführen.
 
@@ -46,7 +46,7 @@ Diese intensive Immersion ist das Fundament, auf dem Rockstar Games eine Tragöd
 
 Dutch ist das perfekte Negativbeispiel für toxische Führung. Er fordert unbedingte Loyalität, nutzt aber das Vertrauen seiner Leute nur aus, um seine eigenen, zunehmend paranoiden Ziele zu verfolgen. Er sieht in den Menschen kein unendliches Potenzial und dient ihnen nicht – er benutzt sie. Den schleichenden Zerfall dieser Gemeinschaft mitzuerleben, ist gerade deshalb so schmerzhaft, weil wir Arthurs wachsende Zweifel selbst durchleben müssen.
 
-![Toxische Führung und Loyalitätskonflikt: Dutch van der Linde mit Arthur und Micah](/blog/blog/rdr2_dutch_arthur_micah.jpg)
+![Toxische Führung und Loyalitätskonflikt: Dutch van der Linde mit Arthur und Micah](/blog/rdr2_dutch_arthur_micah.jpg)
 
 ## Das Jahr der Barmherzigkeit auf dem Controller
 
@@ -56,6 +56,6 @@ Stattdessen wählt er den moralisch höheren Weg: Er sucht nach Barmherzigkeit. 
 
 Am Ende gibt es keinen strahlenden Sieg. Nur einen erschöpften Mann, der sein Leben gibt, um ein anderes zu schützen, und der dem Sonnenaufgang entgegenblickt. In diesem Moment weint man nicht um ein paar Pixel. Man ist zutiefst berührt von der Erkenntnis, dass jeder Mensch – egal wie zerrissen seine Vergangenheit ist – fähig ist, Liebe und Frieden über den eigenen Egoismus zu stellen.
 
-![Erlösung im Angesicht der Endlichkeit: Arthurs Blick in den Sonnenaufgang](/blog/blog/rdr2_arthur_sonnenaufgang.jpg)
+![Erlösung im Angesicht der Endlichkeit: Arthurs Blick in den Sonnenaufgang](/blog/rdr2_arthur_sonnenaufgang.jpg)
 
 RDR2 ist weit mehr als ein blutiges Open-World-Spiel. Es ist eine schonungslose Konfrontation mit uns selbst – ein Beweis, dass Videospiele den großen literarischen Werken unserer Geschichte auf Augenhöhe begegnen können.

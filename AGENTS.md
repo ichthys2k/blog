@@ -6,7 +6,7 @@ This version has breaking changes — APIs, conventions, and file structure may 
 
 # Blog-Workflow für KI-Agenten
 
-Dieses Repository enthält den statischen Next.js-Blog (`output: 'export'`, `basePath: '/blog'`), der unter `https://www.lipponer.de/blog` bei Strato gehostet wird.
+Dieses Repository enthält den statischen Next.js-Blog (`output: 'export'`, ohne `basePath`), der unter `https://cornelius.lipponer.de` bei Strato gehostet wird. Die Blog-Artikel liegen unter `/blog/<slug>/`.
 
 ## Neuen Blog-Eintrag erstellen
 
@@ -20,14 +20,14 @@ Dieses Repository enthält den statischen Next.js-Blog (`output: 'export'`, `bas
    title: "Titel des Artikels"
    date: "YYYY-MM-DD"
    excerpt: "Kurze Zusammenfassung für die Übersichtsseite."
-   image: "/blog/blog/bildname.jpg"
+   image: "/blog/bildname.jpg"
    ---
    ```
    - `date` bestimmt die Sortierung (neueste zuerst).
 3. **Bilder & Medien:**
    - Bilder in `public/blog/` ablegen.
-   - Wegen `basePath: '/blog'` in `next.config.ts` werden Dateien aus `public/blog/<datei>` im Markdown und Frontmatter als `/blog/blog/<datei>` referenziert.
-   - Das erste Markdown-Bild (`![Alt-Text](/blog/blog/bildname.jpg)`) wird von `getSortedPostsData()` automatisch als Vorschaubild erkannt, falls `image` im Frontmatter fehlt.
+   - Da kein `basePath` gesetzt ist, werden Dateien aus `public/blog/<datei>` im Markdown und Frontmatter als `/blog/<datei>` referenziert.
+   - Das erste Markdown-Bild (`![Alt-Text](/blog/bildname.jpg)`) wird von `getSortedPostsData()` automatisch als Vorschaubild erkannt, falls `image` im Frontmatter fehlt.
 
 ## Bauen, Veröffentlichen & Git
 
@@ -41,7 +41,7 @@ Wenn ein Artikel erstellt oder geändert wurde und veröffentlicht werden soll:
    ```bash
    node zip.js && node --env-file=.env deploy.cjs
    ```
-   *(Lädt `out.zip` und `unzip.php` per SFTP hoch, entpackt auf `www.lipponer.de/blog` und räumt die temporären Dateien auf dem Server wieder auf.)*
+   *(Lädt `out.zip` und `unzip.php` per SFTP hoch, entpackt auf `cornelius.lipponer.de` und räumt die temporären Dateien auf dem Server wieder auf.)*
 3. **In das private Git-Repository pushen:**
    ```bash
    git add -A && git commit -m "Neuer Artikel: <Titel oder Slug>" && git push

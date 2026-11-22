@@ -4,7 +4,7 @@ date: "2026-05-22"
 excerpt: "Quiz-Spaß für den Unterricht: Mein neues Projekt 'Der Große Preis' ist online. Perfekt für die spielerische Wiederholung vor Klassenarbeiten!"
 ---
 
-![Der Große Preis](/blog/blog/grosser-preis.png)
+![Der Große Preis](/blog/grosser-preis.png)
 
 
 Es gibt Neuigkeiten! Ich freue mich, euch mein neuestes kleines Projekt vorstellen zu können, an dem ich in letzter Zeit gebastelt habe. 

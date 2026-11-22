@@ -4,7 +4,7 @@ date: "2026-06-06"
 excerpt: "Einfach, flexibel und zukunftssicher: Meine neue Todo.txt WebApp synchronisiert sich nahtlos mit Microsoft OneDrive oder läuft komplett lokal im Browser."
 ---
 
-![Todo.txt WebApp](/blog/blog/3.png)
+![Todo.txt WebApp](/blog/3.png)
 
 Manchmal sind die einfachsten Lösungen die besten. Auf der Suche nach einer Aufgabenverwaltung, die plattformunabhängig, langlebig und ohne proprietäre Cloud-Dienste auskommt, bin ich auf das bewährte **todo.txt**-Konzept gestoßen. 
 
@@ -24,7 +24,7 @@ Das Prinzip ist genial einfach: Deine gesamte To-Do-Liste ist eine schlichte, le
 * **Modernes & Reaktives Design**: Die Benutzeroberfläche ist minimalistisch, übersichtlich und unterstützt natürlich einen Dark Mode sowie Light Mode.
 * **Offline-fähig & als App installierbar**: Dank der Umsetzung als Progressive Web App (PWA) / Trusted Web Activity (TWA) kannst du die Seite direkt auf deinem Smartphone installieren.
 
-![Todo.txt Screenshot](/blog/blog/todotxt.png)
+![Todo.txt Screenshot](/blog/todotxt.png)
 
 ### Ausprobieren & Feedback
 Die App ist komplett kostenlos und quelloffen nutzbar. Probier sie gerne aus:

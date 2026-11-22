@@ -5,7 +5,7 @@ const https = require('https');
 
 function triggerUnzip() {
   return new Promise((resolve, reject) => {
-    https.get('https://www.lipponer.de/blog/unzip.php', (res) => {
+    https.get('https://cornelius.lipponer.de/unzip.php', (res) => {
       let data = '';
       res.on('data', (d) => { data += d.toString(); });
       res.on('end', () => { resolve(data); });

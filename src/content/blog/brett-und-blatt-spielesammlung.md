@@ -4,7 +4,7 @@ date: "2026-11-01"
 excerpt: "Von Schach über Skat und Doppelkopf bis zu Partyspielen für die ganze Klasse: Meine neue Spielesammlung läuft im Browser, allein gegen den Computer, zu mehreren an einem Gerät oder online per Raumcode."
 ---
 
-![Vierer-Schach: ein Mensch gegen drei Computer-Gegner auf dem Kreuzbrett](/blog/blog/brett-und-blatt-vierer-schach.jpg)
+![Vierer-Schach: ein Mensch gegen drei Computer-Gegner auf dem Kreuzbrett](/blog/brett-und-blatt-vierer-schach.jpg)
 
 Es gibt Neuigkeiten, und diesmal ist es ein etwas größeres Projekt: **[Brett & Blatt](https://spiele.lipponer.de)** ist eine Sammlung von Karten- und Brettspielen für den Browser. Sie läuft auf dem Handy genauso wie am Rechner oder am Smartboard, kostet nichts und kommt ohne Werbung, ohne Tracker und ohne Konto aus.
 
@@ -27,9 +27,9 @@ Aktuell sind es **55 Spiele**, geordnet wie in einem Wirtshaus:
 
 Dazu kommen einige **eigene Spiele**, die es so nirgends sonst gibt: der *Narrenhof*, in dem du als junger Hofnarr die Tiere am Königshof zum Lachen bringst, ein Sammelkarten-Duell mit Drachen, die *Marktstände* oder *Wölfe im Schafspelz* für große Runden.
 
-<div style="display:flex;flex-wrap:wrap;gap:12px;margin:1.5rem 0"><img src="/blog/blog/brett-und-blatt-speed.jpg" alt="Speed: Echtzeit-Kartenspiel für zwei, hier mit Tierporträts auf den Bildkarten" style="flex:1 1 300px;min-width:0;width:100%;margin:0;border-radius:8px" /><img src="/blog/blog/brett-und-blatt-wortgitter.jpg" alt="Wortgitter: Kreuzworträtsel-Legespiel für zwei bis vier Spieler" style="flex:1 1 300px;min-width:0;width:100%;margin:0;border-radius:8px" /></div>
+<div style="display:flex;flex-wrap:wrap;gap:12px;margin:1.5rem 0"><img src="/blog/brett-und-blatt-speed.jpg" alt="Speed: Echtzeit-Kartenspiel für zwei, hier mit Tierporträts auf den Bildkarten" style="flex:1 1 300px;min-width:0;width:100%;margin:0;border-radius:8px" /><img src="/blog/brett-und-blatt-wortgitter.jpg" alt="Wortgitter: Kreuzworträtsel-Legespiel für zwei bis vier Spieler" style="flex:1 1 300px;min-width:0;width:100%;margin:0;border-radius:8px" /></div>
 
-![Die Startseite von Brett & Blatt mit Suche und Filtern](/blog/blog/brett-und-blatt-startseite.jpg)
+![Die Startseite von Brett & Blatt mit Suche und Filtern](/blog/brett-und-blatt-startseite.jpg)
 
 ### Allein, zu zweit oder mit der ganzen Klasse
 
@@ -41,7 +41,7 @@ Jedes Spiel lässt sich auf drei Wegen spielen:
 
 Viele Spiele funktionieren auch mit **vielen Spielern**: Das Bibel-Quiz, der Kategorien-Sprint, der Schätzmeister oder das Kopfrechen-Wettrennen sind für bis zu 30 Mitspielende ausgelegt. Praktisch, wenn eine ganze Klasse gleichzeitig mitmachen soll. Auf der Startseite kannst du einfach einstellen, wie viele ihr seid, und bekommst nur die passenden Spiele angezeigt.
 
-![Poker am Tisch gegen drei Computer-Gegner: Brett & Blatt im Taverne-Look](/blog/blog/brett-und-blatt-poker.jpg)
+![Poker am Tisch gegen drei Computer-Gegner: Brett & Blatt im Taverne-Look](/blog/brett-und-blatt-poker.jpg)
 
 ### Noch ein paar Details
 
@@ -54,7 +54,7 @@ Viele Spiele funktionieren auch mit **vielen Spielern**: Das Bibel-Quiz, der Kat
 
 Alles ist für kleine Bildschirme gebaut. Hier drei Beispiele vom Smartphone: Vierer-Schach (mit Lupe fürs Brett), das Drachenspiel und der Narrenhof.
 
-<div style="display:flex;gap:10px;margin:1.5rem 0;justify-content:center"><img src="/blog/blog/brett-und-blatt-handy-vierer-schach.jpg" alt="Vierer-Schach auf dem Handy" style="flex:1 1 0;min-width:0;max-width:32%;margin:0;border-radius:10px" /><img src="/blog/blog/brett-und-blatt-handy-drachenspiel.jpg" alt="Drachenspiel auf dem Handy" style="flex:1 1 0;min-width:0;max-width:32%;margin:0;border-radius:10px" /><img src="/blog/blog/brett-und-blatt-handy-narrenhof.jpg" alt="Narrenhof auf dem Handy" style="flex:1 1 0;min-width:0;max-width:32%;margin:0;border-radius:10px" /></div>
+<div style="display:flex;gap:10px;margin:1.5rem 0;justify-content:center"><img src="/blog/brett-und-blatt-handy-vierer-schach.jpg" alt="Vierer-Schach auf dem Handy" style="flex:1 1 0;min-width:0;max-width:32%;margin:0;border-radius:10px" /><img src="/blog/brett-und-blatt-handy-drachenspiel.jpg" alt="Drachenspiel auf dem Handy" style="flex:1 1 0;min-width:0;max-width:32%;margin:0;border-radius:10px" /><img src="/blog/brett-und-blatt-handy-narrenhof.jpg" alt="Narrenhof auf dem Handy" style="flex:1 1 0;min-width:0;max-width:32%;margin:0;border-radius:10px" /></div>
 
 ### Offen für alle
 

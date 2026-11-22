@@ -2,10 +2,10 @@
 title: "Gehirn auf Autopilot? Warum du bei KI das Denken nicht abgeben solltest"
 date: "2026-11-14"
 excerpt: "Ein Entwickler von Anthropic warnt vor ‚kognitiver Kapitulation‘ durch KI. Was das für Schule, Hausaufgaben und dein eigenes Denken bedeutet – und wie du am Steuer bleibst."
-image: "/blog/blog/kognitive-kapitulation-header.jpg"
+image: "/blog/kognitive-kapitulation-header.jpg"
 ---
 
-![Symbolbild: Ein Jugendlicher sitzt selbst am Steuer, während ein KI-Roboter auf dem Beifahrersitz als Co-Pilot die Route zeigt](/blog/blog/kognitive-kapitulation-header.jpg)
+![Symbolbild: Ein Jugendlicher sitzt selbst am Steuer, während ein KI-Roboter auf dem Beifahrersitz als Co-Pilot die Route zeigt](/blog/kognitive-kapitulation-header.jpg)
 
 Stell dir vor, du hast morgen ein Referat oder musst noch schnell eine Aufgabe für die Schule, ein eigenes Projekt oder ein bisschen Code fertig machen. Du wirfst die Aufgabe in eine KI, zehn Sekunden später steht da ein Text oder ein fertiges Programm – sauber formuliert, keine Rechtschreibfehler, sieht auf den ersten Blick nach einer glatten Eins aus.
 

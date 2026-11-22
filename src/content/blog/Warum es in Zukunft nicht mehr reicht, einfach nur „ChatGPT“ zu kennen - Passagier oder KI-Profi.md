@@ -4,7 +4,7 @@ date: "2026-06-07"
 excerpt: "Seien wir ehrlich: Fast jeder hat schon mal mit KI experimentiert. Aber der bloße Zugang zu einem Chatbot macht dich noch nicht fit für die Zukunft. Die echte Kluft entsteht heute zwischen Anfängern und KI-Profis. Ein Weckruf für Schule und Beruf."
 ---
 
-![Warum es in Zukunft nicht mehr reicht, einfach nur „ChatGPT“ zu kennen](/blog/blog/Gemini_Generated_Image_n7lu35n7lu35n7lu.jpg)
+![Warum es in Zukunft nicht mehr reicht, einfach nur „ChatGPT“ zu kennen](/blog/Gemini_Generated_Image_n7lu35n7lu35n7lu.jpg)
 
 # Die neue Kluft: Warum Anfänger auf der Strecke bleiben
 Seien wir ehrlich: Fast jeder hat schon mal mit KI experimentiert. Aber der bloße Zugang zu einem KI-Chatbot macht dich noch nicht fit für die Zukunft. Ein aktueller [Bericht](https://www.axios.com/2026/03/24/ai-use-inequality-class) des US-Nachrichtenmagazins _Axios_ warnt davor, dass in der Arbeitswelt gerade eine völlig neue Art von Ungleichheit entsteht: Die sogenannte **„AI Fluency“** (KI-Kompetenz).

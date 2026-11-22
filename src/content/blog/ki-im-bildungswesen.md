@@ -4,7 +4,7 @@ date: "2026-06-20"
 excerpt: "Der Reflex, KI-Tools aus Angst vor Datenschutz oder Urheberrecht zu verbieten, schadet Schulen und Schülern gleichermaßen. Ein Plädoyer für einen ehrlichen Diskurs."
 ---
 
-![KI im Bildungswesen](/blog/blog/ki-bildungswesen2.jpg)
+![KI im Bildungswesen](/blog/ki-bildungswesen2.jpg)
 
 Vielleicht geht es euch im Kollegium wie vielen anderen: Das Stichwort „KI“ löst oft nur noch ein genervtes Augenrollen aus. Überall springen uns Chatbots entgegen, alles wird uns als die nächste große Revolution verkauft, obwohl es sich technisch betrachtet meist „nur“ um große Sprachmodelle (LLMs) handelt. In einem sehr lesenswerten [Kommentar auf Heise.de](https://www.heise.de/meinung/Kommentar-KI-warum-Ignorieren-und-Verbieten-nicht-helfen-11338636.html) bringt Martin Gerhard Loschwitz diese Ermüdung auf den Punkt – schiebt aber eine wichtige Warnung hinterher: Der Reflex, diese Technologien aus Genervtheit zu ignorieren oder gar verbieten zu wollen, ist ein massiver Fehler.
 

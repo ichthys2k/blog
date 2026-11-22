@@ -6,7 +6,7 @@ export default function SunoBentoCard() {
       {/* Background Graphic & Ambient Glow */}
       <div 
         className="absolute inset-0 bg-cover bg-center opacity-25 group-hover:opacity-40 transition-opacity duration-700 z-0 pointer-events-none" 
-        style={{ backgroundImage: "url('/blog/blog/ki_musik_suno_header.jpg')" }}
+        style={{ backgroundImage: "url('/blog/ki_musik_suno_header.jpg')" }}
       />
       <div className="absolute inset-0 bg-gradient-to-r from-zinc-950/95 via-zinc-900/85 to-zinc-950/75 z-0 pointer-events-none" />
       <div className="absolute -right-10 -bottom-10 w-72 h-72 bg-primary/20 rounded-full blur-3xl pointer-events-none" />

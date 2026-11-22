@@ -27,11 +27,11 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       }
     }
     
-    const siteUrl = 'https://www.lipponer.de';
+    const siteUrl = 'https://cornelius.lipponer.de';
     // If the image path is relative (e.g. starts with /blog), make it absolute
     const absoluteImageUrl = imageUrl 
       ? (imageUrl.startsWith('http') ? imageUrl : `${siteUrl}${imageUrl}`) 
-      : `${siteUrl}/blog/kochbuch_bg.png`; // Fallback image
+      : `${siteUrl}/kochbuch_bg.png`; // Fallback image
 
     return {
       title: `${postData.title} | Cornelius Lipponer`,
