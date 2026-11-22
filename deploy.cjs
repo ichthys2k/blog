@@ -48,6 +48,7 @@ async function main() {
     console.log('Cleanup complete! Server is clean and secure.');
   } catch (err) {
     console.error('Error during deployment:', err);
+    process.exitCode = 1;
   } finally {
     sftp.end();
   }
