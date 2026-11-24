@@ -1,0 +1,18 @@
+# Weiterleitung vom alten Blog (www.lipponer.de/blog/) auf cornelius.lipponer.de
+#
+# Diese Datei gehört in den ALTEN Blog-Ordner auf dem Strato-Webspace
+# (der Ordner, der unter https://www.lipponer.de/blog/ ausgeliefert wird).
+# Sie gehört NICHT in den Ordner der neuen Subdomain.
+#
+# Zuordnung (der Pfad-Präfix /blog/ fällt weg, der Rest bleibt gleich):
+#   /blog/                     -> /
+#   /blog/blog/                -> /blog/
+#   /blog/blog/<slug>/         -> /blog/<slug>/
+#   /blog/blog/<bild>.jpg      -> /blog/<bild>.jpg
+#   /blog/impressum/           -> /impressum/
+#   /blog/stroodle_bg.png      -> /stroodle_bg.png
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule ^(.*)$ https://cornelius.lipponer.de/$1 [R=301,L,QSA]
+</IfModule>

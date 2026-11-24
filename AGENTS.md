@@ -6,7 +6,7 @@ This version has breaking changes — APIs, conventions, and file structure may 
 
 # Blog-Workflow für KI-Agenten
 
-Dieses Repository enthält den statischen Next.js-Blog (`output: 'export'`, ohne basePath), der unter `https://cornelius.lipponer.de/blog` bei Strato gehostet wird.
+Dieses Repository enthält den statischen Next.js-Blog (`output: 'export'`, ohne `basePath`), der unter `https://cornelius.lipponer.de` über GitHub Pages gehostet wird. Die Blog-Artikel liegen unter `/blog/<slug>/`.
 
 ## Neuen Blog-Eintrag erstellen
 
@@ -24,25 +24,24 @@ Dieses Repository enthält den statischen Next.js-Blog (`output: 'export'`, ohne
    ---
    ```
    - `date` bestimmt die Sortierung (neueste zuerst).
+   - Artikel mit einem Datum in der Zukunft blendet `src/lib/posts.ts` aus; sie erscheinen beim ersten Build an oder nach ihrem Datum (lokale Vorschau aller Artikel: `SHOW_FUTURE_POSTS=1 npm run dev`).
 3. **Bilder & Medien:**
    - Bilder in `public/blog/` ablegen.
-   - Dateien aus `public/blog/<datei>` werden im Markdown und Frontmatter als `/blog/<datei>` referenziert.
+   - Da kein `basePath` gesetzt ist, werden Dateien aus `public/blog/<datei>` im Markdown und Frontmatter als `/blog/<datei>` referenziert.
    - Das erste Markdown-Bild (`![Alt-Text](/blog/bildname.jpg)`) wird von `getSortedPostsData()` automatisch als Vorschaubild erkannt, falls `image` im Frontmatter fehlt.
 
 ## Bauen, Veröffentlichen & Git
 
-Wenn ein Artikel erstellt oder geändert wurde und veröffentlicht werden soll:
+Der Blog wird über **GitHub Pages** ausgeliefert (Custom Domain `cornelius.lipponer.de`, HTTPS automatisch durch GitHub). Der Workflow `.github/workflows/deploy.yml` baut den statischen Export (`out/`) und veröffentlicht ihn
+- bei jedem Push auf `main`,
+- zeitgesteuert sonntags und mittwochs (für Artikel mit Datum in der Zukunft),
+- von Hand über den Tab *Actions*.
 
-1. **Statischen Export bauen:**
+1. **Lokal prüfen (optional):**
    ```bash
    npm run build
    ```
-2. **Export verpacken & auf Strato deployen:**
-   ```bash
-   node zip.js && node --env-file=.env deploy.cjs
-   ```
-   *(Lädt `out.zip` und `unzip.php` per SFTP hoch, entpackt auf `www.lipponer.de/cornelius` (Adresse für unzip.php: `UNZIP_URL` in `.env`, Standard `https://cornelius.lipponer.de/blog/unzip.php`) und räumt die temporären Dateien auf dem Server wieder auf.)*
-3. **In das private Git-Repository pushen:**
+2. **Veröffentlichen:** Änderungen auf `main` pushen.
    ```bash
    git add -A && git commit -m "Neuer Artikel: <Titel oder Slug>" && git push
    ```
@@ -51,15 +50,14 @@ Wenn ein Artikel erstellt oder geändert wurde und veröffentlicht werden soll:
 
 - `.env` enthält SFTP-Zugangsdaten: **niemals** ausgeben, loggen oder aus `.gitignore` entfernen.
 - `out/`, `out.zip`, `.next/` und `node_modules/` werden über `.gitignore` ausgeschlossen und nicht committet.
-- Wenn der Nutzer ausdrücklich nur einen Entwurf wünscht, erstelle nur die Markdown-Datei (ohne `deploy.cjs` auszuführen).
+- Wenn der Nutzer ausdrücklich nur einen Entwurf wünscht, erstelle nur die Markdown-Datei und pushe nicht auf `main`.
 
-## Zeitgesteuert veröffentlichen (lokal)
+## Übergang: Strato-Deploy (wird entfernt)
 
-`./publish.sh` baut, packt, lädt hoch und pusht. Artikel mit Datum in der Zukunft blendet `src/lib/posts.ts` aus (lokale Vorschau aller Artikel: `SHOW_FUTURE_POSTS=1 npm run dev`).
-Automatisch sonntags und mittwochs um 6 Uhr per `crontab -e`:
+Bis GitHub Pages live ist (CNAME `cornelius` → `ichthys2k.github.io` bei Strato gesetzt), gibt es noch den alten Weg per SFTP: `./publish.sh` bzw. `node zip.js && node --env-file=.env deploy.cjs` (Zieladresse für unzip.php: `UNZIP_URL` in `.env`). Der GitHub-Workflow `.github/workflows/veroeffentlichen.yml` dafür ist nur manuell auslösbar.
 
-```
-0 6 * * 0,3 /home/clipponer/code/blog/publish.sh >> /home/clipponer/code/blog/publish.log 2>&1
-```
+Sobald der CNAME auf GitHub zeigt, funktioniert dieser Weg nicht mehr (unzip.php ist dann nicht mehr erreichbar). Danach `deploy.cjs`, `zip.js`, `unzip.php`, `publish.sh`, `sftp-check.cjs`, `.github/workflows/veroeffentlichen.yml` und die Pakete `archiver` und `ssh2-sftp-client` entfernen und die lokale crontab-Zeile für `publish.sh` löschen.
 
-Der GitHub-Workflow `.github/workflows/veroeffentlichen.yml` ist nur manuell auslösbar, bis die Secrets passen.
+## Weiterleitung vom alten Blog
+
+`redirect-alt/.htaccess` leitet `www.lipponer.de/blog/…` per 301 auf `cornelius.lipponer.de/…` um (Präfix `/blog/` entfällt). Die Datei wird einmalig manuell in den alten Blog-Ordner auf dem Webspace gelegt, nicht in den Export und nicht in die neue Subdomain.

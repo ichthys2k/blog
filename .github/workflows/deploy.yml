@@ -1,0 +1,46 @@
+# Baut den statischen Next.js-Export und veröffentlicht ihn auf GitHub Pages
+# (Custom Domain: cornelius.lipponer.de, in den Repo-Einstellungen unter Pages gesetzt).
+# Artikel mit Datum in der Zukunft blendet src/lib/posts.ts aus; der zeitgesteuerte
+# Lauf sonntags und mittwochs veröffentlicht, was fällig ist.
+name: Deploy auf GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "0 5 * * 0,3" # So + Mi, 05:00 UTC (6 Uhr MEZ / 7 Uhr MESZ)
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: out
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
