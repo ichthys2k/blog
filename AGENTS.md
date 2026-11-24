@@ -34,7 +34,7 @@ Dieses Repository enthält den statischen Next.js-Blog (`output: 'export'`, ohne
 
 Der Blog wird über **GitHub Pages** ausgeliefert (Custom Domain `cornelius.lipponer.de`, HTTPS automatisch durch GitHub). Der Workflow `.github/workflows/deploy.yml` baut den statischen Export (`out/`) und veröffentlicht ihn
 - bei jedem Push auf `main`,
-- zeitgesteuert sonntags und mittwochs (für Artikel mit Datum in der Zukunft),
+- zeitgesteuert täglich gegen 5 Uhr (für Artikel mit Datum in der Zukunft),
 - von Hand über den Tab *Actions*.
 
 1. **Lokal prüfen (optional):**
