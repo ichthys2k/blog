@@ -1,0 +1,17 @@
+# Weiterleitung von www.lipponer.de/stroodle/ auf https://stroodle.lipponer.de/
+#
+# Diese Datei gehört in den ALTEN Ordner /stroodle auf dem Strato-Webspace
+# (der Ordner, der unter https://www.lipponer.de/stroodle/ ausgeliefert wird).
+#
+# Zuordnung (der Pfad-Präfix /stroodle/ fällt weg, der Rest bleibt gleich):
+#   /stroodle/              -> https://stroodle.lipponer.de/
+#   /stroodle/<pfad>        -> https://stroodle.lipponer.de/<pfad>
+#
+# Die Bedingung auf den Host verhindert eine Endlosschleife, falls die
+# Subdomain stroodle.lipponer.de ebenfalls auf diesen Ordner zeigt.
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{HTTP_HOST} !^stroodle\.lipponer\.de$ [NC]
+  RewriteRule ^(.*)$ https://stroodle.lipponer.de/$1 [R=301,L,QSA]
+</IfModule>

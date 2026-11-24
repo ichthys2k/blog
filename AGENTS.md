@@ -48,16 +48,20 @@ Der Blog wird über **GitHub Pages** ausgeliefert (Custom Domain `cornelius.lipp
 
 ## Wichtige Regeln
 
-- `.env` enthält SFTP-Zugangsdaten: **niemals** ausgeben, loggen oder aus `.gitignore` entfernen.
-- `out/`, `out.zip`, `.next/` und `node_modules/` werden über `.gitignore` ausgeschlossen und nicht committet.
+- Eine lokale `.env` (enthält ggf. noch alte SFTP-Zugangsdaten) bleibt über `.gitignore` ausgeschlossen: **niemals** ausgeben, loggen oder committen.
+- `out/`, `.next/` und `node_modules/` werden über `.gitignore` ausgeschlossen und nicht committet.
 - Wenn der Nutzer ausdrücklich nur einen Entwurf wünscht, erstelle nur die Markdown-Datei und pushe nicht auf `main`.
 
-## Übergang: Strato-Deploy (wird entfernt)
+## Früherer Strato-Deploy
 
-Bis GitHub Pages live ist (CNAME `cornelius` → `ichthys2k.github.io` bei Strato gesetzt), gibt es noch den alten Weg per SFTP: `./publish.sh` bzw. `node zip.js && node --env-file=.env deploy.cjs` (Zieladresse für unzip.php: `UNZIP_URL` in `.env`). Der GitHub-Workflow `.github/workflows/veroeffentlichen.yml` dafür ist nur manuell auslösbar.
+Der SFTP-Deploy zu Strato (`deploy.cjs`, `zip.js`, `unzip.php`, `publish.sh`) ist entfernt, seit der Blog über GitHub Pages läuft. Nicht wieder einführen. Strato wird nur noch für die Weiterleitungen in `redirect-alt/` gebraucht.
 
-Sobald der CNAME auf GitHub zeigt, funktioniert dieser Weg nicht mehr (unzip.php ist dann nicht mehr erreichbar). Danach `deploy.cjs`, `zip.js`, `unzip.php`, `publish.sh`, `sftp-check.cjs`, `.github/workflows/veroeffentlichen.yml` und die Pakete `archiver` und `ssh2-sftp-client` entfernen und die lokale crontab-Zeile für `publish.sh` löschen.
+## Weiterleitungen von alten Adressen
 
-## Weiterleitung vom alten Blog
+In `redirect-alt/` liegen `.htaccess`-Dateien für 301-Weiterleitungen. Sie werden einmalig manuell in den jeweiligen alten Ordner auf dem Strato-Webspace gelegt, nicht in den Export:
 
-`redirect-alt/.htaccess` leitet `www.lipponer.de/blog/…` per 301 auf `cornelius.lipponer.de/…` um (Präfix `/blog/` entfällt). Die Datei wird einmalig manuell in den alten Blog-Ordner auf dem Webspace gelegt, nicht in den Export und nicht in die neue Subdomain.
+| Datei | Alter Ordner | Leitet um von → nach |
+|---|---|---|
+| `redirect-alt/blog/.htaccess` | `/blog` | `www.lipponer.de/blog/…` → `cornelius.lipponer.de/…` |
+| `redirect-alt/stroodle/.htaccess` | `/stroodle` | `www.lipponer.de/stroodle/…` → `stroodle.lipponer.de/…` |
+| `redirect-alt/grosser-preis/.htaccess` | `/grosser-preis` | `www.lipponer.de/grosser-preis/…` → `grosser-preis.lipponer.de/…` |

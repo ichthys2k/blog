@@ -126,7 +126,7 @@ src/lib/posts.ts          -> Dateisystemzugriff, Frontmatter, Sortierung
 | `public/` | Bilder, Header-Grafiken, Audiodateien. |
 | `out/` | Ergebnis des statischen Exports. |
 | `.github/workflows/deploy.yml` | Build und Veröffentlichung auf GitHub Pages bei Push auf `main`. |
-| `redirect-alt/.htaccess` | 301-Weiterleitung vom alten Pfad `www.lipponer.de/blog/` auf die neue Domain; manuell im alten Strato-Ordner abzulegen. |
+| `redirect-alt/*/.htaccess` | 301-Weiterleitungen von alten Pfaden (`/blog`, `/stroodle`, `/grosser-preis`) auf die neuen Subdomains; manuell in den alten Strato-Ordnern abzulegen. |
 | `ideas.md` | Redaktionelle Ideensammlung für weitere Artikel. |
 | `AGENTS.md`, `CLAUDE.md` | Hinweise für Next.js-Agenten für diese Next.js-Version. |
 | `README.md` | Unverändertes `create-next-app`-Template; beschreibt weder Projekt noch Deployment. |
@@ -160,9 +160,8 @@ Der Deploy-Pfad ist reproduzierbar und kommt ohne Zugangsdaten im Repository aus
 - `package.json` weist Version `0.1.0` aus. Das Projekt ist privat, es ist kein öffentliches Paket und keine Bibliothek.
 - Die Seite ist vollständig statisch. Es gibt keine Laufzeit-Logik, keine Middleware, keine API-Routen und keine Möglichkeit, Inhalte ohne Rebuild zu ändern.
 - `Artikel/` enthält sieben Dateien (sechs Markdown-Entwürfe und eine Datei ohne Dateiendung) sowie ein Anhangverzeichnis. Diese redaktionellen Bestände sind bewusst nicht Teil des Builds und werden erst nach Überarbeitung nach `src/content/blog/` übernommen.
-- `temp_html.html` und `temp_impressum.html` liegen als Hilfsdateien im Projektverzeichnis; `test_sftp.cjs` und `test_sftp2.cjs` sind Überbleibsel aus der Einrichtung des Deployments.
+- `temp_html.html` und `temp_impressum.html` liegen als Hilfsdateien im Projektverzeichnis.
 - `README.md` stammt aus dem Next.js-Template und empfiehlt Vercel, während der produktive Weg GitHub Pages ist. Diese Datei ersetzt den README für die tatsächliche Architektur.
 - Es gibt keinen Basispfad. Beitragsbilder aus `public/blog/` beginnen mit `/blog/...`.
 - Es gibt keine Tests; die einzige CI-Pipeline ist der Deploy-Workflow.
-- Übergangsweise liegt noch der alte SFTP-Deploy zu Strato (`deploy.cjs`, `zip.js`, `unzip.php`, `publish.sh`) im Repository; er wird entfernt, sobald GitHub Pages live ist (siehe `AGENTS.md`). Der verlässliche Prüfpfad ist `npm run build` in Verbindung mit `npm run lint`.
 - Der Workspace ist kein Git-Repository; es gibt daher keinen Commit-Status und keinen Rollback auf Seitenebene.
