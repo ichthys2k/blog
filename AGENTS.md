@@ -58,6 +58,12 @@ Bis GitHub Pages live ist (CNAME `cornelius` → `ichthys2k.github.io` bei Strat
 
 Sobald der CNAME auf GitHub zeigt, funktioniert dieser Weg nicht mehr (unzip.php ist dann nicht mehr erreichbar). Danach `deploy.cjs`, `zip.js`, `unzip.php`, `publish.sh`, `sftp-check.cjs`, `.github/workflows/veroeffentlichen.yml` und die Pakete `archiver` und `ssh2-sftp-client` entfernen und die lokale crontab-Zeile für `publish.sh` löschen.
 
-## Weiterleitung vom alten Blog
+## Weiterleitungen von alten Adressen
 
-`redirect-alt/.htaccess` leitet `www.lipponer.de/blog/…` per 301 auf `cornelius.lipponer.de/…` um (Präfix `/blog/` entfällt). Die Datei wird einmalig manuell in den alten Blog-Ordner auf dem Webspace gelegt, nicht in den Export und nicht in die neue Subdomain.
+In `redirect-alt/` liegen `.htaccess`-Dateien für 301-Weiterleitungen. Sie werden einmalig manuell in den jeweiligen alten Ordner auf dem Strato-Webspace gelegt, nicht in den Export:
+
+| Datei | Alter Ordner | Leitet um von → nach |
+|---|---|---|
+| `redirect-alt/blog/.htaccess` | `/blog` | `www.lipponer.de/blog/…` → `cornelius.lipponer.de/…` |
+| `redirect-alt/stroodle/.htaccess` | `/stroodle` | `www.lipponer.de/stroodle/…` → `stroodle.lipponer.de/…` |
+| `redirect-alt/grosser-preis/.htaccess` | `/grosser-preis` | `www.lipponer.de/grosser-preis/…` → `grosser-preis.lipponer.de/…` |

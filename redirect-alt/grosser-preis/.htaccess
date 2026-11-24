@@ -1,0 +1,17 @@
+# Weiterleitung von www.lipponer.de/grosser-preis/ auf https://grosser-preis.lipponer.de/
+#
+# Diese Datei gehört in den ALTEN Ordner /grosser-preis auf dem Strato-Webspace
+# (der Ordner, der unter https://www.lipponer.de/grosser-preis/ ausgeliefert wird).
+#
+# Zuordnung (der Pfad-Präfix /grosser-preis/ fällt weg, der Rest bleibt gleich):
+#   /grosser-preis/              -> https://grosser-preis.lipponer.de/
+#   /grosser-preis/<pfad>        -> https://grosser-preis.lipponer.de/<pfad>
+#
+# Die Bedingung auf den Host verhindert eine Endlosschleife, falls die
+# Subdomain grosser-preis.lipponer.de ebenfalls auf diesen Ordner zeigt.
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{HTTP_HOST} !^grosser-preis\.lipponer\.de$ [NC]
+  RewriteRule ^(.*)$ https://grosser-preis.lipponer.de/$1 [R=301,L,QSA]
+</IfModule>

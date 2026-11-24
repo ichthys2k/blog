@@ -126,7 +126,7 @@ src/lib/posts.ts          -> Dateisystemzugriff, Frontmatter, Sortierung
 | `public/` | Bilder, Header-Grafiken, Audiodateien. |
 | `out/` | Ergebnis des statischen Exports. |
 | `.github/workflows/deploy.yml` | Build und Veröffentlichung auf GitHub Pages bei Push auf `main`. |
-| `redirect-alt/.htaccess` | 301-Weiterleitung vom alten Pfad `www.lipponer.de/blog/` auf die neue Domain; manuell im alten Strato-Ordner abzulegen. |
+| `redirect-alt/*/.htaccess` | 301-Weiterleitungen von alten Pfaden (`/blog`, `/stroodle`, `/grosser-preis`) auf die neuen Subdomains; manuell in den alten Strato-Ordnern abzulegen. |
 | `ideas.md` | Redaktionelle Ideensammlung für weitere Artikel. |
 | `AGENTS.md`, `CLAUDE.md` | Hinweise für Next.js-Agenten für diese Next.js-Version. |
 | `README.md` | Unverändertes `create-next-app`-Template; beschreibt weder Projekt noch Deployment. |
