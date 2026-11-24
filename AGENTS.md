@@ -6,7 +6,7 @@ This version has breaking changes — APIs, conventions, and file structure may 
 
 # Blog-Workflow für KI-Agenten
 
-Dieses Repository enthält den statischen Next.js-Blog (`output: 'export'`, ohne `basePath`), der unter `https://cornelius.lipponer.de` bei Strato gehostet wird. Die Blog-Artikel liegen unter `/blog/<slug>/`.
+Dieses Repository enthält den statischen Next.js-Blog (`output: 'export'`, ohne `basePath`), der unter `https://cornelius.lipponer.de` über GitHub Pages gehostet wird. Die Blog-Artikel liegen unter `/blog/<slug>/`.
 
 ## Neuen Blog-Eintrag erstellen
 
@@ -31,27 +31,23 @@ Dieses Repository enthält den statischen Next.js-Blog (`output: 'export'`, ohne
 
 ## Bauen, Veröffentlichen & Git
 
-Wenn ein Artikel erstellt oder geändert wurde und veröffentlicht werden soll:
+Der Blog wird über **GitHub Pages** ausgeliefert (Custom Domain `cornelius.lipponer.de`, HTTPS automatisch durch GitHub). Der Workflow `.github/workflows/deploy.yml` baut bei jedem Push auf `main` den statischen Export (`out/`) und veröffentlicht ihn.
 
-1. **Statischen Export bauen:**
+1. **Lokal prüfen (optional):**
    ```bash
    npm run build
    ```
-2. **Export verpacken & auf Strato deployen:**
-   ```bash
-   node zip.js && node --env-file=.env deploy.cjs
-   ```
-   *(Lädt `out.zip` und `unzip.php` per SFTP in `SFTP_REMOTE_DIR` (Standard `/cornelius`) hoch, entpackt auf `cornelius.lipponer.de` und räumt die temporären Dateien auf dem Server wieder auf.)*
-3. **In das private Git-Repository pushen:**
+2. **Veröffentlichen:** Änderungen auf `main` pushen.
    ```bash
    git add -A && git commit -m "Neuer Artikel: <Titel oder Slug>" && git push
    ```
+   Der Deploy läuft danach automatisch (Status im Tab *Actions* des Repos).
 
 ## Wichtige Regeln
 
-- `.env` enthält SFTP-Zugangsdaten: **niemals** ausgeben, loggen oder aus `.gitignore` entfernen.
-- `out/`, `out.zip`, `.next/` und `node_modules/` werden über `.gitignore` ausgeschlossen und nicht committet.
-- Wenn der Nutzer ausdrücklich nur einen Entwurf wünscht, erstelle nur die Markdown-Datei (ohne `deploy.cjs` auszuführen).
+- `out/`, `.next/` und `node_modules/` werden über `.gitignore` ausgeschlossen und nicht committet.
+- Wenn der Nutzer ausdrücklich nur einen Entwurf wünscht, erstelle nur die Markdown-Datei und pushe nicht auf `main`.
+- Der frühere SFTP-Deploy zu Strato (`deploy.cjs`, `zip.js`, `unzip.php`) ist entfernt. Nicht wieder einführen.
 
 ## Weiterleitung vom alten Blog
 

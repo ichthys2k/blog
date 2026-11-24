@@ -2,9 +2,9 @@
 project: "blog"
 type: "content-site"
 status: "active"
-primary_purpose: "Persönliche Portfolio- und Artikelseite, die eigene Web-Apps, Unterrichtsprojekte und Beiträge zu Glaube, Code, KI und Klassenzimmer bündelt und als statischer Next.js-Export unter /blog ausliefert."
+primary_purpose: "Persönliche Portfolio- und Artikelseite, die eigene Web-Apps, Unterrichtsprojekte und Beiträge zu Glaube, Code, KI und Klassenzimmer bündelt und als statischer Next.js-Export unter cornelius.lipponer.de ausliefert."
 languages: ["TypeScript", "TSX", "Markdown", "CSS", "JavaScript"]
-entry_points: ["src/app/layout.tsx", "src/app/page.tsx", "src/app/blog/page.tsx", "src/app/blog/[slug]/page.tsx", "src/lib/posts.ts", "next.config.ts", "deploy.cjs"]
+entry_points: ["src/app/layout.tsx", "src/app/page.tsx", "src/app/blog/page.tsx", "src/app/blog/[slug]/page.tsx", "src/lib/posts.ts", "next.config.ts", ".github/workflows/deploy.yml"]
 ---
 
 # Blog – Projektübersicht
@@ -74,14 +74,14 @@ excerpt: "Kurzer Vorspann für Listen- und Metadatenansicht."
 ## Architektur und Technik
 
 - **Framework:** Next.js 16 mit App Router, React 19 und TypeScript.
-- **Auslieferung:** Statischer Export über `output: 'export'` mit `basePath: '/blog'`, `trailingSlash: true` und unoptimierten Bildern. Die Seite ist als Unterverzeichnis einer bestehenden Domain konfiguriert, nicht als eigenständige Root-Domain.
+- **Auslieferung:** Statischer Export über `output: 'export'` ohne `basePath`, mit `trailingSlash: true` und unoptimierten Bildern. Die Seite liegt im Root der Subdomain `cornelius.lipponer.de`.
 - **Styling:** Tailwind CSS 4 über `@tailwindcss/postcss` zusammen mit dem Typografie-Plugin; eigene CSS-Variablen und Glas-Karten-Klasse in `globals.css`.
 - **Schriften:** `next/font/google` mit Inter und Outfit, als CSS-Variablen eingebunden.
 - **Inhalte:** Markdown-Dateien im Repository als einzige Quelle der Wahrheit; `gray-matter` für das Frontmatter.
 - **Rendering:** `react-markdown` mit GitHub-Flavored-Markdown-Unterstützung und rohem HTML.
 - **Komponenten:** `Navbar` und `FooterGame` als Client-Komponenten; Seiten als Server-Komponenten.
 - **Qualität:** ESLint 9 mit `eslint-config-next`, TypeScript-Konfiguration über `tsconfig.json` mit Pfad-Alias `@/*`.
-- **Deployment:** manueller SFTP-Upload über `deploy.cjs` auf ein bestehendes Webhosting.
+- **Deployment:** GitHub Actions (`.github/workflows/deploy.yml`) baut bei jedem Push auf `main` und veröffentlicht auf GitHub Pages; HTTPS stellt GitHub automatisch bereit.
 
 Die Seitenaufteilung lautet:
 
@@ -100,9 +100,9 @@ src/lib/posts.ts          -> Dateisystemzugriff, Frontmatter, Sortierung
 2. **Lesen zur Build-Zeit:** `getSortedPostsData` liest alle Dateien, parst das Frontmatter, leitet das Titelbild ab und sortiert absteigend nach `date`. `getPostData` liefert eine einzelne Seite inklusive Inhalt.
 3. **Statische Seitenerzeugung:** `generateStaticParams` erzeugt für jeden Slug eine Route; `generateMetadata` erzeugt Open-Graph-Daten mit absolutem Bildpfad.
 4. **Ausgabe:** Der Build erzeugt eine reine HTML-Ausgabe; zur Laufzeit werden keine Beiträge nachgeladen.
-5. **Medien:** Bilder, Header-Grafiken und Audiodateien liegen statisch in `public/` und werden über den Basispfad ausgeliefert. Beiträge verweisen entsprechend auf Pfade mit `/blog/...`-Präfix.
+5. **Medien:** Bilder, Header-Grafiken und Audiodateien liegen statisch in `public/` Dateien aus `public/blog/` werden als `/blog/<datei>` referenziert, Dateien direkt in `public/` als `/<datei>`.
 6. **Externe Verweise:** Projekt- und Social-Links verlassen die Anwendung; es findet keine externe API-Anbindung statt.
-7. **Deployment:** `out/` wird zu einem Archiv gepackt, per SFTP übertragen und serverseitig über ein PHP-Skript entpackt.
+7. **Deployment:** GitHub Actions baut `out/` und veröffentlicht es als GitHub-Pages-Artefakt.
 8. **Clientzustand:** `Navbar` verwaltet Mobile-Menü und offenes Dropdown; `FooterGame` hält Spielstand und kurzlebige Emoji-Animationen. Cookies, lokale Nutzerdaten und Tracking werden nicht verwendet.
 
 ## Wichtige Dateien und Einstiegspunkte
@@ -125,7 +125,8 @@ src/lib/posts.ts          -> Dateisystemzugriff, Frontmatter, Sortierung
 | `Artikel/` | Sechs Markdown-Entwürfe, eine Datei ohne Dateiendung und ein Anhangverzeichnis; nicht Teil des Builds. |
 | `public/` | Bilder, Header-Grafiken, Audiodateien. |
 | `out/` | Ergebnis des statischen Exports. |
-| `deploy.cjs`, `zip.js`, `unzip.php` | Manueller Deploy-Pfad: Archiv, SFTP-Upload, serverseitiges Entpacken. |
+| `.github/workflows/deploy.yml` | Build und Veröffentlichung auf GitHub Pages bei Push auf `main`. |
+| `redirect-alt/.htaccess` | 301-Weiterleitung vom alten Pfad `www.lipponer.de/blog/` auf die neue Domain; manuell im alten Strato-Ordner abzulegen. |
 | `ideas.md` | Redaktionelle Ideensammlung für weitere Artikel. |
 | `AGENTS.md`, `CLAUDE.md` | Hinweise für Next.js-Agenten für diese Next.js-Version. |
 | `README.md` | Unverändertes `create-next-app`-Template; beschreibt weder Projekt noch Deployment. |
@@ -149,9 +150,9 @@ npm run lint
 1. Neue Datei unter `src/content/blog/` anlegen, Dateiname ohne Endung ist der Slug.
 2. `title`, `date` und `excerpt` im Frontmatter setzen und ein Titelbild einbinden.
 3. `npm run build` ausführen; die Seite für den neuen Slug entsteht automatisch.
-4. Exportpaket über das Deployment-Skript veröffentlichen.
+4. Auf `main` pushen; der Workflow veröffentlicht automatisch.
 
-Der Deploy-Pfad benötigt einen Build, ein Archiv, den SFTP-Upload und das anschließende Entpacken auf dem Server. Für eine gemeinsame Entwicklung sollte dieser Schritt reproduzierbar und ohne fest hinterlegte Zugangsdaten aufgebaut sein.
+Der Deploy-Pfad ist reproduzierbar und kommt ohne Zugangsdaten im Repository aus.
 
 ## Projektstatus und Abgrenzung
 
@@ -160,8 +161,7 @@ Der Deploy-Pfad benötigt einen Build, ein Archiv, den SFTP-Upload und das ansch
 - Die Seite ist vollständig statisch. Es gibt keine Laufzeit-Logik, keine Middleware, keine API-Routen und keine Möglichkeit, Inhalte ohne Rebuild zu ändern.
 - `Artikel/` enthält sieben Dateien (sechs Markdown-Entwürfe und eine Datei ohne Dateiendung) sowie ein Anhangverzeichnis. Diese redaktionellen Bestände sind bewusst nicht Teil des Builds und werden erst nach Überarbeitung nach `src/content/blog/` übernommen.
 - `temp_html.html` und `temp_impressum.html` liegen als Hilfsdateien im Projektverzeichnis; `test_sftp.cjs` und `test_sftp2.cjs` sind Überbleibsel aus der Einrichtung des Deployments.
-- `deploy.cjs` enthält fest hinterlegte Zugangsdaten für den SFTP-Upload. Konfigurationswerte und Zugangsdaten gehören nicht in diese Projektübersicht und sollten für eine weitere Veröffentlichung ausgelagert werden.
-- `README.md` stammt aus dem Next.js-Template und empfiehlt Vercel, während der produktive Weg ein manueller SFTP-Upload ist. Diese Datei ersetzt den README für die tatsächliche Architektur.
-- Der Basispfad `/blog` ist hart kodiert. Beitragsbilder müssen entsprechend mit `/blog/...` beginnen; relative oder absolute Pfade ohne dieses Präfix funktionieren im Export nicht.
-- Es gibt keine Tests und keine CI-Pipeline. Der verlässliche Prüfpfad ist `npm run build` in Verbindung mit `npm run lint`.
+- `README.md` stammt aus dem Next.js-Template und empfiehlt Vercel, während der produktive Weg GitHub Pages ist. Diese Datei ersetzt den README für die tatsächliche Architektur.
+- Es gibt keinen Basispfad. Beitragsbilder aus `public/blog/` beginnen mit `/blog/...`.
+- Es gibt keine Tests; die einzige CI-Pipeline ist der Deploy-Workflow. Der verlässliche Prüfpfad ist `npm run build` in Verbindung mit `npm run lint`.
 - Der Workspace ist kein Git-Repository; es gibt daher keinen Commit-Status und keinen Rollback auf Seitenebene.
