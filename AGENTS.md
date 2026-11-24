@@ -24,6 +24,7 @@ Dieses Repository enthält den statischen Next.js-Blog (`output: 'export'`, ohne
    ---
    ```
    - `date` bestimmt die Sortierung (neueste zuerst).
+   - Artikel mit einem Datum in der Zukunft blendet `src/lib/posts.ts` aus; sie erscheinen beim ersten Build an oder nach ihrem Datum (lokale Vorschau aller Artikel: `SHOW_FUTURE_POSTS=1 npm run dev`).
 3. **Bilder & Medien:**
    - Bilder in `public/blog/` ablegen.
    - Da kein `basePath` gesetzt ist, werden Dateien aus `public/blog/<datei>` im Markdown und Frontmatter als `/blog/<datei>` referenziert.
@@ -31,7 +32,10 @@ Dieses Repository enthält den statischen Next.js-Blog (`output: 'export'`, ohne
 
 ## Bauen, Veröffentlichen & Git
 
-Der Blog wird über **GitHub Pages** ausgeliefert (Custom Domain `cornelius.lipponer.de`, HTTPS automatisch durch GitHub). Der Workflow `.github/workflows/deploy.yml` baut bei jedem Push auf `main` den statischen Export (`out/`) und veröffentlicht ihn.
+Der Blog wird über **GitHub Pages** ausgeliefert (Custom Domain `cornelius.lipponer.de`, HTTPS automatisch durch GitHub). Der Workflow `.github/workflows/deploy.yml` baut den statischen Export (`out/`) und veröffentlicht ihn
+- bei jedem Push auf `main`,
+- zeitgesteuert sonntags und mittwochs (für Artikel mit Datum in der Zukunft),
+- von Hand über den Tab *Actions*.
 
 1. **Lokal prüfen (optional):**
    ```bash
@@ -41,13 +45,18 @@ Der Blog wird über **GitHub Pages** ausgeliefert (Custom Domain `cornelius.lipp
    ```bash
    git add -A && git commit -m "Neuer Artikel: <Titel oder Slug>" && git push
    ```
-   Der Deploy läuft danach automatisch (Status im Tab *Actions* des Repos).
 
 ## Wichtige Regeln
 
-- `out/`, `.next/` und `node_modules/` werden über `.gitignore` ausgeschlossen und nicht committet.
+- `.env` enthält SFTP-Zugangsdaten: **niemals** ausgeben, loggen oder aus `.gitignore` entfernen.
+- `out/`, `out.zip`, `.next/` und `node_modules/` werden über `.gitignore` ausgeschlossen und nicht committet.
 - Wenn der Nutzer ausdrücklich nur einen Entwurf wünscht, erstelle nur die Markdown-Datei und pushe nicht auf `main`.
-- Der frühere SFTP-Deploy zu Strato (`deploy.cjs`, `zip.js`, `unzip.php`) ist entfernt. Nicht wieder einführen.
+
+## Übergang: Strato-Deploy (wird entfernt)
+
+Bis GitHub Pages live ist (CNAME `cornelius` → `ichthys2k.github.io` bei Strato gesetzt), gibt es noch den alten Weg per SFTP: `./publish.sh` bzw. `node zip.js && node --env-file=.env deploy.cjs` (Zieladresse für unzip.php: `UNZIP_URL` in `.env`). Der GitHub-Workflow `.github/workflows/veroeffentlichen.yml` dafür ist nur manuell auslösbar.
+
+Sobald der CNAME auf GitHub zeigt, funktioniert dieser Weg nicht mehr (unzip.php ist dann nicht mehr erreichbar). Danach `deploy.cjs`, `zip.js`, `unzip.php`, `publish.sh`, `sftp-check.cjs`, `.github/workflows/veroeffentlichen.yml` und die Pakete `archiver` und `ssh2-sftp-client` entfernen und die lokale crontab-Zeile für `publish.sh` löschen.
 
 ## Weiterleitung vom alten Blog
 

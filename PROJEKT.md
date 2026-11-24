@@ -163,5 +163,6 @@ Der Deploy-Pfad ist reproduzierbar und kommt ohne Zugangsdaten im Repository aus
 - `temp_html.html` und `temp_impressum.html` liegen als Hilfsdateien im Projektverzeichnis; `test_sftp.cjs` und `test_sftp2.cjs` sind Überbleibsel aus der Einrichtung des Deployments.
 - `README.md` stammt aus dem Next.js-Template und empfiehlt Vercel, während der produktive Weg GitHub Pages ist. Diese Datei ersetzt den README für die tatsächliche Architektur.
 - Es gibt keinen Basispfad. Beitragsbilder aus `public/blog/` beginnen mit `/blog/...`.
-- Es gibt keine Tests; die einzige CI-Pipeline ist der Deploy-Workflow. Der verlässliche Prüfpfad ist `npm run build` in Verbindung mit `npm run lint`.
+- Es gibt keine Tests; die einzige CI-Pipeline ist der Deploy-Workflow.
+- Übergangsweise liegt noch der alte SFTP-Deploy zu Strato (`deploy.cjs`, `zip.js`, `unzip.php`, `publish.sh`) im Repository; er wird entfernt, sobald GitHub Pages live ist (siehe `AGENTS.md`). Der verlässliche Prüfpfad ist `npm run build` in Verbindung mit `npm run lint`.
 - Der Workspace ist kein Git-Repository; es gibt daher keinen Commit-Status und keinen Rollback auf Seitenebene.

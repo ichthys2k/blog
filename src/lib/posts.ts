@@ -38,7 +38,14 @@ export function getSortedPostsData(): PostMetadata[] {
     };
   });
 
-  return allPostsData.sort((a, b) => {
+  // Artikel mit einem Datum in der Zukunft erst ab diesem Tag veröffentlichen.
+  // Mit SHOW_FUTURE_POSTS=1 (z. B. für die lokale Vorschau) werden alle angezeigt.
+  const today = new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Berlin' });
+  const visiblePosts = process.env.SHOW_FUTURE_POSTS === '1'
+    ? allPostsData
+    : allPostsData.filter((post) => String(post.date) <= today);
+
+  return visiblePosts.sort((a, b) => {
     if (a.date < b.date) {
       return 1;
     } else {
