@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="Lehrer am Pult mit Laptop, Scanner und Schulbüchern">
+  <rect width="1280" height="720" fill="#EEF5F2"/>
+  <!-- Tafel -->
+  <rect x="120" y="70" width="520" height="250" rx="10" fill="#14464C"/>
+  <rect x="136" y="86" width="488" height="218" rx="4" fill="#1F6F78"/>
+  <path d="M170 140h200M170 180h260M170 220h150" stroke="#E6F2F1" stroke-width="8" stroke-linecap="round" opacity=".7"/>
+  <circle cx="540" cy="180" r="44" fill="none" stroke="#F2A33A" stroke-width="8"/>
+  <!-- Fenster -->
+  <rect x="860" y="80" width="300" height="250" rx="8" fill="#14464C"/>
+  <rect x="874" y="94" width="272" height="222" rx="4" fill="#BBDDE6"/>
+  <path d="M1010 94v222M874 205h272" stroke="#14464C" stroke-width="8"/>
+  <!-- Pult -->
+  <rect x="0" y="520" width="1280" height="200" fill="#C98B45"/>
+  <rect x="0" y="520" width="1280" height="20" fill="#B5782F"/>
+  <!-- Lehrer -->
+  <path d="M470 520 C470 430 510 380 600 380 C690 380 730 430 730 520Z" fill="#23364A"/>
+  <path d="M570 380 L600 450 L630 380Z" fill="#FFF6E5"/>
+  <rect x="572" y="330" width="56" height="60" rx="16" fill="#E8B58F"/>
+  <ellipse cx="600" cy="285" rx="70" ry="78" fill="#E8B58F"/>
+  <path d="M532 280 C530 210 600 195 650 215 C680 228 674 262 668 292 C655 250 600 238 566 252 C552 258 546 272 544 296Z" fill="#6B4A3A"/>
+  <circle cx="574" cy="296" r="5" fill="#23364A"/><circle cx="630" cy="296" r="5" fill="#23364A"/>
+  <g fill="none" stroke="#23364A" stroke-width="4"><circle cx="574" cy="296" r="17"/><circle cx="630" cy="296" r="17"/><path d="M591 296h22"/></g>
+  <path d="M580 332 Q603 346 626 332" stroke="#B5582F" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <!-- Laptop -->
+  <path d="M700 520 L760 395 H1000 L1040 520Z" fill="#23364A"/>
+  <path d="M716 508 L768 407 H992 L1024 508Z" fill="#FFF6E5"/>
+  <rect x="790" y="430" width="90" height="52" rx="4" fill="#F2A33A" opacity=".85"/>
+  <g fill="#1F6F78" opacity=".75"><rect x="898" y="430" width="80" height="8" rx="4"/><rect x="898" y="448" width="60" height="8" rx="4"/><rect x="898" y="466" width="80" height="8" rx="4"/></g>
+  <rect x="680" y="520" width="380" height="16" rx="8" fill="#14464C"/>
+  <!-- Scanner mit Blatt -->
+  <rect x="1090" y="470" width="150" height="50" rx="8" fill="#14464C"/>
+  <rect x="1104" y="456" width="122" height="22" rx="4" fill="#E6F2F1"/>
+  <path d="M1114 456 l8 -52 h96 l8 52Z" fill="#FFF6E5"/>
+  <g stroke="#1F6F78" stroke-width="5" stroke-linecap="round" opacity=".7"><path d="M1140 420h60M1136 436h66"/></g>
+  <rect x="1190" y="490" width="30" height="8" rx="4" fill="#F2A33A"/>
+  <!-- Bücherstapel -->
+  <rect x="120" y="470" width="300" height="50" rx="6" fill="#1F6F78"/>
+  <rect x="150" y="425" width="260" height="45" rx="6" fill="#F2A33A"/>
+  <rect x="130" y="385" width="270" height="40" rx="6" fill="#23364A"/>
+  <rect x="160" y="350" width="220" height="35" rx="6" fill="#BBDDE6"/>
+  <g stroke="#FFF6E5" stroke-width="4" opacity=".6"><path d="M140 495h250M170 447h220M146 405h240"/></g>
+</svg>

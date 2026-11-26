@@ -2,7 +2,10 @@
 title: "Der Screenshot im Schulbuch: Warum diesmal die Verlage den ersten Schritt machen müssen"
 date: "2026-11-26"
 excerpt: "Von der Videokassette über MP3 bis Google News: Jede neue Technik hat die Rechteinhaber überrumpelt. Und jedes Mal hat nicht das Verbot gewonnen, sondern das bessere Angebot. Was das für Schulbuchverlage und KI bedeutet."
+image: "/blog/schulbuch-ki-header.svg"
 ---
+
+![Eine Schülerin fotografiert die Vokabelseite im Schulbuch mit dem Handy](/blog/schulbuch-ki-header.svg)
 
 Eine Schülerin hält ihr Handy über die Vokabelseite im Englischbuch, macht ein Foto, lädt es in eine KI hoch und schreibt: „Frag mich ab.“ Zwei Minuten später übt sie Vokabeln, geduldiger und besser, als es das Buch je könnte.
 
@@ -14,6 +17,8 @@ Aber ich will mir die Sache nicht zu leicht machen. Deshalb ein Blick zurück.
 
 ## Das Muster kennen wir schon
 
+![Zeitleiste: Videokassette, CD, MP3-Player und digitale Zeitung](/blog/schulbuch-ki-geschichte.svg)
+
 **Videokassette und CD-Brenner.** Plötzlich konnte jeder zuhause Filme und Musik kopieren. Die Industrie war empört. Am Ende stand ein Kompromiss: Die Privatkopie blieb erlaubt, dafür zahlt man seitdem eine kleine Abgabe auf Kassetten, Brenner und Rohlinge. Keiner fand ihn perfekt, aber er hat funktioniert.
 
 **MP3 und Tauschbörsen.** Mit schnellem Internet wurde ab Ende der 90er aus Kopieren ein Massenphänomen. Die Musikindustrie klagte, mahnte ab und verlor trotzdem Jahr um Jahr Umsatz. Gedreht hat sich das erst, als es etwas Besseres gab als die Raubkopie: iTunes, später Streaming. Bequem, legal, bezahlbar. Das Verbot hat die Leute nicht zurückgeholt, das Angebot hat es getan.
@@ -23,6 +28,8 @@ Aber ich will mir die Sache nicht zu leicht machen. Deshalb ein Blick zurück.
 Das Muster ist jedes Mal gleich: Erst der Aufschrei, dann das Ignorieren der Regeln im Alltag, und am Ende ein Kompromiss, der näher an der Wirklichkeit liegt als das ursprüngliche Verbot.
 
 ## Was diesmal anders ist
+
+![Lehrer am Pult mit Laptop, Scanner und Schulbüchern](/blog/schulbuch-ki-lehrer.svg)
 
 Bei einer CD konnte man die Kopie sehen. Man konnte Rohlinge verteuern und Raubkopierer abmahnen. Bei KI ist das schwieriger.
 
@@ -54,6 +61,8 @@ Ich habe keine Patentlösung, aber ein paar Richtungen, die mir plausibel ersche
 Die ist nicht aus dem Schneider. „Alles ist öffentlich, also dürfen wir alles“ ist als Haltung genauso wenig tragfähig wie „nichts darf kopiert werden“. Wer mit fremder Arbeit Geld verdient, sollte sich an den Kosten dieser Arbeit beteiligen. Das gilt für Musik, für Zeitungen und für Schulbücher.
 
 ## Meine Position
+
+![Bücher und KI-Netzwerk, verbunden durch eine Brücke aus Buchseiten](/blog/schulbuch-ki-bruecke.svg)
 
 Ich will ethisch handeln, und ich will meinen Schülern nicht beibringen, dass fremde Arbeit nichts wert ist. Gleichzeitig habe ich keine Lust, so zu tun, als ließe sich das Rad zurückdrehen. Die Geschichte der VHS-Kassette, des CD-Brenners und des MP3-Players zeigt, dass am Ende nicht die gewinnt, die am lautesten verbietet, sondern die, die das Problem löst, das die Leute eigentlich hatten.
 

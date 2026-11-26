@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="Bücherstapel und Netzwerk, verbunden durch eine Brücke aus aufgeschlagenen Seiten">
+  <rect width="1280" height="720" fill="#E6F2F1"/>
+  <circle cx="640" cy="720" r="420" fill="#F7E3BC" opacity=".5"/>
+  <!-- Boden / Schlucht -->
+  <path d="M0 520H430L470 720H0Z" fill="#14464C"/>
+  <path d="M1280 520H850L810 720H1280Z" fill="#14464C"/>
+  <rect x="0" y="504" width="440" height="22" fill="#1F6F78"/>
+  <rect x="840" y="504" width="440" height="22" fill="#1F6F78"/>
+  <!-- Bücher links -->
+  <rect x="90" y="450" width="260" height="54" rx="6" fill="#F2A33A"/>
+  <rect x="115" y="400" width="230" height="50" rx="6" fill="#23364A"/>
+  <rect x="100" y="352" width="240" height="48" rx="6" fill="#1F6F78"/>
+  <rect x="130" y="308" width="200" height="44" rx="6" fill="#BBDDE6"/>
+  <g stroke="#FFF6E5" stroke-width="4" opacity=".6"><path d="M105 477h230M130 425h200M115 376h210M145 330h170"/></g>
+  <!-- Netzwerk rechts -->
+  <g stroke="#1F6F78" stroke-width="5" opacity=".8" fill="none">
+    <path d="M1000 360L1100 280L1180 380L1100 460L1000 360M1100 280L1100 460M1000 360L1180 380"/>
+    <path d="M1000 360L930 440M1100 460L1040 500M1180 380L1220 300"/>
+  </g>
+  <g fill="#F2A33A" stroke="#14464C" stroke-width="5">
+    <circle cx="1000" cy="360" r="20"/><circle cx="1100" cy="280" r="24"/><circle cx="1180" cy="380" r="18"/><circle cx="1100" cy="460" r="22"/>
+  </g>
+  <g fill="#23364A"><circle cx="930" cy="440" r="11"/><circle cx="1040" cy="500" r="10"/><circle cx="1220" cy="300" r="10"/></g>
+  <circle cx="1100" cy="370" r="150" fill="#F2A33A" opacity=".1"/>
+  <!-- Brücke aus Seiten -->
+  <g>
+    <path d="M440 500 L560 470 L560 520 L440 526Z" fill="#FFF6E5" stroke="#14464C" stroke-width="4"/>
+    <path d="M550 470 L640 456 L730 470 L730 520 L640 508 L550 520Z" fill="#FBEFD3" stroke="#14464C" stroke-width="4"/>
+    <path d="M720 470 L840 500 L840 526 L720 520Z" fill="#FFF6E5" stroke="#14464C" stroke-width="4"/>
+    <path d="M640 456V508" stroke="#14464C" stroke-width="4"/>
+    <g stroke="#1F6F78" stroke-width="4" stroke-linecap="round" opacity=".7">
+      <path d="M455 495l90-20M455 510l90-18M740 478l90 20M740 494l90 18M570 480l56-8M570 496l56-8M654 472l56 8M654 488l56 8"/>
+    </g>
+  </g>
+  <!-- Figuren auf der Brücke -->
+  <g>
+    <circle cx="560" cy="418" r="16" fill="#E8B58F"/><rect x="545" y="434" width="30" height="40" rx="10" fill="#1F6F78"/>
+    <circle cx="730" cy="418" r="16" fill="#E8B58F"/><rect x="715" y="434" width="30" height="40" rx="10" fill="#23364A"/>
+    <path d="M575 450 C610 440 690 440 715 450" stroke="#E8B58F" stroke-width="9" stroke-linecap="round" fill="none"/>
+  </g>
+</svg>

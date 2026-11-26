@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="Schülerin fotografiert eine Vokabelseite mit dem Handy">
+  <rect width="1280" height="720" fill="#E6F2F1"/>
+  <circle cx="1030" cy="170" r="210" fill="#F7E3BC" opacity=".55"/>
+  <!-- window -->
+  <rect x="90" y="90" width="230" height="270" rx="10" fill="#14464C"/>
+  <rect x="104" y="104" width="202" height="242" rx="4" fill="#26506E"/>
+  <circle cx="240" cy="170" r="26" fill="#F2C86B"/>
+  <path d="M205 104v242M104 225h202" stroke="#14464C" stroke-width="8"/>
+  <!-- lamp -->
+  <path d="M1010 540 L1060 330" stroke="#14464C" stroke-width="12" stroke-linecap="round"/>
+  <path d="M1060 330 L1130 250" stroke="#14464C" stroke-width="12" stroke-linecap="round"/>
+  <path d="M1090 215 L1190 255 L1150 320 L1070 270Z" fill="#F2A33A"/>
+  <path d="M1110 310 L980 560 L1210 560Z" fill="#F7D58A" opacity=".35"/>
+  <!-- desk -->
+  <rect x="0" y="540" width="1280" height="180" fill="#C98B45"/>
+  <rect x="0" y="540" width="1280" height="18" fill="#B5782F"/>
+  <!-- girl -->
+  <path d="M470 720 C470 590 520 520 640 520 C760 520 810 590 810 720Z" fill="#1F6F78"/>
+  <rect x="610" y="470" width="60" height="70" rx="18" fill="#E8B58F"/>
+  <ellipse cx="640" cy="410" rx="82" ry="92" fill="#E8B58F"/>
+  <path d="M556 410 C548 300 640 290 700 320 C735 335 730 380 724 420 C710 370 650 350 600 365 C580 372 570 390 566 430Z" fill="#3B2A24"/>
+  <path d="M560 400 C535 470 545 520 575 535 C560 480 575 440 580 405Z" fill="#3B2A24"/>
+  <circle cx="610" cy="418" r="6" fill="#23364A"/><circle cx="672" cy="418" r="6" fill="#23364A"/>
+  <path d="M618 452 Q641 468 664 452" stroke="#B5582F" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <!-- book -->
+  <path d="M330 640 L640 600 L950 640 L950 690 L640 650 L330 690Z" fill="#14464C"/>
+  <path d="M340 625 L640 585 L640 645 L340 685Z" fill="#FFF6E5"/>
+  <path d="M940 625 L640 585 L640 645 L940 685Z" fill="#FBEFD3"/>
+  <g stroke="#1F6F78" stroke-width="5" stroke-linecap="round" opacity=".7">
+    <path d="M375 625h95M375 645h120M375 665h80M520 618h90M520 638h70M520 658h95"/>
+    <path d="M670 618h95M670 638h120M670 658h80M815 625h90M815 645h70M815 665h95"/>
+  </g>
+  <!-- arm + phone -->
+  <path d="M760 570 C830 520 850 440 840 380" stroke="#1F6F78" stroke-width="46" stroke-linecap="round" fill="none"/>
+  <g transform="rotate(-8 850 330)">
+    <rect x="805" y="240" width="110" height="190" rx="16" fill="#23364A"/>
+    <rect x="814" y="254" width="92" height="162" rx="8" fill="#FFF6E5"/>
+    <rect x="824" y="270" width="56" height="22" rx="8" fill="#1F6F78"/>
+    <rect x="840" y="302" width="56" height="22" rx="8" fill="#F2A33A"/>
+    <rect x="824" y="334" width="44" height="22" rx="8" fill="#1F6F78"/>
+    <circle cx="860" cy="388" r="9" fill="#E6F2F1"/>
+  </g>
+  <circle cx="852" cy="300" r="60" fill="#F2A33A" opacity=".18"/>
+  <circle cx="852" cy="300" r="96" fill="#F2A33A" opacity=".1"/>
+  <path d="M900 330 L940 400 L760 560" stroke="#F2A33A" stroke-width="5" stroke-dasharray="4 14" stroke-linecap="round" fill="none" opacity=".8"/>
+</svg>
