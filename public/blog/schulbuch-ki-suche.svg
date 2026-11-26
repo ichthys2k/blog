@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="Suchleiste, darunter eine große KI-Antwortkarte; links und rechts verblassen Webseiten, zu denen keine Klicks mehr führen">
+  <rect width="1280" height="720" fill="#E6F2F1"/>
+  <circle cx="640" cy="380" r="300" fill="#F7E3BC" opacity=".5"/>
+  <!-- Suchleiste -->
+  <rect x="300" y="80" width="680" height="84" rx="42" fill="#FFF6E5" stroke="#14464C" stroke-width="6"/>
+  <circle cx="368" cy="120" r="20" fill="none" stroke="#14464C" stroke-width="8"/>
+  <path d="M383 135 L402 154" stroke="#14464C" stroke-width="8" stroke-linecap="round"/>
+  <rect x="440" y="112" width="240" height="14" rx="7" fill="#1F6F78" opacity=".6"/>
+  <circle cx="916" cy="122" r="22" fill="#F2A33A" stroke="#14464C" stroke-width="5"/>
+  <!-- KI-Antwortkarte -->
+  <rect x="330" y="220" width="620" height="290" rx="22" fill="#FFF6E5" stroke="#14464C" stroke-width="6"/>
+  <path d="M390 270 l10 28 28 10 -28 10 -10 28 -10 -28 -28 -10 28 -10Z" fill="#F2A33A" stroke="#14464C" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M452 288h260" stroke="#14464C" stroke-width="10" stroke-linecap="round"/>
+  <g stroke="#1F6F78" stroke-width="9" stroke-linecap="round" opacity=".75">
+    <path d="M380 360h480M380 396h430M380 432h470M380 468h330"/>
+  </g>
+  <!-- Webseiten links -->
+  <g opacity=".7">
+    <rect x="50" y="230" width="170" height="110" rx="10" fill="#BBDDE6" stroke="#14464C" stroke-width="4" stroke-dasharray="10 8"/>
+    <rect x="50" y="370" width="170" height="110" rx="10" fill="#BBDDE6" stroke="#14464C" stroke-width="4" stroke-dasharray="10 8"/>
+    <rect x="50" y="510" width="170" height="110" rx="10" fill="#BBDDE6" stroke="#14464C" stroke-width="4" stroke-dasharray="10 8"/>
+    <g stroke="#1F6F78" stroke-width="6" stroke-linecap="round"><path d="M72 262h100M72 288h120M72 402h100M72 428h120M72 542h100M72 568h120"/></g>
+  </g>
+  <!-- Webseiten rechts -->
+  <g opacity=".7">
+    <rect x="1060" y="230" width="170" height="110" rx="10" fill="#BBDDE6" stroke="#14464C" stroke-width="4" stroke-dasharray="10 8"/>
+    <rect x="1060" y="370" width="170" height="110" rx="10" fill="#BBDDE6" stroke="#14464C" stroke-width="4" stroke-dasharray="10 8"/>
+    <rect x="1060" y="510" width="170" height="110" rx="10" fill="#BBDDE6" stroke="#14464C" stroke-width="4" stroke-dasharray="10 8"/>
+    <g stroke="#1F6F78" stroke-width="6" stroke-linecap="round"><path d="M1082 262h100M1082 288h120M1082 402h100M1082 428h120M1082 542h100M1082 568h120"/></g>
+  </g>
+  <!-- unterbrochene Klickpfade mit Kreuz -->
+  <g stroke="#14464C" stroke-width="5" stroke-linecap="round" stroke-dasharray="3 12" fill="none">
+    <path d="M330 300 L240 285"/><path d="M330 400 L240 425"/><path d="M330 480 L240 565"/>
+    <path d="M950 300 L1040 285"/><path d="M950 400 L1040 425"/><path d="M950 480 L1040 565"/>
+  </g>
+  <g stroke="#F2A33A" stroke-width="9" stroke-linecap="round">
+    <path d="M272 278l16 16M288 278l-16 16"/><path d="M272 406l16 16M288 406l-16 16"/><path d="M262 506l16 16M278 506l-16 16"/>
+    <path d="M992 278l16 16M1008 278l-16 16"/><path d="M992 406l16 16M1008 406l-16 16"/><path d="M1002 506l16 16M1018 506l-16 16"/>
+  </g>
+  <!-- Anzeige-Streifen unter der Antwort -->
+  <rect x="330" y="540" width="620" height="60" rx="14" fill="#F2A33A" opacity=".85" stroke="#14464C" stroke-width="5"/>
+  <circle cx="372" cy="570" r="12" fill="#14464C" opacity=".7"/>
+  <path d="M410 570h300" stroke="#14464C" stroke-width="8" stroke-linecap="round" opacity=".6"/>
+</svg>

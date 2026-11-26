@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="Ein geprüftes Arbeitsblatt mit Siegel, daneben Lehrplan-Kalender und Schutzschild, verbunden durch einen roten Faden">
+  <rect width="1280" height="720" fill="#E6F2F1"/>
+  <circle cx="640" cy="330" r="290" fill="#F7E3BC" opacity=".5"/>
+  <!-- roter Faden -->
+  <path d="M250 560 C400 470 520 640 640 580 C760 520 880 640 1030 560" stroke="#F2A33A" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <!-- Dokument in der Mitte -->
+  <rect x="440" y="80" width="400" height="460" rx="14" fill="#FFF6E5" stroke="#14464C" stroke-width="6"/>
+  <rect x="480" y="120" width="180" height="22" rx="8" fill="#14464C"/>
+  <g stroke="#1F6F78" stroke-width="9" stroke-linecap="round" opacity=".7">
+    <path d="M480 190h320M480 232h280M480 274h320M480 316h250M480 358h300"/>
+  </g>
+  <g fill="none" stroke="#14464C" stroke-width="5" stroke-linecap="round"><rect x="480" y="404" width="26" height="26" rx="5"/><rect x="480" y="450" width="26" height="26" rx="5"/></g>
+  <path d="M486 418 l7 7 12 -14M486 464 l7 7 12 -14" stroke="#1F6F78" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <g stroke="#1F6F78" stroke-width="8" stroke-linecap="round" opacity=".7"><path d="M526 418h200M526 464h160"/></g>
+  <!-- Siegel -->
+  <g transform="translate(780 470)">
+    <path d="M0 -70 L18 -52 L44 -58 L50 -32 L74 -22 L62 2 L74 26 L50 36 L44 62 L18 56 L0 74 L-18 56 L-44 62 L-50 36 L-74 26 L-62 2 L-74 -22 L-50 -32 L-44 -58 L-18 -52Z" fill="#F2A33A" stroke="#14464C" stroke-width="5" stroke-linejoin="round"/>
+    <circle cx="0" cy="2" r="38" fill="#FFF6E5" stroke="#14464C" stroke-width="5"/>
+    <path d="M-18 4 L-5 18 L20 -12" stroke="#1F6F78" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <!-- Kalender links (Lehrplan) -->
+  <g transform="translate(110 150)">
+    <rect width="240" height="230" rx="16" fill="#FFF6E5" stroke="#14464C" stroke-width="6"/>
+    <rect width="240" height="56" rx="16" fill="#1F6F78" stroke="#14464C" stroke-width="6"/>
+    <circle cx="60" cy="0" r="9" fill="#14464C"/><circle cx="180" cy="0" r="9" fill="#14464C"/>
+    <g fill="#BBDDE6" stroke="#14464C" stroke-width="3">
+      <rect x="22" y="76" width="40" height="34" rx="5"/><rect x="72" y="76" width="40" height="34" rx="5"/><rect x="122" y="76" width="40" height="34" rx="5"/><rect x="172" y="76" width="40" height="34" rx="5"/>
+      <rect x="22" y="120" width="40" height="34" rx="5"/><rect x="72" y="120" width="40" height="34" rx="5" fill="#F2A33A"/><rect x="122" y="120" width="40" height="34" rx="5"/><rect x="172" y="120" width="40" height="34" rx="5"/>
+      <rect x="22" y="164" width="40" height="34" rx="5"/><rect x="72" y="164" width="40" height="34" rx="5"/><rect x="122" y="164" width="40" height="34" rx="5"/>
+    </g>
+  </g>
+  <!-- Schild rechts (Rechtssicherheit) -->
+  <g transform="translate(930 140)">
+    <path d="M120 0 L240 40 V150 C240 220 180 262 120 290 C60 262 0 220 0 150 V40Z" fill="#FFF6E5" stroke="#14464C" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M120 34 L206 62 V148 C206 200 164 232 120 254 C76 232 34 200 34 148 V62Z" fill="#1F6F78"/>
+    <path d="M78 146 L108 176 L168 108" stroke="#FFF6E5" stroke-width="16" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <!-- Knoten am Faden -->
+  <g fill="#14464C"><circle cx="250" cy="560" r="14"/><circle cx="640" cy="580" r="14"/><circle cx="1030" cy="560" r="14"/></g>
+</svg>
