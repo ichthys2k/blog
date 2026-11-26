@@ -41,6 +41,16 @@ Die Lehre daraus ist unbequem: **Macht liegt dort, wo die Aufmerksamkeit ist.** 
 
 Bei Schulbüchern ist das Bild ähnlich, nur mit anderen Rollen. Die Lehrkräfte sind die Aufmerksamkeit. Wenn sie ihre Aufgaben künftig selbst erzeugen, braucht der Verlag die Lehrkräfte dringender als umgekehrt. Ich halte es für gut möglich, dass sich das Kräfteverhältnis bereits gedreht hat, auch wenn es noch nicht jeder merkt.
 
+## Selbst Google baut sein eigenes Geschäft um
+
+Wie drastisch der Umbruch ist, zeigt ein zweiter Blick auf Google. Jahrzehntelang lebte das Unternehmen vom immer gleichen Prinzip: Menschen suchen, bekommen eine Liste von Links, und neben den Links stehen Anzeigen. Das funktioniert nur, solange die Leute auf Webseiten klicken.
+
+Inzwischen beantwortet Google viele Fragen selbst, mit KI-Übersichten und dem KI-Modus. Und das Unternehmen weiß, dass es damit an seinem eigenen Geschäft sägt: Als Google im Oktober 2026 seine Quartalszahlen vorstellte, nannte der Geschäftschef die geringere Einnahmen-Ausbeute im KI-Modus als einen Grund dafür, dass die Werbeeinnahmen hinter den Erwartungen zurückblieben. Google macht es trotzdem. Lieber das eigene Modell selbst umbauen, als es von anderen entwerten zu lassen.
+
+Fairerweise gehört dazu: Das Suchgeschäft wächst weiter, und Google arbeitet daran, auch im KI-Modus Anzeigen unterzubringen. Zu sagen, das alte Modell sei tot, wäre übertrieben. Aber die Richtung ist klar. Und für Webseiten, die von Klicks leben, ist sie hart: Nach Messungen von Chartbeat ist der Suchverkehr von Google zu Nachrichtenseiten binnen eines Jahres um rund ein Drittel gesunken.
+
+Für unser Thema heißt das: Wenn selbst das Unternehmen, das das alte Spiel am besten beherrschte, sein Geschäftsmodell umbauen muss, wäre es naiv zu glauben, ein Zaun um Übungsaufgaben überdauere alles.
+
 ## Was nicht billig geworden ist
 
 Ich will es mir nicht zu einfach machen. Manches bleibt knapp, und das ist durchaus etwas wert:
