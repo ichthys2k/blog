@@ -15,6 +15,8 @@ Ich glaube, dass wir hier mehr erleben als eine weitere Urheberrechtsdebatte. Es
 
 ## Was Verlage eigentlich verkauft haben
 
+![Ein Stapel Aufgabenblätter hinter einem Gartenzaun mit Vorhängeschloss](/blog/schulbuch-ki-zaun.svg)
+
 Wenn man ehrlich ist, haben Schulbuchverlage nicht nur Inhalte verkauft, sondern vor allem **Mühe**. Aufgaben zu erfinden, zu erproben, zu sortieren und in eine sinnvolle Reihenfolge zu bringen, war aufwendig. Wer diese Arbeit nicht selbst leisten wollte oder konnte, kaufte sie.
 
 Geistiges Eigentum war der Zaun um diese Mühe. Er sorgte dafür, dass sich der Aufwand lohnte, weil niemand die Ergebnisse einfach mitnehmen durfte. Der Zaun funktionierte so lange, wie die Herstellung teuer war.
@@ -29,8 +31,7 @@ Ich will das nicht schadenfroh sagen. Hinter diesen Büchern stehen Menschen, di
 
 ## Der bittere Teil
 
-Dazu kommt eine Ironie. Sehr wahrscheinlich sind die Modelle, die jetzt Aufgaben erzeugen, auch mit Material solcher Verlage trainiert worden. Beweisen kann ich das nicht, aber ich würde nicht darauf wetten, dass es anders ist.
-
+Dazu kommt eine Ironie. Sehr wahrscheinlich sind die Modelle, die jetzt Aufgaben erzeugen, auch mit Material solcher Verlage trainiert worden.
 Das macht die Frage nach fairer Beteiligung berechtigt, und sie sollte gestellt werden. Aber sie ändert wenig an der Grundrechnung: Selbst wenn Lizenzgelder fließen, kommt die Knappheit nicht zurück. Ein gerechterer Ausgleich rettet nicht automatisch das alte Geschäftsmodell.
 
 ## Google News als Lehrstück
@@ -43,6 +44,8 @@ Bei Schulbüchern ist das Bild ähnlich, nur mit anderen Rollen. Die Lehrkräfte
 
 ## Selbst Google baut sein eigenes Geschäft um
 
+![Suchleiste mit großer KI-Antwortkarte, zu den Webseiten links und rechts führen keine Klicks mehr](/blog/schulbuch-ki-suche.svg)
+
 Wie drastisch der Umbruch ist, zeigt ein zweiter Blick auf Google. Jahrzehntelang lebte das Unternehmen vom immer gleichen Prinzip: Menschen suchen, bekommen eine Liste von Links, und neben den Links stehen Anzeigen. Das funktioniert nur, solange die Leute auf Webseiten klicken.
 
 Inzwischen beantwortet Google viele Fragen selbst, mit KI-Übersichten und dem KI-Modus. Und das Unternehmen weiß, dass es damit an seinem eigenen Geschäft sägt: Als Google im Oktober 2026 seine [Quartalszahlen](https://9to5google.com/2026/10/28/alphabet-q3-2026-earnings/) vorstellte, nannte der Geschäftschef die geringere Einnahmen-Ausbeute im KI-Modus als einen Grund dafür, dass die Werbeeinnahmen hinter den Erwartungen zurückblieben. Google macht es trotzdem. Lieber das eigene Modell selbst umbauen, als es von anderen entwerten zu lassen.
@@ -53,10 +56,11 @@ Für unser Thema heißt das: Wenn selbst das Unternehmen, das das alte Spiel am 
 
 ## Was nicht billig geworden ist
 
+![Geprüftes Arbeitsblatt mit Siegel, daneben Lehrplan-Kalender und Schutzschild, verbunden durch einen roten Faden](/blog/schulbuch-ki-werte.svg)
+
 Ich will es mir nicht zu einfach machen. Manches bleibt knapp, und das ist durchaus etwas wert:
 
 - **Verlässlichkeit.** Eine KI macht Fehler, und jede Aufgabe, die ich verwende, muss ich prüfen. Das ist meine Zeit.
-- **Passung zum Lehrplan.** Ein Schulbuch bildet ab, was in meinem Bundesland dran ist, und baut über Jahre sinnvoll aufeinander auf.
 - **Zulassung und Rechtssicherheit.** Ein geprüftes Lehrwerk gibt mir Rückendeckung gegenüber Eltern und Schulleitung.
 - **Roter Faden.** Dreißig gute Einzelaufgaben ergeben noch keine gute Unterrichtsreihe.
 
@@ -64,11 +68,11 @@ Das sind echte Werte. Nur sind es andere als „viele Aufgaben“.
 
 ## Was daraus folgt
 
-**Für die Verlage:** Wer weiter Inhalte verkaufen will, verkauft etwas, das jeder selbst erzeugen kann. Aussichtsreicher scheint mir, Verlässlichkeit, Lehrplanbezug und Service zu verkaufen: geprüfte, passende, rechtssichere Materialien, dazu Werkzeuge, mit denen Lehrkräfte schneller zu guten Ergebnissen kommen. Die Jagd auf Screenshots ist dagegen ein Abwehrkampf um einen Zaun, der kaum noch etwas schützt.
+**Für die Verlage:** Wer weiter Inhalte verkaufen will, verkauft etwas, das jeder selbst erzeugen kann. Aussichtsreicher scheint mir, Verlässlichkeit und Service zu verkaufen: geprüfte, passende, rechtssichere Materialien, dazu Werkzeuge, mit denen Lehrkräfte schneller zu guten Ergebnissen kommen. Die Jagd auf Screenshots ist dagegen ein Abwehrkampf um einen Zaun, der kaum noch etwas schützt.
 
 **Für Lehrkräfte:** Die Arbeit verschiebt sich vom Suchen zum Prüfen. Gute Aufgaben von schlechten zu unterscheiden, wird zur Kernkompetenz.
 
-**Für alle zusammen:** Wir brauchen Übergangsregeln, die fair sind, auch gegenüber denen, die bisher von diesem System lebten. Aber wir sollten dabei nicht so tun, als ließe sich die Zeit zurückdrehen.
+**Für alle zusammen:** Wir brauchen Übergangsregeln, die fair sind, auch gegenüber denen, die bisher von diesem System lebten. Aber wir sollten dabei nicht so tun, als ließe sich die Zeit zurückdrehen. Viele Geschäftsmodelle werden nicht mehr funktionieren. Arbeitsplätze werden verändert oder abgebaut werden, auch in anderen Branchen.
 
 ## Eine offene Frage
 
