@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="Eine Waage im Gleichgewicht: links ein Bücherstapel, rechts ein Smartphone">
+  <rect width="1280" height="720" fill="#E6F2F1"/>
+  <circle cx="640" cy="330" r="300" fill="#F7E3BC" opacity=".55"/>
+  <!-- Boden -->
+  <rect x="0" y="610" width="1280" height="110" fill="#14464C"/>
+  <!-- Säule + Fuß -->
+  <path d="M600 610 L620 190 H660 L680 610Z" fill="#23364A"/>
+  <rect x="520" y="590" width="240" height="30" rx="10" fill="#14464C"/>
+  <circle cx="640" cy="180" r="30" fill="#F2A33A" stroke="#14464C" stroke-width="8"/>
+  <!-- Balken -->
+  <rect x="210" y="170" width="860" height="22" rx="11" fill="#14464C"/>
+  <!-- Seile links -->
+  <path d="M250 190 L170 420M250 190 L330 420" stroke="#14464C" stroke-width="5"/>
+  <!-- Seile rechts -->
+  <path d="M1030 190 L950 420M1030 190 L1110 420" stroke="#14464C" stroke-width="5"/>
+  <!-- Schalen -->
+  <path d="M150 420 H350 C350 480 310 505 250 505 C190 505 150 480 150 420Z" fill="#1F6F78"/>
+  <path d="M930 420 H1130 C1130 480 1090 505 1030 505 C970 505 930 480 930 420Z" fill="#1F6F78"/>
+  <!-- Bücher links -->
+  <rect x="170" y="388" width="160" height="32" rx="5" fill="#F2A33A"/>
+  <rect x="182" y="354" width="136" height="34" rx="5" fill="#23364A"/>
+  <rect x="176" y="324" width="148" height="30" rx="5" fill="#BBDDE6"/>
+  <rect x="190" y="298" width="120" height="26" rx="5" fill="#1F6F78" stroke="#14464C" stroke-width="3"/>
+  <g stroke="#FFF6E5" stroke-width="3" opacity=".6"><path d="M180 404h140M192 371h116M186 339h128"/></g>
+  <!-- Handy rechts -->
+  <rect x="975" y="285" width="110" height="135" rx="16" fill="#23364A"/>
+  <rect x="984" y="296" width="92" height="105" rx="8" fill="#FFF6E5"/>
+  <rect x="994" y="308" width="56" height="18" rx="8" fill="#1F6F78"/>
+  <rect x="1010" y="334" width="56" height="18" rx="8" fill="#F2A33A"/>
+  <rect x="994" y="360" width="44" height="18" rx="8" fill="#1F6F78"/>
+  <circle cx="1030" cy="352" r="90" fill="#F2A33A" opacity=".14"/>
+  <!-- Figuren unten -->
+  <g>
+    <circle cx="390" cy="530" r="22" fill="#E8B58F"/><rect x="368" y="552" width="44" height="58" rx="14" fill="#1F6F78"/>
+    <circle cx="890" cy="530" r="22" fill="#E8B58F"/><rect x="868" y="552" width="44" height="58" rx="14" fill="#F2A33A"/>
+  </g>
+  <!-- Fragezeichen zwischen den Figuren -->
+  <path d="M610 520 C610 485 670 485 670 520 C670 545 640 548 640 575" stroke="#F2A33A" stroke-width="12" fill="none" stroke-linecap="round"/>
+  <circle cx="640" cy="598" r="8" fill="#F2A33A"/>
+</svg>
