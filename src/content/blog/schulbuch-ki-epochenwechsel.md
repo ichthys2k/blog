@@ -35,7 +35,7 @@ Das macht die Frage nach fairer Beteiligung berechtigt, und sie sollte gestellt 
 
 ## Google News als Lehrstück
 
-Genau dieses Muster haben wir schon einmal gesehen. Als die Zeitungsverlage mit dem Leistungsschutzrecht Geld von Google verlangten, zeigte Google die Ausschnitte lieber gar nicht mehr. Die Verlage merkten schnell, was das für ihre Klicks bedeutete, und erlaubten Google am Ende die Nutzung der Ausschnitte kostenlos.
+Genau dieses Muster haben wir schon einmal gesehen. Als die deutschen Zeitungsverlage 2014 über das Leistungsschutzrecht Geld von Google verlangten, zeigte Google die Ausschnitte lieber gar nicht mehr. Die Verlage merkten schnell, was das für ihre Klicks bedeutete, und erlaubten Google noch im selben Jahr die Nutzung der Ausschnitte kostenlos.
 
 Die Lehre daraus ist unbequem: **Macht liegt dort, wo die Aufmerksamkeit ist.** Die Verlage hielten sich für die Quelle und mussten feststellen, dass sie auf den Vermittler angewiesen waren.
 
