@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="Ein Stapel Arbeitsblätter links, ein Laptop rechts, aus dem ein endloser Strom von Blättern fließt">
+  <rect width="1280" height="720" fill="#E6F2F1"/>
+  <circle cx="900" cy="300" r="280" fill="#F7E3BC" opacity=".5"/>
+  <!-- Tisch -->
+  <rect x="0" y="560" width="1280" height="160" fill="#C98B45"/>
+  <rect x="0" y="560" width="1280" height="18" fill="#B5782F"/>
+  <!-- Stapel links, mit Preisschild -->
+  <g>
+    <rect x="130" y="470" width="260" height="90" rx="4" fill="#BBDDE6" stroke="#14464C" stroke-width="4"/>
+    <rect x="140" y="430" width="240" height="40" rx="4" fill="#FFF6E5" stroke="#14464C" stroke-width="4"/>
+    <rect x="135" y="392" width="250" height="38" rx="4" fill="#FBEFD3" stroke="#14464C" stroke-width="4"/>
+    <rect x="145" y="356" width="230" height="36" rx="4" fill="#FFF6E5" stroke="#14464C" stroke-width="4"/>
+    <g stroke="#1F6F78" stroke-width="5" stroke-linecap="round" opacity=".7"><path d="M170 376h120M170 412h150M170 450h130M170 510h180"/></g>
+    <!-- Preisschild -->
+    <path d="M330 300 L420 300 L440 330 L420 360 L330 360Z" fill="#F2A33A" stroke="#14464C" stroke-width="5"/>
+    <circle cx="346" cy="330" r="7" fill="#14464C"/>
+    <path d="M370 320h46M370 340h30" stroke="#14464C" stroke-width="6" stroke-linecap="round"/>
+    <path d="M345 330 C320 300 300 300 280 356" stroke="#14464C" stroke-width="4" fill="none" stroke-dasharray="3 8" stroke-linecap="round"/>
+  </g>
+  <!-- Laptop rechts -->
+  <path d="M720 560 L760 410 H1060 L1100 560Z" fill="#23364A"/>
+  <path d="M736 548 L772 424 H1048 L1084 548Z" fill="#26506E"/>
+  <rect x="690" y="560" width="440" height="16" rx="8" fill="#14464C"/>
+  <circle cx="910" cy="485" r="30" fill="#F2A33A" opacity=".85"/>
+  <path d="M898 485h24M910 473v24" stroke="#14464C" stroke-width="6" stroke-linecap="round"/>
+  <!-- Strom von Blättern -->
+  <g stroke="#14464C" stroke-width="3">
+    <rect x="800" y="330" width="90" height="60" rx="3" fill="#FFF6E5" transform="rotate(-18 845 360)"/>
+    <rect x="900" y="270" width="90" height="60" rx="3" fill="#FBEFD3" transform="rotate(10 945 300)"/>
+    <rect x="1000" y="320" width="90" height="60" rx="3" fill="#FFF6E5" transform="rotate(24 1045 350)"/>
+    <rect x="720" y="250" width="90" height="60" rx="3" fill="#FBEFD3" transform="rotate(-30 765 280)"/>
+    <rect x="860" y="190" width="90" height="60" rx="3" fill="#FFF6E5" transform="rotate(-6 905 220)"/>
+    <rect x="980" y="150" width="90" height="60" rx="3" fill="#FBEFD3" transform="rotate(18 1025 180)"/>
+    <rect x="1100" y="230" width="90" height="60" rx="3" fill="#FFF6E5" transform="rotate(34 1145 260)"/>
+    <rect x="780" y="120" width="90" height="60" rx="3" fill="#FBEFD3" transform="rotate(-24 825 150)"/>
+    <rect x="1150" y="130" width="90" height="60" rx="3" fill="#FFF6E5" transform="rotate(28 1195 160)"/>
+  </g>
+  <g stroke="#1F6F78" stroke-width="4" stroke-linecap="round" opacity=".6">
+    <path d="M815 360h50M920 296h50M1020 346h50M740 276h50M880 216h50M1000 176h50M1120 256h50M800 146h50M1170 156h50"/>
+  </g>
+  <!-- Pfeil zwischen beidem -->
+  <path d="M480 450 C550 420 620 420 690 450" stroke="#14464C" stroke-width="6" fill="none" stroke-linecap="round" stroke-dasharray="2 14"/>
+  <path d="M690 450 l-22 -4 m22 4 l-8 -20" stroke="#14464C" stroke-width="6" stroke-linecap="round"/>
+</svg>
