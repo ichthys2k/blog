@@ -46,6 +46,10 @@ Der Blog wird über **GitHub Pages** ausgeliefert (Custom Domain `cornelius.lipp
    git add -A && git commit -m "Neuer Artikel: <Titel oder Slug>" && git push
    ```
 
+## RSS-Feed
+
+`src/app/feed.xml/route.ts` erzeugt beim Build `/feed.xml` (RSS 2.0, ein `item` pro sichtbarem Artikel mit Titel, Link, Datum, Auszug und Titelbild). Der Feed nutzt `getSortedPostsData()`, enthält also keine Artikel mit Datum in der Zukunft und aktualisiert sich mit jedem Deploy. Autodiscovery steht in `src/app/layout.tsx` (`alternates.types`), ein sichtbarer Link im Socials-Menü der Navbar. Neue Artikel brauchen dafür nichts Zusätzliches.
+
 ## Wichtige Regeln
 
 - Eine lokale `.env` (enthält ggf. noch alte SFTP-Zugangsdaten) bleibt über `.gitignore` ausgeschlossen: **niemals** ausgeben, loggen oder committen.

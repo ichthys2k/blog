@@ -16,6 +16,12 @@ const outfit = Outfit({
 export const metadata: Metadata = {
   title: "Cornelius Lipponer | Glaube, Code & Klassenzimmer",
   description: "Portfolio und Blog von Cornelius Lipponer (@ichthys2k) – Lehrer, Entwickler und Gamer.",
+  // Autodiscovery: Feed-Reader und Browser finden den RSS-Feed von jeder Seite aus.
+  alternates: {
+    types: {
+      "application/rss+xml": "/feed.xml",
+    },
+  },
 };
 
 export default function RootLayout({

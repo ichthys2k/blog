@@ -2,7 +2,7 @@
 
 import { useState, useRef, useEffect } from 'react';
 import Link from 'next/link';
-import { FaInstagram, FaThreads, FaYoutube, FaChevronDown, FaBars, FaXmark } from 'react-icons/fa6';
+import { FaInstagram, FaThreads, FaYoutube, FaRss, FaChevronDown, FaBars, FaXmark } from 'react-icons/fa6';
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
@@ -39,7 +39,8 @@ export default function Navbar() {
   const socials = [
     { name: "Instagram", icon: <FaInstagram />, handle: "@ichthys2k", url: "https://www.instagram.com/ichthys2k" },
     { name: "Threads", icon: <FaThreads />, handle: "@ichthys2k", url: "https://www.threads.com/@ichthys2k" },
-    { name: "YouTube", icon: <FaYoutube />, handle: "@ichthys2k", url: "https://www.youtube.com/@ichthys2k" }
+    { name: "YouTube", icon: <FaYoutube />, handle: "@ichthys2k", url: "https://www.youtube.com/@ichthys2k" },
+    { name: "RSS-Feed", icon: <FaRss />, handle: "Blog abonnieren", url: "/feed.xml" }
   ];
 
   return (
