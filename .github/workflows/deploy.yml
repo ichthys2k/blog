@@ -31,6 +31,19 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run build
+      # Neue Artikel (noch nicht live) für Instagram/WhatsApp vorbereiten. Das muss vor dem
+      # Deploy passieren, danach wäre jeder Artikel „schon live“. Ein Fehler hier darf den
+      # Deploy nicht verhindern.
+      - name: Social-Material für neue Artikel erzeugen
+        id: social
+        continue-on-error: true
+        run: node scripts/crosspost.mjs prepare "$RUNNER_TEMP/social"
+      - uses: actions/upload-artifact@v7
+        if: steps.social.outcome == 'success'
+        with:
+          name: social
+          path: ${{ runner.temp }}/social
+          if-no-files-found: ignore
       - uses: actions/upload-pages-artifact@v5
         with:
           path: out
@@ -44,3 +57,34 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v5
+
+  # Schickt Story-Bild, Feed-Bild und Text per ntfy-Push aufs Handy (Instagram ist privat,
+  # WhatsApp-Status hat keine API, geteilt wird von Hand). Braucht das Secret NTFY_TOPIC;
+  # ohne es passiert nichts. Optional: NTFY_SERVER, NTFY_TOKEN.
+  announce:
+    needs: deploy
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - uses: actions/download-artifact@v8
+        continue-on-error: true
+        with:
+          name: social
+          path: social-out
+      - name: Per ntfy senden
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          NTFY_SERVER: ${{ secrets.NTFY_SERVER }}
+          NTFY_TOKEN: ${{ secrets.NTFY_TOKEN }}
+        run: |
+          if [ -f social-out/manifest.json ]; then
+            npm ci --omit=dev --ignore-scripts
+            node scripts/crosspost.mjs send social-out
+          else
+            echo "Kein Social-Material vorhanden."
+          fi
