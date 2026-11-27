@@ -58,6 +58,10 @@ Instagram ist privat (die API geht nur mit öffentlichen Konten) und WhatsApp-St
 
 Fehler in diesem Teil dürfen den Deploy nicht blockieren (`continue-on-error` im Build, der Job `announce` läuft erst nach dem Deploy). Eine Doppelmeldung verhindert die Live-Prüfung, nicht eine Statusdatei.
 
+## RSS-Feed
+
+`src/app/feed.xml/route.ts` erzeugt beim Build `/feed.xml` (RSS 2.0, ein `item` pro sichtbarem Artikel mit Titel, Link, Datum, Auszug und dem **Volltext** als HTML in `content:encoded`; Markdown wird mit unified/remark/rehype umgewandelt, relative Adressen werden absolut, iframes und YouTube-Bilder werden zu Links). Der Feed nutzt `getSortedPostsData()`, enthält also keine Artikel mit Datum in der Zukunft und aktualisiert sich mit jedem Deploy. Autodiscovery steht in `src/app/layout.tsx` (`alternates.types`), ein sichtbarer Link im Socials-Menü der Navbar. Neue Artikel brauchen dafür nichts Zusätzliches.
+
 ## Wichtige Regeln
 
 - Eine lokale `.env` (enthält ggf. noch alte SFTP-Zugangsdaten) bleibt über `.gitignore` ausgeschlossen: **niemals** ausgeben, loggen oder committen.
