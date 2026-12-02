@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Meine KI-Treppe – Arbeitsblatt zum Mitmachen</title>
+<style>
+  @page { size: A4; margin: 13mm 15mm 15mm 15mm; }
+  * { box-sizing: border-box; }
+  body { font-family: "Inter", "DejaVu Sans", sans-serif; font-size: 10pt; line-height: 1.38; color: #000; margin: 0; }
+  h1 { font-size: 21pt; margin: 0 0 1mm; letter-spacing: -0.01em; }
+  h2 { font-size: 14pt; margin: 0 0 2mm; display: flex; align-items: baseline; gap: 3mm; }
+  h2 .nr { display: inline-flex; align-items: center; justify-content: center; width: 8mm; height: 8mm; border: 1.6pt solid #000; border-radius: 50%; font-size: 12pt; flex: none; }
+  h2 .zeit { margin-left: auto; font-size: 9.5pt; font-weight: 400; color: #333; }
+  h3 { break-after: avoid; font-size: 10pt; margin: 2.5mm 0 1mm; text-transform: uppercase; letter-spacing: 0.04em; }
+  p { margin: 0 0 2mm; }
+  .unter { font-size: 11pt; color: #222; margin-bottom: 4mm; }
+  .kopf { display: flex; gap: 6mm; border-bottom: 1.2pt solid #000; padding-bottom: 3mm; margin-bottom: 5mm; }
+  .kopf .felder { margin-left: auto; font-size: 9.5pt; width: 62mm; }
+  .kopf .felder div { border-bottom: 0.6pt solid #000; height: 7mm; display: flex; align-items: flex-end; padding-bottom: 0.5mm; }
+  .stufe { margin-bottom: 6mm; }
+  .stufe + .stufe:not(.neue-seite) { margin-top: 7mm; }
+  .kasten, table, ul.check, .zwei { break-inside: avoid; }
+  .neue-seite { break-before: page; }
+  .ziel { border-left: 2.4pt solid #000; padding: 0.5mm 0 0.5mm 3mm; margin-bottom: 2.5mm; }
+  .kasten { border: 0.9pt solid #000; border-radius: 2mm; padding: 3mm 4mm; margin: 2mm 0 3mm; }
+  .kasten.grau { background: #eee; border-color: #eee; }
+  ul.check { list-style: none; padding: 0; margin: 0 0 2mm; }
+  ul.check li { position: relative; padding-left: 7mm; margin-bottom: 1mm; }
+  ul.check li::before { content: ""; position: absolute; left: 0; top: 0.6mm; width: 3.6mm; height: 3.6mm; border: 1pt solid #000; border-radius: 0.6mm; }
+  ol, ul { margin: 0 0 2mm; padding-left: 5mm; }
+  li { margin-bottom: 0.8mm; }
+  .linie { border-bottom: 0.6pt solid #777; height: 6.6mm; }
+  .feld { display: grid; grid-template-columns: 34mm 1fr; column-gap: 3mm; align-items: end; }
+  .feld .lbl { font-weight: 700; font-size: 9.5pt; padding-bottom: 1mm; }
+  .feld .lbl small { display: block; font-weight: 400; color: #333; font-size: 8.5pt; }
+  .feld .linie { margin-bottom: 0; }
+  .feld + .feld { margin-top: 0.5mm; }
+  code, .mono { font-family: "JetBrains Mono", "DejaVu Sans Mono", monospace; font-size: 9pt; }
+  pre { font-family: "JetBrains Mono", "DejaVu Sans Mono", monospace; font-size: 9pt; margin: 1mm 0 2mm; line-height: 1.35; }
+  .zwei { display: grid; grid-template-columns: 1fr 1fr; gap: 6mm; }
+  table { width: 100%; border-collapse: collapse; font-size: 9.5pt; }
+  th, td { border: 0.7pt solid #000; padding: 1.6mm 2mm; text-align: left; vertical-align: top; }
+  th { background: #eee; }
+  td.leer { height: 7.5mm; }
+  .tipp { font-size: 9.5pt; color: #222; }
+  .tipp b { color: #000; }
+  .fuss { font-size: 8.5pt; color: #444; margin-top: 4mm; border-top: 0.6pt solid #999; padding-top: 2mm; }
+  .treppe { width: 100%; max-height: 52mm; object-fit: contain; filter: grayscale(1); margin: 1mm 0 3mm; }
+</style>
+</head>
+<body>
+
+<div class="kopf">
+  <div>
+    <h1>Meine KI-Treppe</h1>
+    <div class="unter">Arbeitsblatt zum Mitmachen: alle Übungen der Blogreihe auf einen Blick</div>
+  </div>
+  <div class="felder">
+    <div>Name:</div>
+    <div>Begonnen am:</div>
+  </div>
+</div>
+
+<p>Dieses Arbeitsblatt bündelt die Übungen aus der Reihe <b>„Meine KI-Treppe“</b> auf <span class="mono">cornelius.lipponer.de/blog</span>. Jede Stufe dauert etwa 15 bis 20 Minuten und ist für sich nützlich. Du kannst auf jeder Stufe stehen bleiben. Die Beispiele kommen aus der Schule, die Übungen passen aber genauso für Büro, Verein oder das Lernen für den nächsten Test.</p>
+
+
+
+<div class="kasten">
+  <h3 style="margin-top:0">Drei Grundsätze für alle Stufen</h3>
+  <ol>
+    <li><b>Ich prüfe, was die KI liefert.</b> KI kann sich irren und klingt trotzdem überzeugt. Was ich verwende, verantworte ich.</li>
+    <li><b>Keine persönlichen Daten anderer.</b> Keine Namen, Noten, Adressen oder Gesundheitsangaben. Höchstens Initialen.</li>
+    <li><b>Den Rahmen gebe ich vor.</b> Die KI arbeitet für meine Ziele, nicht umgekehrt.</li>
+  </ol>
+  <p class="tipp" style="margin:0"><b>Auch tabu:</b> fremde, urheberrechtlich geschützte Texte wie eingescannte Schulbuchseiten. <b>Unproblematisch:</b> eigene Texte und freie Materialien.</p>
+</div>
+
+<div class="stufe">
+  <h2><span class="nr">1</span> Besser fragen <span class="zeit">ca. 15 Min. · ohne Installation</span></h2>
+  <div class="ziel">Ziel: Der KI sagen, was du eigentlich willst, statt Knopf für Knopf Einzelanweisungen zu geben.</div>
+  <h3>Mein Auftrag mit den vier Zutaten</h3>
+  <p class="tipp">Nimm eine echte Aufgabe aus deiner Woche (Übungsblatt, wichtige E-Mail, Lernstoff, Einladung zum Vereinsfest).</p>
+  <div class="feld"><div class="lbl">Ziel und Zweck<small>Was soll entstehen, wofür?</small></div><div class="linie"></div></div>
+  <div class="feld"><div class="lbl"></div><div class="linie"></div></div>
+  <div class="feld"><div class="lbl">Rahmen<small>Für wen? Vorwissen, Zeit</small></div><div class="linie"></div></div>
+  <div class="feld"><div class="lbl"></div><div class="linie"></div></div>
+  <div class="feld"><div class="lbl">Format<small>Arbeitsblatt, Mail …? Länge?</small></div><div class="linie"></div></div>
+  <div class="feld"><div class="lbl">Wann nachfragen</div><div class="linie" style="display:flex;align-items:flex-end;padding-bottom:1mm"><i>„Wenn dir etwas Wichtiges fehlt, frag nach, bevor du loslegst.“</i></div></div>
+  <h3>So gehst du vor</h3>
+  <ul class="check">
+    <li>Den Auftrag erst so schreiben, wie du es bisher getan hättest, und abschicken.</li>
+    <li>Einen <b>neuen Chat</b> öffnen und den Auftrag mit den vier Zutaten von oben abschicken.</li>
+    <li>Beide Ergebnisse vergleichen.</li>
+  </ul>
+  <div class="feld"><div class="lbl">Welches würde ich einsetzen, und warum?</div><div class="linie"></div></div>
+</div>
+
+<div class="stufe neue-seite">
+  <h2><span class="nr">2</span> Raus aus dem Browser <span class="zeit">ca. 20 Min. · Installation nötig</span></h2>
+  <div class="ziel">Ziel: Ein KI-Programm auf dem Computer arbeitet in genau einem Ordner, den du festlegst.</div>
+  <div class="zwei">
+    <div>
+      <ul class="check">
+        <li>Ein Programm installieren und anmelden, z. B. die Claude-Desktop-App oder Google Antigravity.</li>
+        <li>In den Einstellungen prüfen, ob Gespräche zum Training verwendet werden, und das bei Bedarf ausschalten.</li>
+        <li>Ordner <b>KI-Werkstatt</b> anlegen, darin <b>Material</b> und <b>Entwürfe</b>.</li>
+        <li>Ein eigenes, unkritisches Dokument in „Material“ legen (eigener Text, Rezept, Einladung).</li>
+        <li>Im Programm genau diesen Ordner freigeben bzw. öffnen.</li>
+        <li>Fragen: <i>„Welche Dateien siehst du in diesem Ordner?“</i></li>
+        <li>Erster Auftrag: <i>„Mach aus meinem Text eine kürzere Fassung und speichere sie in Entwürfe.“</i></li>
+      </ul>
+    </div>
+    <div>
+      <div class="kasten grau" style="margin-top:0">
+<pre>KI-Werkstatt/
+├── Material/   ← was ich der KI gebe
+└── Entwürfe/   ← was die KI erstellt</pre>
+      </div>
+      <p class="tipp"><b>Gut zu wissen:</b> Fragt das Programm vor dem Anlegen oder Ändern einer Datei nach, lies kurz, was es vorhat, und bestätige dann. Auf Schul- oder Firmenrechnern sind Installationen oft gesperrt: dann zu Hause und nur mit Testdaten üben.</p>
+    </div>
+  </div>
+</div>
+
+<div class="stufe">
+  <h2><span class="nr">3</span> Spielregeln aufschreiben <span class="zeit">ca. 15 Min.</span></h2>
+  <div class="ziel">Ziel: Eine Regeldatei im Ordner, die die KI bei jedem Start von selbst liest.</div>
+  <p class="tipp">Dateiname: <b>CLAUDE.md</b> für Claude, <b>AGENTS.md</b> bzw. <b>GEMINI.md</b> für Antigravity und andere. Im Zweifel beide mit gleichem Inhalt anlegen. Fünf bis fünfzehn klare Zeilen reichen.</p>
+  <h3>Meine Regeldatei, Entwurf</h3>
+  <div class="feld"><div class="lbl">Wer ich bin<small>Rolle, Fach, Zielgruppe</small></div><div class="linie"></div></div>
+  <div class="feld"><div class="lbl">Was immer gilt<small>Format, Ton, Sprache</small></div><div class="linie"></div></div>
+  <div class="feld"><div class="lbl"></div><div class="linie"></div></div>
+  <div class="feld"><div class="lbl">Was tabu ist</div><div class="linie"></div></div>
+  <div class="feld"><div class="lbl">Wohin Ergebnisse kommen</div><div class="linie"></div></div>
+  <div class="feld"><div class="lbl">Wann nachfragen</div><div class="linie"></div></div>
+  <h3>So gehst du vor</h3>
+  <ul class="check">
+    <li>Die Datei im Ordner KI-Werkstatt anlegen, oder die KI bitten: <i>„Lege eine Regeldatei für diesen Ordner an und frag mich vorher, was hineinsoll.“</i></li>
+    <li>Einen <b>neuen Chat</b> starten und fragen: <i>„Welche Regeln gelten in diesem Ordner?“</i></li>
+    <li>Einen Auftrag geben, ohne die Regeln zu wiederholen, und prüfen, ob sie eingehalten werden.</li>
+  </ul>
+  <p class="tipp"><b>Faustregel:</b> Immer dann eine Zeile ergänzen, wenn du der KI etwas zum zweiten Mal sagen musst. Keine Passwörter und keine Namenslisten in die Datei.</p>
+</div>
+
+<div class="stufe neue-seite">
+  <h2><span class="nr">4</span> Ordnung, die die KI versteht <span class="zeit">ca. 15 Min.</span></h2>
+  <div class="ziel">Ziel: Dateien in offenen Formaten und mit klaren Namen ablegen, damit du und die KI sie schnell finden.</div>
+  <div class="kasten grau">
+    <b>Drei Ordnungsregeln:</b> (1) Ein Ordner pro Thema. (2) Das Datum vorn, als Jahr-Monat-Tag. (3) Sprechende Namen statt „neu“ und „final“.<br>
+    <b>Offene Formate</b> (.md, .txt, .csv) liest die KI sofort. Word und PDF erst am Ende, zum Drucken und Weitergeben.
+  </div>
+  <h3>Übung: Dateinamen umbenennen</h3>
+  <table>
+    <tr><th style="width:44%">Vorher</th><th>Nachher</th></tr>
+    <tr><td class="mono">Neues Dokument (3) final_neu.docx</td><td class="leer"></td></tr>
+    <tr><td class="mono">Elternbrief neu 2.docx</td><td class="leer"></td></tr>
+    <tr><td class="mono">AB Brüche final final.docx</td><td class="leer"></td></tr>
+    <tr><td class="leer"><span class="tipp">eine eigene Datei:</span></td><td class="leer"></td></tr>
+  </table>
+  <p class="tipp" style="margin-top:1.5mm">Beispiel: <span class="mono">2026-12-20 Elternbrief Weihnachtsfeier.md</span></p>
+  <h3>So gehst du vor</h3>
+  <ul class="check">
+    <li>In der KI-Werkstatt einen Ordner für ein echtes Thema anlegen (Fach, Projekt, Verein).</li>
+    <li>Eine eigene Word-Datei umwandeln lassen: <i>„Wandle die Datei in Material in eine Markdown-Datei um.“</i></li>
+    <li>Die Markdown-Datei in einem einfachen Editor ansehen: <span class="mono">**fett**</span>, <span class="mono"># Überschrift</span>.</li>
+    <li>Die Ordnungsregeln in die Regeldatei aus Stufe 3 übernehmen.</li>
+  </ul>
+  <p class="tipp"><b>Vorsicht:</b> Die KI nicht ungefragt umräumen lassen. Erst Vorschläge machen lassen (<i>„… Verschiebe noch nichts.“</i>) und vorher eine Sicherheitskopie anlegen.</p>
+</div>
+
+<div class="stufe">
+  <h2><span class="nr">5</span> Einmal erklären, immer wieder nutzen <span class="zeit">ca. 15 Min.</span></h2>
+  <div class="ziel">Ziel: Eine wiederkehrende Aufgabe als Vorlage speichern, wie ein Rezept.</div>
+  <h3>Meine erste Vorlage</h3>
+  <div class="feld"><div class="lbl">Aufgabe<small>z. B. Elternbrief, Protokoll, Lernzettel</small></div><div class="linie"></div></div>
+  <div class="feld"><div class="lbl">Zweck</div><div class="linie"></div></div>
+  <div class="feld"><div class="lbl">Aufbau<small>Schritte oder Abschnitte</small></div><div class="linie"></div></div>
+  <div class="feld"><div class="lbl"></div><div class="linie"></div></div>
+  <div class="feld"><div class="lbl">Stil und Länge</div><div class="linie"></div></div>
+  <h3>So gehst du vor</h3>
+  <ul class="check">
+    <li>In der KI-Werkstatt einen Ordner <b>Vorlagen</b> anlegen.</li>
+    <li>Die Aufgabe einmal mit der KI erledigen, bis das Ergebnis gut ist.</li>
+    <li>Die KI bitten: <i>„Schreib mir aus diesem Gespräch eine Anleitung, damit du das nächste Mal genauso vorgehst. Speichere sie in Vorlagen.“</i> Dann selbst kürzen und ergänzen.</li>
+    <li>Testen: neuer Chat, nur noch <i>„nach Vorlage …“</i> plus die neuen Angaben.</li>
+  </ul>
+</div>
+
+<div class="stufe neue-seite">
+  <h2>Wo stehe ich?</h2>
+  <p>Hake ab, was du ausprobiert hast, und notiere, was du mitnimmst. Es lohnt sich, auf einer Stufe eine Weile zu bleiben, bevor du weitergehst.</p>
+  <table>
+    <tr><th style="width:6%">✓</th><th style="width:32%">Stufe</th><th style="width:16%">Erledigt am</th><th>Das nehme ich mit / hier hakt es noch</th></tr>
+    <tr><td class="leer"></td><td>1 · Besser fragen</td><td></td><td></td></tr>
+    <tr><td class="leer"></td><td>2 · Raus aus dem Browser</td><td></td><td></td></tr>
+    <tr><td class="leer"></td><td>3 · Spielregeln aufschreiben</td><td></td><td></td></tr>
+    <tr><td class="leer"></td><td>4 · Ordnung, die die KI versteht</td><td></td><td></td></tr>
+    <tr><td class="leer"></td><td>5 · Einmal erklären, immer wieder nutzen</td><td></td><td></td></tr>
+    <tr><td class="leer"></td><td>6 · Mein System (freiwilliger Ausblick)</td><td></td><td></td></tr>
+  </table>
+
+  <h3 style="margin-top:6mm">Vor jedem Einsatz: kurzer Prüf-Check</h3>
+  <ul class="check">
+    <li>Ich habe das Ergebnis gelesen und inhaltlich geprüft (Zahlen, Fakten, Quellen).</li>
+    <li>Es stehen keine persönlichen Daten anderer darin.</li>
+    <li>Ich habe keine fremden, geschützten Texte hochgeladen.</li>
+    <li>Das Ergebnis passt zu meinem Ziel, nicht nur zu dem, was die KI vorgeschlagen hat.</li>
+  </ul>
+
+  <h3 style="margin-top:6mm">Fünf Begriffe aus der Reihe</h3>
+  <table>
+    <tr><th style="width:24%">Begriff</th><th>Kurz erklärt</th></tr>
+    <tr><td><b>Prompt</b></td><td>Der Auftrag, den du der KI schreibst. Eine gute Arbeitsanweisung, wie für einen Menschen.</td></tr>
+    <tr><td><b>Agent</b></td><td>Eine KI, die selbst etwas tut: Dateien öffnen, lesen, anlegen, mehrere Schritte nacheinander.</td></tr>
+    <tr><td><b>Kontextfenster</b></td><td>Alles, was die KI in einem Gespräch gleichzeitig im Blick hat. Was nicht mehr draufpasst, rutscht herunter.</td></tr>
+    <tr><td><b>Token</b></td><td>Die kleinen Textstücke, in denen die KI liest und schreibt. Danach wird abgerechnet und begrenzt.</td></tr>
+    <tr><td><b>Halluzination</b></td><td>Die KI erfindet etwas, das überzeugend klingt, aber falsch ist. Darum: immer selbst prüfen.</td></tr>
+  </table>
+
+  <h3 style="margin-top:6mm">Zum Weiterlesen</h3>
+  <p>Die ganze Reihe mit Beispielen und Stolperfallen: <span class="mono">cornelius.lipponer.de/blog</span>, Artikel „Meine KI-Treppe“, Teil 0 bis 6.</p>
+
+  <div class="fuss">Cornelius Lipponer · Meine KI-Treppe · Arbeitsblatt zur Blogreihe · Stand Dezember 2026. Die genannten Programme und ihre Gratis-Tarife ändern sich oft; bitte beim Anbieter nachsehen.</div>
+</div>
+
+</body>
+</html>

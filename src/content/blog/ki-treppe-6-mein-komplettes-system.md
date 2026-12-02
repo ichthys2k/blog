@@ -66,6 +66,12 @@ Wenn du nur eine Sache aus dieser Reihe mitnimmst, dann diese: Such dir die Stuf
 
 Ich freue mich über Rückmeldungen: Auf welcher Stufe stehst du? Was hat funktioniert, wo hakt es? Schreib mir gern.
 
+## Zum Ausdrucken: alle Übungen als Arbeitsblatt
+
+Damit du nicht zwischen sechs Artikeln hin und her springen musst, habe ich alle Übungen der Reihe auf einem Arbeitsblatt gebündelt: vier Seiten im A4-Format, schwarz-weiß druckbar. Pro Stufe gibt es eine Checkliste zum Abhaken und Felder zum Ausfüllen, etwa für deinen ersten Auftrag mit den vier Zutaten, deine Regeldatei und deine erste Vorlage. Dazu kommen ein kurzer Prüf-Check vor jedem Einsatz und eine Übersicht, auf der du festhältst, wo du gerade stehst. Es eignet sich zum Selbstlernen, aber auch für eine Fortbildung im Kollegium oder im Verein.
+
+**[Arbeitsblatt „Meine KI-Treppe“ herunterladen (PDF)](/blog/ki-treppe-arbeitsblatt.pdf)**
+
 ## Die ganze Reihe
 
 ![Die KI-Treppe, Stufe 6 „Mein System“ ist markiert](/blog/ki-treppe-6.png)
