@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fabeltiere zum Drehen</title>
+<style>
+:root{color-scheme:dark;--bg:#09090b;--card:#18181b;--line:#27272a;--ink:#fafafa;--soft:#a1a1aa;--accent:#8b5cf6}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+.app{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:16px;height:100%;padding:12px}
+#stage{position:relative;min-height:300px;border-radius:14px;background:radial-gradient(circle at 50% 60%,#2a2540,#111017);touch-action:none;overflow:hidden}
+#stage canvas{position:absolute;inset:0;width:100%;height:100%}
+#load{position:absolute;inset:0;display:grid;place-items:center;color:var(--soft);padding:12px;text-align:center}
+.side{overflow:auto;padding-right:2px}
+.lbl{font-size:13px;color:var(--soft);margin:10px 0 6px}.lbl:first-child{margin-top:0}
+.row{display:flex;flex-wrap:wrap;gap:6px}
+button{min-height:40px;padding:0 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;cursor:pointer}
+button:hover{border-color:#3f3f46}
+button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#fff}
+button:focus-visible{outline:3px solid #c4b5fd;outline-offset:2px}
+.sw{width:40px;padding:0}
+.sw[aria-pressed=true]{outline:3px solid #c4b5fd;outline-offset:2px}
+.foot{margin-top:14px;font-size:12px;color:var(--soft)}
+.foot a{color:#c4b5fd}
+@media(max-width:560px){.app{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(260px,1fr) auto;height:auto;min-height:100%}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+<script type="importmap">{"imports":{"three":"./vendor/three/build/three.module.js","three/addons/":"./vendor/three/examples/jsm/"}}</script>
+</head>
+<body>
+<div class="app">
+  <div id="stage"><div id="load">Figur wird geladen …</div></div>
+  <div class="side">
+    <div class="lbl">Figur</div><div class="row" id="figs"></div>
+    <div class="lbl">Bewegung</div><div class="row" id="clips"></div>
+    <div class="lbl">Teamfarbe</div><div class="row" id="cols"></div>
+    <p class="foot">Ziehen dreht die Figur, Scrollen oder Zwicken zoomt. Modelle: CC BY-SA 4.0, <a href="https://spiele.lipponer.de" target="_blank" rel="noopener">Brett &amp; Blatt</a>. Darstellung mit three.js (MIT).</p>
+  </div>
+</div>
+<noscript>Die Demo braucht JavaScript.</noscript>
+<script type="module">
+{
+const THREE = await import('three');
+const { GLTFLoader } = await import('three/addons/loaders/GLTFLoader.js');
+const { OrbitControls } = await import('three/addons/controls/OrbitControls.js');
+const figs = [['loewe','König'],['schwan','Dame'],['baer','Turm'],['fuchs','Läufer'],['pferd','Springer'],['igel','Bauer']];
+const clips = [['Idle','Stehen'],['Walk','Laufen'],['Jump','Springen'],['Punch','Schlagen'],['Weapon','Waffe'],['HitReact','Getroffen'],['Death','Fallen'],['Yes','Jubeln'],['No','Kopfschütteln']];
+const cols = [['Weiß','#f3ead6','#efe6cf'],['Schwarz','#3a3a48','#2e2e3a'],['Rot','#b8322e','#a8302c'],['Grün','#2f7d4a','#2a6e41']];
+let fig = 'loewe', clip = 'Idle', col = 0;
+const stage = document.getElementById('stage'), load = document.getElementById('load');
+let r;
+try { r = new THREE.WebGLRenderer({ antialias: true, alpha: true }); } catch (e) { load.textContent = 'Dein Browser kann kein 3D (WebGL) zeigen.'; throw e; }
+r.outputColorSpace = THREE.SRGBColorSpace; r.setPixelRatio(Math.min(devicePixelRatio, 2));
+stage.appendChild(r.domElement);
+const scene = new THREE.Scene();
+scene.add(new THREE.HemisphereLight(0xffffff, 0x887766, 1.6));
+const sun = new THREE.DirectionalLight(0xffffff, 2.2); sun.position.set(2, 4, 3); scene.add(sun);
+const cam = new THREE.PerspectiveCamera(30, 1, 0.01, 100);
+const ctl = new OrbitControls(cam, r.domElement); ctl.enablePan = false; ctl.enableDamping = true;
+const loader = new GLTFLoader(), cache = {};
+let model = null, mixer = null, gltf = null, token = 0;
+const clock = new THREE.Clock();
+function size() { const w = stage.clientWidth, h = stage.clientHeight; if (!w || !h) return; r.setSize(w, h, false); cam.aspect = w / h; cam.updateProjectionMatrix(); }
+const ro = new ResizeObserver(size); ro.observe(stage);
+function tint() {
+  if (!model) return;
+  const [, g, s] = cols[col];
+  model.traverse((o) => { if (!o.isMesh) return; const m = o.material; if (m.name === 'Gewand') m.color.set(g); if (m.name === 'Sockel') m.color.set(s); });
+}
+function play() {
+  if (!mixer) return;
+  mixer.stopAllAction();
+  const c = THREE.AnimationClip.findByName(gltf.animations, clip);
+  if (c) { const a = mixer.clipAction(c); a.reset(); if (clip === 'Death') { a.setLoop(THREE.LoopOnce); a.clampWhenFinished = true; } a.play(); }
+}
+async function show() {
+  const my = ++token;
+  load.style.display = 'grid'; load.textContent = 'Figur wird geladen …';
+  let g;
+  try { g = cache[fig] || (cache[fig] = await loader.loadAsync(`./modelle/fabel-${fig}.glb`)); }
+  catch (e) { if (my === token) load.textContent = 'Die Figur ließ sich nicht laden.'; return; }
+  if (my !== token) return;
+  gltf = g;
+  if (model) scene.remove(model);
+  model = gltf.scene.clone(true);
+  model.traverse((o) => { if (o.isMesh) o.material = o.material.clone(); });
+  scene.add(model);
+  const box = new THREE.Box3().setFromObject(model), c = box.getCenter(new THREE.Vector3()), h = box.getSize(new THREE.Vector3()).y;
+  cam.position.set(c.x + h * 0.9, c.y + h * 0.5, c.z + h * 2.4); ctl.target.copy(c); ctl.update();
+  mixer = new THREE.AnimationMixer(model); tint(); play(); load.style.display = 'none';
+}
+function buttons(el, list, cur, set, swatch) {
+  el.innerHTML = list.map((x, i) => `<button type="button" ${swatch ? `class="sw" title="${x[0]}" aria-label="${x[0]}" style="background:${x[1]}"` : ''} aria-pressed="${(swatch ? i : x[0]) === cur}" data-i="${i}">${swatch ? '' : x[1]}</button>`).join('');
+  el.onclick = (e) => { const b = e.target.closest('button'); if (!b) return; set(+b.dataset.i); for (const x of el.children) x.setAttribute('aria-pressed', x === b); };
+}
+buttons(document.getElementById('figs'), figs, fig, (i) => { fig = figs[i][0]; show(); });
+buttons(document.getElementById('clips'), clips, clip, (i) => { clip = clips[i][0]; play(); });
+buttons(document.getElementById('cols'), cols, col, (i) => { col = i; tint(); }, true);
+size(); show();
+r.setAnimationLoop(() => { const d = clock.getDelta(); if (mixer) mixer.update(d); ctl.update(); r.render(scene, cam); });
+}
+</script>
+</body>
+</html>
