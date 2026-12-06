@@ -88,7 +88,7 @@ Als Lehrer interessiert mich natürlich besonders, was sich im Unterricht machen
 
 Funktionen, bei denen Schulen vorher eine Datenschutz-Freigabe brauchen (etwa Auswertungen je Kind), sind zwar gebaut, aber im öffentlichen Betrieb ausgeschaltet. Nichts davon läuft heimlich mit.
 
-Auch die **Enten-Rallye** gehört in diese Ecke: ein Kopfrechen-Wettrennen mit Gummienten.
+Auch die **Enten-Rallye** gehört in diese Ecke: ein Kopfrechen-Wettrennen mit Gummienten. Hier eine Partie zu viert, bei der vier Spieler gleichzeitig rechnen und ihre Enten durch den Fluss schicken.
 
 <video src="/blog/bub2-loop-enten-rallye.mp4" poster="/blog/bub2-loop-enten-rallye.jpg" autoplay loop muted playsinline controls style="width:100%;border-radius:10px;margin:1.5rem 0"></video>
 
