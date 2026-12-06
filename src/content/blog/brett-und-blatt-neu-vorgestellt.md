@@ -109,7 +109,7 @@ Verständigt wird sich bewusst ohne freien Chat: nur mit Emojis und vorgefertigt
 
 Die Oberfläche ist inzwischen wie eine Spielkonsole aufgebaut: große Kacheln, Reiter, alles lässt sich mit Finger, Maus, Controller oder Fernbedienung bedienen. Jedes Spiel funktioniert mit Steuerkreuz und einer Taste, auch auf dem Steam Deck. Auf dem Handy stehen die Reiter unten, und die Seite lässt sich wie eine App installieren.
 
-![Das Drachenspiel auf dem Handy](/blog/bub2-handy-drachenspiel.jpg)
+<video src="/blog/bub2-loop-drachenspiel-handy.mp4" poster="/blog/bub2-loop-drachenspiel-handy.jpg" autoplay loop muted playsinline controls style="width:100%;max-width:340px;border-radius:10px;margin:1.5rem auto" aria-label="Das Drachenspiel auf dem Handy"></video>
 
 Brett- und Kartenspiele lassen sich auf Wunsch in einer **3D-Ansicht** spielen. Und weil ich nicht aufhören kann, gibt es auch eine VR-Fassung mit einer begehbaren Taverne für die Meta Quest.
 
