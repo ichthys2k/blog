@@ -6,7 +6,7 @@ excerpt: "Im November habe ich Brett & Blatt vorgestellt. Seitdem ist so viel da
 
 ![Die Startseite von Brett & Blatt: Spiele nach Räumen der Taverne geordnet](/blog/bub2-startseite.jpg)
 
-Anfang November habe ich euch [Brett & Blatt](/blog/brett-und-blatt-spielesammlung/) vorgestellt: eine freie Spielesammlung für den Browser, ohne Werbung, ohne Tracker und ohne Konto. Damals waren es 55 Spiele. Inzwischen sind es **65**, und es hat sich viel mehr getan als nur neue Spiele. Wer die erste Vorstellung gelesen hat, würde die Seite heute kaum wiedererkennen. Also noch einmal von vorn.
+<video src="/blog/bub3-loop-handy-start.mp4" poster="/blog/bub3-loop-handy-start.jpg" autoplay loop muted playsinline controls aria-label="Brett & Blatt auf dem Handy: die Startseite" style="float:right;width:clamp(140px,30%,220px);margin:.3rem 0 1rem 1.6rem;border-radius:12px"></video>Anfang November habe ich euch [Brett & Blatt](/blog/brett-und-blatt-spielesammlung/) vorgestellt: eine freie Spielesammlung für den Browser, ohne Werbung, ohne Tracker und ohne Konto. Damals waren es 55 Spiele. Inzwischen sind es **65**, und es hat sich viel mehr getan als nur neue Spiele. Wer die erste Vorstellung gelesen hat, würde die Seite heute kaum wiedererkennen. Also noch einmal von vorn.
 
 👉 **[spiele.lipponer.de](https://spiele.lipponer.de)** (läuft im Browser, auf dem Handy genauso wie am Rechner oder am Smartboard)
 
@@ -20,15 +20,14 @@ Das Spielen selbst funktioniert wie früher: allein gegen den Computer (in drei 
 
 Früher war Brett & Blatt eine Bibliothek. Heute hat die Sammlung eine Welt mit Gemälde-Optik: Fabeltiere in Gewändern, Kerzenlicht, Holz und Pergament. Jedes Spiel hat sein eigenes gemaltes Wappen, die Bots treten als barocke Uhrwerk-Automaten auf, und die Spielrubriken heißen Spielstube, Kartentisch, Festsaal und Schreibstube.
 
-![Die Bibliothek mit Filtern nach Rubrik und Spielerzahl](/blog/bub2-bibliothek.jpg)
+<video src="/blog/bub3-loop-bibliothek.mp4" poster="/blog/bub3-loop-bibliothek.jpg" autoplay loop muted playsinline controls aria-label="Die Bibliothek: Spiele nach Rubrik durchblättern" style="width:100%;border-radius:10px;margin:1.5rem 0"></video>
 
 Die Bilder sind alle gemalt (mit KI-Hilfe und nach einer festen Stilbibel, damit alles zusammenpasst). Ein paar Regeln gelten dabei für alles: kindgerecht, keine Gewalt, kein Alkohol (in der Taverne gibt es Kakao und Apfelschorle), keine Schrift im Bild.
 
 ### Brezelbach: Jede Partie backt ein bisschen mit
 
+<video src="/blog/bub3-loop-handy-brezelbach.mp4" poster="/blog/bub3-loop-handy-brezelbach.jpg" autoplay loop muted playsinline controls aria-label="Brezelbach auf dem Handy: Brezeln schlingen, Ausrufer lesen" style="float:right;width:clamp(140px,30%,220px);margin:.3rem 0 1rem 1.6rem;border-radius:12px"></video>
 Das ist die größte Neuerung. **Brezelbach** ist das Dorf, in dem die Taverne steht. Jede Partie, egal in welchem Spiel, bringt „Backzeit“ für die Backstube. Daraus entstehen Brezeln, mit denen man Teigschüsseln, Öfen, Mühlen und irgendwann eine königliche Hofbäckerei kauft und aus dem kleinen Marktflecken eine Stadt macht.
-
-![Brezelbach blüht: Die Backstube im Advent](/blog/bub2-brezelbach.jpg)
 
 Mir war dabei wichtig, dass es **kein Druckmittel** wird:
 
@@ -39,7 +38,7 @@ Mir war dabei wichtig, dass es **kein Druckmittel** wird:
 
 Das Dorf folgt dem Kalender: Gerade ist Advent, die Backstube trägt Weihnachtsschmuck, es gibt einen Adventskalender und Weihnachtsgebäck. Dazu kommt ein eigener **Hof** zum Säen und Kreuzen von Pflanzen (das Gießwasser kommt aus gespielten Partien), und der **Ausrufer** verkündet jeden Tag einen kleinen Tagesauftrag, der auf der Startseite oben erscheint.
 
-![Brett & Blatt auf dem Handy: Startseite und Brezelbach](/blog/bub2-handy-start.jpg)
+<video src="/blog/bub3-loop-brezelbach.mp4" poster="/blog/bub3-loop-brezelbach.jpg" autoplay loop muted playsinline controls aria-label="Brezelbach: Brezeln schlingen und die erste Teigschüssel kaufen" style="width:100%;border-radius:10px;margin:1.5rem 0"></video>
 
 ### Dein Spielerpass: Stempel, Wappen, Avatare
 
@@ -59,21 +58,25 @@ Außer den Klassikern (Skat, Doppelkopf, Schach, Mühle und so weiter) gibt es j
 - **Rübenacker, Flüsterwald und Maulwurfsgänge:** kleine Spiele für Kinder ab vier Jahren, angelehnt an Lotti Karotti (das Hasenrennen mit den Löchern im Weg), Sagaland (Dinge im Wald merken) und Das verrückte Labyrinth (Tunnel, die sich verschieben).
 - **Turmbau:** ein Klassenspiel, inspiriert von Lava-Math aus Roblox, bei dem richtige Antworten Steine setzen. Alle bauen gemeinsam einen Turm gegen das steigende Hochwasser, oder jedes Kind klettert an der eigenen Wand um die Wette.
 
-![Marktplatz: Würfeln, Betriebe kaufen und Zunfthäuser bauen in Brezelbach](/blog/bub2-marktplatz.jpg)
+<video src="/blog/bub3-loop-marktplatz.mp4" poster="/blog/bub3-loop-marktplatz.jpg" autoplay loop muted playsinline controls aria-label="Marktplatz: Würfeln, Betriebe kaufen und versteigern" style="width:100%;border-radius:10px;margin:1.5rem 0"></video>
 
-Und hier ein kurzer Blick ins **Drachenspiel**, zehn Sekunden Partie in Schleife:
+Und die **Schatzleiter** mit Bots, die sich die Fragen vornehmen:
+
+<video src="/blog/bub3-loop-schatzleiter.mp4" poster="/blog/bub3-loop-schatzleiter.jpg" autoplay loop muted playsinline controls aria-label="Die Schatzleiter: Fragen mit steigendem Einsatz" style="width:100%;border-radius:10px;margin:1.5rem 0"></video>
+
+Und hier ein kurzer Blick ins **Drachenspiel**, eine Partie in Schleife:
 
 <video src="/blog/bub2-loop-drachenspiel.mp4" poster="/blog/bub2-loop-drachenspiel.jpg" autoplay loop muted playsinline controls style="width:100%;border-radius:10px;margin:1.5rem 0"></video>
 
 Beim **Narrenhof** wirkt das Ganze so:
 
-![Narrenhof: Witz und Lachen sammeln mit Tierkarten](/blog/bub2-narrenhof.jpg)
+<video src="/blog/bub3-loop-narrenhof.mp4" poster="/blog/bub3-loop-narrenhof.jpg" autoplay loop muted playsinline controls aria-label="Narrenhof: Kartenhände zu Witz und Lachen auswerten" style="width:100%;border-radius:10px;margin:1.5rem 0"></video>
 
 ### Der Märchenstammtisch
 
 Meine liebste Neuerung ist vielleicht der **Märchenstammtisch**. Statt namenloser Bots sitzen Figuren aus Märchen, Sagen und Literatur mit am Tisch: Rumpelstilzchen als Geizhals, der Wolf, Münchhausen als Bluffkönig und andere. Sie sprechen mit eigener Stimme, haben ihre Eigenheiten, an denen man ihre Karten erahnen kann, und führen Gespräche, die über mehrere Abende weiterlaufen. Gespielt wird bisher Poker, Mäxle und Skat. Wer eine Figur schlägt, bekommt ihr Lieblingsstück fürs Album. Das Gerede lässt sich jederzeit abschalten.
 
-![Skat am Märchenstammtisch mit Rumpelstilzchen und dem Wolf](/blog/bub2-maerchenstammtisch.jpg)
+<video src="/blog/bub3-loop-maerchenstammtisch.mp4" poster="/blog/bub3-loop-maerchenstammtisch.jpg" autoplay loop muted playsinline controls aria-label="Poker am Märchenstammtisch: Rotkäppchen und Herr Schulz reden mit" style="width:100%;border-radius:10px;margin:1.5rem 0"></video>
 
 ### Lernen steckt mitten im Spiel
 
@@ -84,7 +87,7 @@ Als Lehrer interessiert mich natürlich besonders, was sich im Unterricht machen
 - **Eigener Stoff:** Alles liegt als Karteikarten im Anki-Format vor. Man kann eigene Anki-Pakete importieren und exportieren.
 - **Klassen:** Lehrkräfte legen eine Klasse an. Kinder melden sich auf Schul-Tablets über ein Gesicht und vier Bilder an, ohne E-Mail-Adresse. Die Klasse hat eine Stempelwand statt einer Rangliste.
 
-![Der Lernen-Bereich: Stoffe nach Fach, Klasse und Niveau](/blog/bub2-lernen.jpg)
+<video src="/blog/bub3-loop-lernen.mp4" poster="/blog/bub3-loop-lernen.jpg" autoplay loop muted playsinline controls aria-label="Der Lernen-Bereich: Stoffe nach Fach, Klasse und Niveau" style="width:100%;border-radius:10px;margin:1.5rem 0"></video>
 
 Funktionen, bei denen Schulen vorher eine Datenschutz-Freigabe brauchen (etwa Auswertungen je Kind), sind zwar gebaut, aber im öffentlichen Betrieb ausgeschaltet. Nichts davon läuft heimlich mit.
 
@@ -107,9 +110,8 @@ Verständigt wird sich bewusst ohne freien Chat: nur mit Emojis und vorgefertigt
 
 ### Für Handy, Controller und Fernseher
 
+<video src="/blog/bub2-loop-drachenspiel-handy.mp4" poster="/blog/bub2-loop-drachenspiel-handy.jpg" autoplay loop muted playsinline controls aria-label="Das Drachenspiel auf dem Handy" style="float:right;width:clamp(140px,30%,220px);margin:.3rem 0 1rem 1.6rem;border-radius:12px"></video>
 Die Oberfläche ist inzwischen wie eine Spielkonsole aufgebaut: große Kacheln, Reiter, alles lässt sich mit Finger, Maus, Controller oder Fernbedienung bedienen. Jedes Spiel funktioniert mit Steuerkreuz und einer Taste, auch auf dem Steam Deck. Auf dem Handy stehen die Reiter unten, und die Seite lässt sich wie eine App installieren.
-
-<video src="/blog/bub2-loop-drachenspiel-handy.mp4" poster="/blog/bub2-loop-drachenspiel-handy.jpg" autoplay loop muted playsinline controls style="width:100%;max-width:340px;border-radius:10px;margin:1.5rem auto" aria-label="Das Drachenspiel auf dem Handy"></video>
 
 Brett- und Kartenspiele lassen sich auf Wunsch in einer **3D-Ansicht** spielen. Und weil ich nicht aufhören kann, gibt es auch eine VR-Fassung mit einer begehbaren Taverne für die Meta Quest.
 
