@@ -6,7 +6,7 @@ image: "/blog/fabeltiere/brett.jpg"
 ---
 Im 3D-Schach von [Brett & Blatt](https://spiele.lipponer.de) spielen jetzt Tiere mit: ein Löwe als König, ein Schwan als Dame, ein Bär mit Turmschild, ein Fuchs als Herold, ein Pferd als Ritter und ein Igel als Knappe. Sie laufen übers Brett, der Springer springt wirklich, und wer geschlagen wird, fällt um.
 
-![Das 3D-Schachbrett mit allen Fabeltieren](/blog/fabeltiere/brett.jpg)
+<video src="/blog/fabeltiere/kampf.mp4" poster="/blog/fabeltiere/kampf.jpg" autoplay loop muted playsinline controls aria-label="Die Fabeltiere im 3D-Schach: Figuren laufen, springen und kämpfen" style="width:100%;border-radius:10px;margin:1.5rem 0"></video>
 
 Das Besondere daran: Ich habe diese Figuren nicht modelliert und nicht gezeichnet. Sie sind aus Beschreibungen entstanden, auf dem Rechner bei mir zu Hause, ohne einen einzigen bezahlten KI-Dienst. Wie das geht, erkläre ich hier Schritt für Schritt, am Beispiel des Löwen. Ein Vorwissen über 3D oder künstliche Intelligenz braucht es nicht.
 
