@@ -51,8 +51,8 @@ Als Bild wählst du eines von über 70 gemalten Tierporträts, die sich in einer
 
 Außer den Klassikern (Skat, Doppelkopf, Schach, Mühle und so weiter) gibt es jetzt mehr **eigene Spiele**, die in dieser Welt zu Hause sind:
 
-- **Drachenspiel:** Sammelkarten-Duell als „Turnier der Wappentiere“. Man spielt Tiere aus seiner Hand aus, die Tiere sterben nie, sondern verbeugen sich und treten ab.
-- **Narrenhof:** Als junger Hofnarr bringst du mit Paaren, Straßen und Farben die Tiere am Hof von König Nobel zum Lachen.
+- **Drachenspiel:** Sammelkarten-Duell als „Turnier der Wappentiere“, mit Hearthstone als Vorbild. Man spielt Tiere aus seiner Hand aus, die Tiere sterben nie, sondern verbeugen sich und treten ab.
+- **Narrenhof:** Von Balatro inspiriert: Als junger Hofnarr bringst du mit Paaren, Straßen und Farben die Tiere am Hof von König Nobel zum Lachen.
 - **Marktplatz:** Ein Würfel- und Handelsspiel in Brezelbach. Man kauft Betriebe, baut Zunfthäuser und versteigert Werkstätten. Wer wenig hat, „hilft aus“, niemand geht pleite.
 - **Die Schatzleiter:** 15 Fragen bis zur Million Goldtaler, mit Jokern und der gemeinen Frage „weiter oder aussteigen?“. Moderiert von einer Wirtin.
 - **Grafschaft und Klostergarten:** Legespiele, bei denen man gemeinsam eine Landschaft baut oder wie Gregor Mendel Pflanzen kreuzt.
