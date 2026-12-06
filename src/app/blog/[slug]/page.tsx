@@ -131,7 +131,8 @@ export default async function Post({ params }: { params: Promise<{ slug: string 
               return <img src={src} alt={alt} {...props} />;
             },
             iframe: ({ src, title, ...props }) => (
-              <div className="my-8 aspect-video w-full rounded-xl overflow-hidden shadow-2xl border border-zinc-800">
+              // Eigene Demos unter /blog/<name>/ (z. B. Fabeltiere) brauchen mehr Höhe als ein Video, vor allem am Handy.
+              <div className={`my-8 w-full rounded-xl overflow-hidden shadow-2xl border border-zinc-800 ${typeof src === 'string' && src.startsWith('/blog/') ? 'h-[640px] sm:h-[520px]' : 'aspect-video'}`}>
                 <iframe
                   src={src}
                   title={title || "Video player"}
