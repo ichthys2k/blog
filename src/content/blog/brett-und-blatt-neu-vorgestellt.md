@@ -66,7 +66,7 @@ Und die **Schatzleiter** mit Bots, die sich die Fragen vornehmen:
 
 Und hier ein kurzer Blick ins **Drachenspiel**, eine Partie in Schleife:
 
-<video src="/blog/bub2-loop-drachenspiel.mp4" poster="/blog/bub2-loop-drachenspiel.jpg" autoplay loop muted playsinline controls style="width:100%;border-radius:10px;margin:1.5rem 0"></video>
+<video src="/blog/bub2-loop-drachenspiel.mp4" poster="/blog/bub2-loop-drachenspiel.jpg" autoplay loop muted playsinline controls aria-label="Drachenspiel: Ein Drachenhüter mit dem Bären vom Haus Eichenhain spielt gegen den Schwarm vom Moorbach" style="width:100%;border-radius:10px;margin:1.5rem 0"></video>
 
 Beim **Narrenhof** wirkt das Ganze so:
 
@@ -104,7 +104,7 @@ Online funktioniert weiterhin über einen Raumcode, ohne Konto. Dazu ist einiges
 - **Klassenspiele für bis zu 30:** Bingo, Schätzmeister, Mehrheitsfrage, Kategorien-Sprint, Zeitstrahl und die Schatzleiter laufen mit der ganzen Klasse gleichzeitig.
 - **Turniere** über Tage oder Wochen: Jede Partie wird dann gespielt, wenn beide Zeit haben.
 
-![Der Bereich Online: Räume, Turniere, Klassen und Vereine](/blog/bub2-online.jpg)
+![Der Turnierbaum eines K.-o.-Turniers auf der großen Ansicht für den Beamer: Viertelfinale, Halbfinale, Finale](/blog/bub3-turnierbaum.jpg)
 
 Verständigt wird sich bewusst ohne freien Chat: nur mit Emojis und vorgefertigten Sätzen wie „Gut gespielt!“.
 
