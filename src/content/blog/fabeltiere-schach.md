@@ -1,6 +1,6 @@
 ---
 title: "Vom gemalten Bild zur bewegten Schachfigur"
-date: "2026-12-16"
+date: "2026-12-06"
 excerpt: "Wie ich mit freier KI-Software zu Hause sechs Fabeltiere für ein 3D-Schach gebaut habe: vom Satz über das gemalte Bild bis zur Figur, die übers Brett läuft. Mit Demo zum Selberdrehen."
 image: "/blog/fabeltiere/brett.jpg"
 ---
