@@ -56,7 +56,7 @@ Außer den Klassikern (Skat, Doppelkopf, Schach, Mühle und so weiter) gibt es j
 - **Marktplatz:** Ein Würfel- und Handelsspiel in Brezelbach, mit Monopoly als Vorbild. Man kauft Betriebe, baut Zunfthäuser und versteigert Werkstätten. Wer wenig hat, „hilft aus“, niemand geht pleite.
 - **Die Schatzleiter:** Mit „Wer wird Millionär?“ als Vorbild: 15 Fragen bis zur Million Goldtaler, mit Jokern und der gemeinen Frage „weiter oder aussteigen?“. Moderiert von einer Wirtin.
 - **Grafschaft und Klostergarten:** Legespiele, bei denen man gemeinsam eine Landschaft baut oder wie Gregor Mendel Pflanzen kreuzt.
-- **Rübenacker, Flüsterwald und Maulwurfsgänge:** kleine Spiele für Kinder ab vier Jahren.
+- **Rübenacker, Flüsterwald und Maulwurfsgänge:** kleine Spiele für Kinder ab vier Jahren, angelehnt an Lotti Karotti (das Hasenrennen mit den Löchern im Weg), Sagaland (Dinge im Wald merken) und Das verrückte Labyrinth (Tunnel, die sich verschieben).
 - **Turmbau:** ein Klassenspiel, bei dem richtige Antworten Steine setzen. Alle bauen gemeinsam einen Turm gegen das steigende Hochwasser, oder jedes Kind klettert an der eigenen Wand um die Wette.
 
 ![Marktplatz: Würfeln, Betriebe kaufen und Zunfthäuser bauen in Brezelbach](/blog/bub2-marktplatz.jpg)
