@@ -76,7 +76,7 @@ Beim **Narrenhof** wirkt das Ganze so:
 
 Meine liebste Neuerung ist vielleicht der **Märchenstammtisch**. Statt namenloser Bots sitzen Figuren aus Märchen, Sagen und Literatur mit am Tisch: Rumpelstilzchen als Geizhals, der Wolf, Münchhausen als Bluffkönig und andere. Sie sprechen mit eigener Stimme, haben ihre Eigenheiten, an denen man ihre Karten erahnen kann, und führen Gespräche, die über mehrere Abende weiterlaufen. Gespielt wird bisher Poker, Mäxle und Skat. Wer eine Figur schlägt, bekommt ihr Lieblingsstück fürs Album. Das Gerede lässt sich jederzeit abschalten.
 
-<video src="/blog/bub3-loop-maerchenstammtisch.mp4" poster="/blog/bub3-loop-maerchenstammtisch.jpg" autoplay loop muted playsinline controls aria-label="Poker am Märchenstammtisch: Rotkäppchen und Herr Schulz reden mit" style="width:100%;border-radius:10px;margin:1.5rem 0"></video>
+<video src="/blog/bub3-loop-maerchenstammtisch.mp4" poster="/blog/bub3-loop-maerchenstammtisch.jpg" autoplay loop muted playsinline controls aria-label="Poker am ruhigen Märchenstammtisch: Rumpelstilzchen sitzt groß am Tisch, bewegt sich und spricht in Sprechblasen" style="width:100%;border-radius:10px;margin:1.5rem 0"></video>
 
 ### Lernen steckt mitten im Spiel
 
