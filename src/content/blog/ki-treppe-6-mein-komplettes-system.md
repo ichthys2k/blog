@@ -82,4 +82,5 @@ Damit du nicht zwischen sechs Artikeln hin und her springen musst, habe ich alle
 3. [Spielregeln aufschreiben](/blog/ki-treppe-3-spielregeln-aufschreiben/)
 4. [Ordnung, die die KI versteht](/blog/ki-treppe-4-ordnung-die-die-ki-versteht/)
 5. [Einmal erklären, immer wieder nutzen](/blog/ki-treppe-5-einmal-erklaeren-immer-nutzen/)
-6. **Mein komplettes System** ← hier bist du jetzt
+6. **Für Neugierige: mein komplettes System** ← hier bist du jetzt
+7. [Zum Ausdrucken: alle Übungen auf einem Arbeitsblatt](/blog/ki-treppe-arbeitsblatt/)

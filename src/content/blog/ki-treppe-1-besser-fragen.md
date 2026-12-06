@@ -100,11 +100,13 @@ In Claude und in Google Antigravity kannst du einstellen, wie viel Aufwand das M
 
 ![Die KI-Treppe, Stufe 1 „Besser fragen“ ist markiert](/blog/ki-treppe-1.png)
 
+0. [Wie ich mit KI arbeite und warum du nicht alles davon brauchst](/blog/ki-treppe-0-wie-ich-mit-ki-arbeite/)
 1. **Besser fragen** ← hier bist du jetzt
-2. Raus aus dem Browser: Die KI bekommt einen eigenen Ordner
-3. Spielregeln aufschreiben statt wiederholen
-4. Ordnung, die die KI versteht
-5. Einmal erklären, immer wieder nutzen
-6. Für Neugierige: mein komplettes System
+2. [Raus aus dem Browser](/blog/ki-treppe-2-raus-aus-dem-browser/)
+3. [Spielregeln aufschreiben](/blog/ki-treppe-3-spielregeln-aufschreiben/)
+4. [Ordnung, die die KI versteht](/blog/ki-treppe-4-ordnung-die-die-ki-versteht/)
+5. [Einmal erklären, immer wieder nutzen](/blog/ki-treppe-5-einmal-erklaeren-immer-nutzen/)
+6. [Für Neugierige: mein komplettes System](/blog/ki-treppe-6-mein-komplettes-system/)
+7. [Zum Ausdrucken: alle Übungen auf einem Arbeitsblatt](/blog/ki-treppe-arbeitsblatt/)
 
 Im nächsten Teil installieren wir ein KI-Programm auf dem Computer und geben ihm einen Testordner. Bis dahin: Probier die vier Zutaten bei deiner nächsten Aufgabe aus und schreib mir gern, wie es gelaufen ist.

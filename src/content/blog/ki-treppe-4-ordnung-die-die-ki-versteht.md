@@ -74,11 +74,13 @@ Die KI liest und schreibt nicht in ganzen Wörtern, sondern in kleinen Stücken,
 
 ![Die KI-Treppe, Stufe 4 „Ordnung“ ist markiert](/blog/ki-treppe-4.png)
 
-1. Besser fragen
-2. Raus aus dem Browser
-3. Spielregeln aufschreiben
+0. [Wie ich mit KI arbeite und warum du nicht alles davon brauchst](/blog/ki-treppe-0-wie-ich-mit-ki-arbeite/)
+1. [Besser fragen](/blog/ki-treppe-1-besser-fragen/)
+2. [Raus aus dem Browser](/blog/ki-treppe-2-raus-aus-dem-browser/)
+3. [Spielregeln aufschreiben](/blog/ki-treppe-3-spielregeln-aufschreiben/)
 4. **Ordnung, die die KI versteht** ← hier bist du jetzt
-5. Einmal erklären, immer wieder nutzen
-6. Für Neugierige: mein komplettes System
+5. [Einmal erklären, immer wieder nutzen](/blog/ki-treppe-5-einmal-erklaeren-immer-nutzen/)
+6. [Für Neugierige: mein komplettes System](/blog/ki-treppe-6-mein-komplettes-system/)
+7. [Zum Ausdrucken: alle Übungen auf einem Arbeitsblatt](/blog/ki-treppe-arbeitsblatt/)
 
 Im nächsten Teil speichern wir wiederkehrende Aufgaben als Vorlage, damit du sie nie wieder von vorn erklären musst.

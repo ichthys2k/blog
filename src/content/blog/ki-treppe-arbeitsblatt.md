@@ -45,3 +45,4 @@ Du darfst das Arbeitsblatt gern ausdrucken, kopieren und im Kollegium oder Verei
 4. [Ordnung, die die KI versteht](/blog/ki-treppe-4-ordnung-die-die-ki-versteht/)
 5. [Einmal erklären, immer wieder nutzen](/blog/ki-treppe-5-einmal-erklaeren-immer-nutzen/)
 6. [Für Neugierige: mein komplettes System](/blog/ki-treppe-6-mein-komplettes-system/)
+7. **Zum Ausdrucken: alle Übungen auf einem Arbeitsblatt** ← hier bist du jetzt

@@ -88,11 +88,13 @@ Manchmal erfindet eine KI etwas, das überzeugend klingt, aber falsch ist: eine 
 
 ![Die KI-Treppe, Stufe 5 „Vorlagen“ ist markiert](/blog/ki-treppe-5.png)
 
-1. Besser fragen
-2. Raus aus dem Browser
-3. Spielregeln aufschreiben
-4. Ordnung, die die KI versteht
+0. [Wie ich mit KI arbeite und warum du nicht alles davon brauchst](/blog/ki-treppe-0-wie-ich-mit-ki-arbeite/)
+1. [Besser fragen](/blog/ki-treppe-1-besser-fragen/)
+2. [Raus aus dem Browser](/blog/ki-treppe-2-raus-aus-dem-browser/)
+3. [Spielregeln aufschreiben](/blog/ki-treppe-3-spielregeln-aufschreiben/)
+4. [Ordnung, die die KI versteht](/blog/ki-treppe-4-ordnung-die-die-ki-versteht/)
 5. **Einmal erklären, immer wieder nutzen** ← hier bist du jetzt
-6. Für Neugierige: mein komplettes System
+6. [Für Neugierige: mein komplettes System](/blog/ki-treppe-6-mein-komplettes-system/)
+7. [Zum Ausdrucken: alle Übungen auf einem Arbeitsblatt](/blog/ki-treppe-arbeitsblatt/)
 
 Wenn du bis hierher gekommen bist, hast du eine solide Arbeitsweise mit KI, die vielen anderen voraus ist. Im letzten Teil zeige ich, wie das bei mir nach zwei Jahren aussieht, ausdrücklich als Ausblick und nicht als Pflicht.

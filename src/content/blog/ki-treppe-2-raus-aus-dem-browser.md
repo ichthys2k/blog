@@ -73,11 +73,13 @@ Ein **Chatbot** antwortet im Gespräch. Ein **Agent** kann selbst etwas tun: Dat
 
 ![Die KI-Treppe, Stufe 2 „Eigener Ordner“ ist markiert](/blog/ki-treppe-2.png)
 
-1. Besser fragen
+0. [Wie ich mit KI arbeite und warum du nicht alles davon brauchst](/blog/ki-treppe-0-wie-ich-mit-ki-arbeite/)
+1. [Besser fragen](/blog/ki-treppe-1-besser-fragen/)
 2. **Raus aus dem Browser** ← hier bist du jetzt
-3. Spielregeln aufschreiben statt wiederholen
-4. Ordnung, die die KI versteht
-5. Einmal erklären, immer wieder nutzen
-6. Für Neugierige: mein komplettes System
+3. [Spielregeln aufschreiben](/blog/ki-treppe-3-spielregeln-aufschreiben/)
+4. [Ordnung, die die KI versteht](/blog/ki-treppe-4-ordnung-die-die-ki-versteht/)
+5. [Einmal erklären, immer wieder nutzen](/blog/ki-treppe-5-einmal-erklaeren-immer-nutzen/)
+6. [Für Neugierige: mein komplettes System](/blog/ki-treppe-6-mein-komplettes-system/)
+7. [Zum Ausdrucken: alle Übungen auf einem Arbeitsblatt](/blog/ki-treppe-arbeitsblatt/)
 
 Im nächsten Teil schreiben wir der KI einmal unsere Regeln auf, damit wir sie nicht in jedem Gespräch wiederholen müssen.

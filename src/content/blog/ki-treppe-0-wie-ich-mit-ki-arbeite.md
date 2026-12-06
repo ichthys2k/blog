@@ -68,3 +68,14 @@ Am Ende jedes Teils siehst du, auf welcher Stufe du gerade stehst.
 Keine Technikkenntnisse. Ein bisschen Neugier, ab und zu eine Viertelstunde Zeit und die Bereitschaft, etwas auszuprobieren, das am Anfang vielleicht nicht perfekt klappt.
 
 Weiter geht es direkt mit Stufe 1: [**Besser fragen**](/blog/ki-treppe-1-besser-fragen/). Wenn du Fragen hast oder mir erzählen willst, wo du gerade stehst, schreib mir gern.
+
+## Die ganze Reihe
+
+0. **Wie ich mit KI arbeite und warum du nicht alles davon brauchst** ← hier bist du jetzt
+1. [Besser fragen](/blog/ki-treppe-1-besser-fragen/)
+2. [Raus aus dem Browser](/blog/ki-treppe-2-raus-aus-dem-browser/)
+3. [Spielregeln aufschreiben](/blog/ki-treppe-3-spielregeln-aufschreiben/)
+4. [Ordnung, die die KI versteht](/blog/ki-treppe-4-ordnung-die-die-ki-versteht/)
+5. [Einmal erklären, immer wieder nutzen](/blog/ki-treppe-5-einmal-erklaeren-immer-nutzen/)
+6. [Für Neugierige: mein komplettes System](/blog/ki-treppe-6-mein-komplettes-system/)
+7. [Zum Ausdrucken: alle Übungen auf einem Arbeitsblatt](/blog/ki-treppe-arbeitsblatt/)
