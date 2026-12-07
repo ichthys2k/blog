@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 600" role="img" aria-label="Ein Bergweg in Stufen: steile Aufstiege wechseln sich mit flachen Plateaus ab. Auf einem Plateau sitzt eine Person auf einer Bank, oben weht eine Fahne.">
+  <defs>
+    <filter id="skizze3" filterUnits="userSpaceOnUse" x="0" y="0" width="1280" height="600">
+      <feTurbulence type="fractalNoise" baseFrequency="0.022" numOctaves="2" seed="4"/>
+      <feDisplacementMap in="SourceGraphic" scale="5"/>
+    </filter>
+  </defs>
+  <rect width="1280" height="600" fill="#E6F2F1"/>
+  <circle cx="1080" cy="140" r="170" fill="#F7E3BC" opacity=".55"/>
+
+  <g filter="url(#skizze3)" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Hintergrundberge -->
+    <path d="M0 600 L180 360 L330 470 L520 260 L700 420 L900 220 L1080 380 L1280 260 V600Z" fill="#BBDDE6" opacity=".6"/>
+    <!-- Stufenweg -->
+    <path d="M40 560 L250 440 H420 L560 310 H780 L900 190 H1030 L1130 100 V600 H40Z" fill="#C98B45" stroke="#14464C" stroke-width="6"/>
+    <path d="M250 440 H420 M560 310 H780 M900 190 H1030" stroke="#7FB069" stroke-width="12"/>
+
+    <!-- Kleine Wanderspuren auf den Aufstiegen -->
+    <path d="M90 532l14-8M140 504l14-8M190 476l14-8M450 412l12-11M490 374l12-11M530 338l12-11M820 268l12-12M858 230l12-12" stroke="#14464C" stroke-width="5"/>
+
+    <!-- Bank auf dem mittleren Plateau -->
+    <rect x="610" y="266" width="130" height="12" rx="4" fill="#F2A33A" stroke="#14464C" stroke-width="4"/>
+    <path d="M624 278V310M726 278V310M612 244H738" stroke="#14464C" stroke-width="6"/>
+    <path d="M612 244V266M738 244V266" stroke="#14464C" stroke-width="6"/>
+
+    <!-- Person sitzt auf der Bank -->
+    <path d="M640 268 Q636 210 666 206 Q696 210 692 268Z" fill="#1F6F78" stroke="#14464C" stroke-width="5"/>
+    <circle cx="666" cy="182" r="21" fill="#F3C9A0" stroke="#14464C" stroke-width="5"/>
+    <path d="M648 172 Q666 152 686 170" fill="none" stroke="#14464C" stroke-width="6"/>
+    <path d="M682 266 H714 V306" stroke="#14464C" stroke-width="11" fill="none"/>
+    <path d="M686 230 L712 244" stroke="#14464C" stroke-width="9"/>
+    <!-- Tasse -->
+    <path d="M708 232h20v16a8 8 0 0 1-8 8h-4a8 8 0 0 1-8-8z" fill="#FFF6E5" stroke="#14464C" stroke-width="4"/>
+    <path d="M714 222q4-8 0-14M722 222q4-8 0-14" stroke="#1F6F78" stroke-width="3" fill="none"/>
+
+    <!-- Fahne oben -->
+    <path d="M1130 100 V20" stroke="#14464C" stroke-width="6"/>
+    <path d="M1132 22 L1196 40 L1132 60Z" fill="#E4572E" stroke="#14464C" stroke-width="4"/>
+  </g>
+
+  <g font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#14464C" text-anchor="middle">
+    <text x="335" y="424">Plateau</text>
+    <text x="904" y="174" text-anchor="start">Plateau</text>
+    <text x="150" y="440" transform="rotate(-30 150 440)">Aufstieg</text>
+    <text x="470" y="340" transform="rotate(-43 470 340)">Aufstieg</text>
+    <text x="808" y="218" transform="rotate(-45 808 218)">Aufstieg</text>
+    <text x="675" y="110">verarbeiten, ausruhen</text>
+    <text x="1212" y="98" font-size="22">nächstes</text>
+    <text x="1212" y="124" font-size="22">Level</text>
+  </g>
+</svg>

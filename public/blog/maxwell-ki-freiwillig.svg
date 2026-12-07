@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 620" role="img" aria-label="Links stellt eine Person ihren Rucksack selbst ab und steigt eine Stufe höher. Rechts stapelt eine fremde Hand Kisten auf eine gebeugte Person.">
+  <defs>
+    <filter id="skizze2" filterUnits="userSpaceOnUse" x="0" y="0" width="1280" height="620">
+      <feTurbulence type="fractalNoise" baseFrequency="0.025" numOctaves="2" seed="11"/>
+      <feDisplacementMap in="SourceGraphic" scale="5"/>
+    </filter>
+  </defs>
+  <rect width="1280" height="620" fill="#E6F2F1"/>
+  <rect x="640" width="640" height="620" fill="#F4E7E1"/>
+  <path d="M640 30V590" stroke="#14464C" stroke-width="4" stroke-dasharray="6 14" stroke-linecap="round" opacity=".5"/>
+
+  <g filter="url(#skizze2)" stroke-linecap="round" stroke-linejoin="round">
+    <!-- LINKS: Stufen -->
+    <rect x="60" y="500" width="540" height="80" fill="#C98B45" stroke="#14464C" stroke-width="5"/>
+    <rect x="250" y="410" width="350" height="90" fill="#D9A15F" stroke="#14464C" stroke-width="5"/>
+    <rect x="430" y="320" width="170" height="90" fill="#F2A33A" stroke="#14464C" stroke-width="5"/>
+
+    <!-- Rucksack, selbst abgestellt -->
+    <rect x="140" y="420" width="76" height="80" rx="16" fill="#1F6F78" stroke="#14464C" stroke-width="5"/>
+    <path d="M158 420q20-34 40 0" fill="none" stroke="#14464C" stroke-width="6"/>
+    <rect x="156" y="452" width="44" height="26" rx="6" fill="#BBDDE6" stroke="#14464C" stroke-width="4"/>
+    <!-- gestrichelter Bogen: abgelegt -->
+    <path d="M226 410 C 250 350 290 330 320 336" stroke="#14464C" stroke-width="4" fill="none" stroke-dasharray="3 11"/>
+
+    <!-- Person steigt hinauf -->
+    <g transform="translate(350 410)">
+      <path d="M-12 0 L-8 -66 M14 0 L22 -30 L12 -66" stroke="#14464C" stroke-width="12" fill="none"/>
+      <path d="M-30 -66 Q-34 -146 0 -150 Q34 -146 30 -66 Z" fill="#1F6F78" stroke="#14464C" stroke-width="5"/>
+      <path d="M22 -130 L70 -180" stroke="#14464C" stroke-width="11"/>
+      <path d="M-22 -128 L-50 -90" stroke="#14464C" stroke-width="11"/>
+      <circle cx="0" cy="-176" r="25" fill="#F3C9A0" stroke="#14464C" stroke-width="5"/>
+      <path d="M-20 -188 Q0 -212 22 -190" fill="none" stroke="#14464C" stroke-width="7"/>
+    </g>
+
+    <!-- Haken: selbst gewählt -->
+    <circle cx="540" cy="190" r="44" fill="#F2A33A" stroke="#14464C" stroke-width="5"/>
+    <path d="M520 190l14 14 26-30" stroke="#14464C" stroke-width="9" fill="none"/>
+
+    <!-- RECHTS: Boden -->
+    <rect x="680" y="500" width="560" height="80" fill="#C98B45" stroke="#14464C" stroke-width="5"/>
+
+    <!-- gebeugte Person -->
+    <g transform="translate(930 500)">
+      <path d="M-18 0 L-24 -34 L-10 -66 M18 0 L26 -34 L12 -66" stroke="#14464C" stroke-width="12" fill="none"/>
+      <g transform="rotate(38 0 -66)">
+        <path d="M-30 -66 Q-34 -146 0 -150 Q34 -146 30 -66 Z" fill="#1F6F78" stroke="#14464C" stroke-width="5"/>
+        <circle cx="0" cy="-176" r="25" fill="#F3C9A0" stroke="#14464C" stroke-width="5"/>
+        <path d="M-20 -188 Q0 -212 22 -190" fill="none" stroke="#14464C" stroke-width="7"/>
+        <!-- Kisten auf dem Rücken -->
+        <g stroke="#14464C" stroke-width="5">
+          <rect x="-96" y="-160" width="62" height="54" fill="#FBEFD3"/>
+          <rect x="-104" y="-214" width="70" height="54" fill="#FFF6E5"/>
+          <rect x="-92" y="-266" width="60" height="52" fill="#FBEFD3"/>
+        </g>
+        <path d="M-96 -133h62M-104 -187h70M-92 -240h60" stroke="#1F6F78" stroke-width="4"/>
+      </g>
+      <path d="M-30 -60 L-52 -14" stroke="#14464C" stroke-width="11"/>
+    </g>
+    <!-- Schweißtropfen -->
+    <path d="M1010 330q-10 16 0 22q10-6 0-22z" fill="#BBDDE6" stroke="#14464C" stroke-width="3"/>
+
+    <!-- Fremde Hand von oben mit Kiste -->
+    <path d="M1120 0 L1092 150" stroke="#14464C" stroke-width="44"/>
+    <path d="M1120 0 L1092 150" stroke="#D9A15F" stroke-width="32"/>
+    <rect x="1030" y="160" width="84" height="64" fill="#FFF6E5" stroke="#14464C" stroke-width="5" transform="rotate(-6 1072 192)"/>
+    <path d="M1036 192h72" stroke="#1F6F78" stroke-width="4"/>
+    <circle cx="1092" cy="154" r="24" fill="#F3C9A0" stroke="#14464C" stroke-width="5"/>
+    <!-- Pfeil nach unten -->
+    <path d="M1180 140V300" stroke="#E4572E" stroke-width="9"/>
+    <path d="M1154 270l26 34 26-34" stroke="#E4572E" stroke-width="9" fill="none"/>
+  </g>
+
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#14464C" text-anchor="middle">
+    <text x="320" y="80" font-size="34">selbst gewählt</text>
+    <text x="320" y="118" font-size="22" font-weight="400">Ich gebe etwas ab, um weiterzukommen.</text>
+    <text x="860" y="80" font-size="34">von außen verplant</text>
+    <text x="860" y="118" font-size="22" font-weight="400">Andere legen nach, weil es ja schnell geht.</text>
+    <text x="330" y="608" font-size="24">Opfer im Sinne Maxwells</text>
+    <text x="960" y="608" font-size="24">Arbeitsverdichtung</text>
+  </g>
+</svg>

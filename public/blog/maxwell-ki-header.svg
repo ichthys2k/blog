@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="Ein Laptop spart eine Uhr ein. Ein Weg führt zu einem wackligen Papierstapel, der andere zu zwei Menschen im Gespräch an einem Tisch">
+  <defs>
+    <filter id="skizze" filterUnits="userSpaceOnUse" x="0" y="0" width="1280" height="720">
+      <feTurbulence type="fractalNoise" baseFrequency="0.025" numOctaves="2" seed="7"/>
+      <feDisplacementMap in="SourceGraphic" scale="5"/>
+    </filter>
+  </defs>
+  <rect width="1280" height="720" fill="#E6F2F1"/>
+  <circle cx="640" cy="300" r="290" fill="#F7E3BC" opacity=".45"/>
+  <rect x="0" y="600" width="1280" height="120" fill="#C98B45"/>
+  <rect x="0" y="600" width="1280" height="16" fill="#B5782F"/>
+
+  <g filter="url(#skizze)" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Laptop in der Mitte -->
+    <path d="M500 600 L530 482 H750 L780 600Z" fill="#23364A"/>
+    <path d="M516 588 L542 494 H738 L764 588Z" fill="#26506E"/>
+    <rect x="466" y="598" width="348" height="16" rx="8" fill="#14464C"/>
+    <path d="M622 540l12 12 24-26" stroke="#F2A33A" stroke-width="8" fill="none"/>
+
+    <!-- Uhr: gesparte Zeit -->
+    <circle cx="640" cy="372" r="70" fill="#FFF6E5" stroke="#14464C" stroke-width="6"/>
+    <circle cx="640" cy="372" r="55" fill="none" stroke="#1F6F78" stroke-width="4" stroke-dasharray="3 12"/>
+    <path d="M640 372V330M640 372l30 18" stroke="#14464C" stroke-width="8"/>
+    <circle cx="640" cy="372" r="8" fill="#14464C"/>
+    <path d="M640 446v30" stroke="#14464C" stroke-width="4" stroke-dasharray="3 9"/>
+
+    <!-- Weg nach links: mehr vom Gleichen -->
+    <path d="M572 340 C 520 260 460 240 400 250" stroke="#14464C" stroke-width="5" fill="none" stroke-dasharray="4 14"/>
+    <path d="M426 232L396 251L424 272" stroke="#14464C" stroke-width="5" fill="none"/>
+    <!-- Weg nach rechts: höheres Level -->
+    <path d="M708 340 C 760 260 820 240 880 250" stroke="#14464C" stroke-width="5" fill="none" stroke-dasharray="4 14"/>
+    <path d="M854 232L884 251L856 272" stroke="#14464C" stroke-width="5" fill="none"/>
+
+    <!-- Wackliger Papierstapel -->
+    <g stroke="#14464C" stroke-width="4">
+      <rect x="150" y="556" width="230" height="44" rx="4" fill="#BBDDE6"/>
+      <rect x="160" y="514" width="214" height="42" rx="4" fill="#FFF6E5" transform="rotate(-2 267 535)"/>
+      <rect x="150" y="474" width="222" height="40" rx="4" fill="#FBEFD3" transform="rotate(2 261 494)"/>
+      <rect x="166" y="434" width="208" height="40" rx="4" fill="#FFF6E5" transform="rotate(-3 270 454)"/>
+      <rect x="146" y="394" width="220" height="40" rx="4" fill="#FBEFD3" transform="rotate(3 256 414)"/>
+      <rect x="170" y="354" width="204" height="40" rx="4" fill="#FFF6E5" transform="rotate(-5 272 374)"/>
+      <rect x="158" y="314" width="212" height="40" rx="4" fill="#FBEFD3" transform="rotate(6 264 334)"/>
+      <rect x="182" y="276" width="196" height="38" rx="4" fill="#FFF6E5" transform="rotate(-8 280 295)"/>
+    </g>
+    <g stroke="#1F6F78" stroke-width="5" opacity=".7">
+      <path d="M190 578h120M196 536h130M186 494h140M200 454h110M186 414h130"/>
+    </g>
+    <!-- Bewegungsstriche: Stapel wackelt -->
+    <path d="M400 300q14 10 0 22M412 280q20 20 0 44M120 330q-14 10 0 22" stroke="#E4572E" stroke-width="5" fill="none"/>
+
+    <!-- Podest: höheres Level -->
+    <path d="M880 600V560H1210V600" fill="#F2A33A" stroke="#14464C" stroke-width="5"/>
+    <path d="M840 600V580H880" fill="none" stroke="#14464C" stroke-width="5"/>
+
+    <!-- Tisch -->
+    <rect x="1041" y="490" width="14" height="70" fill="#14464C"/>
+    <ellipse cx="1048" cy="490" rx="74" ry="14" fill="#C98B45" stroke="#14464C" stroke-width="5"/>
+    <path d="M1018 470h22v16h-22zM1058 470h22v16h-22z" fill="#FFF6E5" stroke="#14464C" stroke-width="4"/>
+
+    <!-- Person links (Lehrkraft) -->
+    <path d="M928 560 Q924 440 962 434 Q1000 440 996 560Z" fill="#1F6F78" stroke="#14464C" stroke-width="5"/>
+    <circle cx="962" cy="404" r="26" fill="#F3C9A0" stroke="#14464C" stroke-width="5"/>
+    <path d="M942 392 Q962 368 984 390" fill="none" stroke="#14464C" stroke-width="7"/>
+    <path d="M990 470 L1022 478" stroke="#14464C" stroke-width="9"/>
+    <!-- Person rechts (Kind) -->
+    <path d="M1106 560 Q1104 462 1136 458 Q1168 462 1166 560Z" fill="#E4572E" stroke="#14464C" stroke-width="5"/>
+    <circle cx="1136" cy="432" r="23" fill="#F3C9A0" stroke="#14464C" stroke-width="5"/>
+    <path d="M1112 428 Q1120 400 1150 410 Q1162 418 1160 430" fill="#14464C" stroke="#14464C" stroke-width="4"/>
+    <path d="M1110 486 L1080 480" stroke="#14464C" stroke-width="9"/>
+
+    <!-- Sprechblasen -->
+    <path d="M900 290h120a14 14 0 0 1 14 14v34a14 14 0 0 1-14 14h-70l-22 22v-22h-28a14 14 0 0 1-14-14v-34a14 14 0 0 1 14-14z" fill="#FFF6E5" stroke="#14464C" stroke-width="5"/>
+    <path d="M916 314h84M916 332h56" stroke="#1F6F78" stroke-width="5"/>
+    <path d="M1090 318h100a14 14 0 0 1 14 14v30a14 14 0 0 1-14 14h-30v20l-20-20h-50a14 14 0 0 1-14-14v-30a14 14 0 0 1 14-14z" fill="#FFF6E5" stroke="#14464C" stroke-width="5"/>
+    <path d="M1104 340h70M1104 356h44" stroke="#1F6F78" stroke-width="5"/>
+    <!-- Herz -->
+    <path d="M1056 268c-22-16-34-28-34-42 0-10 8-18 18-18 7 0 13 4 16 10 3-6 9-10 16-10 10 0 18 8 18 18 0 14-12 26-34 42z" fill="#E4572E" stroke="#14464C" stroke-width="4"/>
+  </g>
+
+  <g font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#14464C" text-anchor="middle">
+    <text x="640" y="660">gesparte Zeit</text>
+    <text x="264" y="236">mehr vom Gleichen</text>
+    <text x="1048" y="660">höheres Level</text>
+  </g>
+</svg>
