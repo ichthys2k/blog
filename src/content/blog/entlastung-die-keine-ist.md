@@ -2,7 +2,10 @@
 title: "Entlastung, die keine ist: Wenn KI-Zeitgewinn zur neuen Erwartung wird"
 date: "2026-12-10"
 excerpt: "Über die Hälfte der befragten Lehrkräfte sagt, KI erleichtert ihnen die Arbeit. Fast ebenso viele fürchten, dass genau das die Ansprüche steigen lässt. Warum gesparte Zeit selten bei den Menschen bleibt, die sie gespart haben."
+image: "/blog/entlastung-header.svg"
 ---
+
+![Ein Laptop spart eine Uhr ein, doch der Stapel neuer Aufgaben am Schreibtisch wächst und eine Erwartungskurve zeigt nach oben](/blog/entlastung-header.svg)
 
 Ich nutze KI, um Aufgaben zu erstellen, Texte zu glätten und Material zu sortieren. Es spart mir Zeit, und das merke ich jede Woche. Trotzdem lese ich gerade eine Umfrage, die mich nachdenklich macht. Nicht, weil sie KI schlechtredet, sondern weil sie eine Frage aufwirft, die ich in meinen eigenen Texten bisher zu wenig gestellt habe: **Wem gehört die Zeit, die KI spart?**
 
@@ -16,6 +19,8 @@ Das Bild hat zwei Seiten:
 - 55,6 % sagen, KI erleichtere die tägliche Arbeit sehr oder etwas.
 - Gleichzeitig befürchten 41,8 % berufliche Nachteile, wenn sie auf KI verzichten.
 - 39,3 % erwarten, dass die Anforderungen an Umfang oder Qualität ihrer Arbeit durch KI steigen. 30,4 % nennen Arbeitsverdichtung als eine ihrer größten Sorgen.
+
+![Infografik zur Umfrage des Philologenverbands NRW: Nutzung, Druck, Arbeitsverdichtung und fehlende Regeln](/blog/entlastung-zahlen.svg)
 
 Die Landesvorsitzende Sabine Mistler fasst es so zusammen: Viele Lehrkräfte fühlten sich unter Druck gesetzt, mit Chatbots arbeiten zu müssen.
 

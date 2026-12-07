@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="Umfrage Philologenverband NRW: Anteil der Lehrkräfte ohne KI-Nutzung sank von 54 auf 9 Prozent, 41,8 Prozent fürchten Nachteile ohne KI, 39,3 Prozent erwarten höhere Anforderungen, 30,4 Prozent nennen Arbeitsverdichtung">
+  <rect width="1280" height="720" fill="#FFF6E5"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#14464C">
+    <text x="60" y="80" font-size="38" font-weight="700">KI im Lehreralltag: Verbreitung und Druck</text>
+    <text x="60" y="118" font-size="22" opacity=".75">Umfrage Philologenverband NRW, 1.205 Lehrkräfte, nicht repräsentativ</text>
+    <!-- links: Balken 2023 vs 2026 -->
+    <text x="60" y="190" font-size="26" font-weight="700">Nutzen KI gar nicht</text>
+    <rect x="60" y="215" width="560" height="14" rx="7" fill="#E6F2F1"/>
+    <text x="60" y="270" font-size="22">2023</text>
+    <rect x="140" y="248" width="432" height="34" rx="6" fill="#BBDDE6" stroke="#14464C" stroke-width="3"/>
+    <text x="582" y="274" font-size="26" font-weight="700">54 %</text>
+    <text x="60" y="332" font-size="22">2026</text>
+    <rect x="140" y="310" width="72" height="34" rx="6" fill="#F2A33A" stroke="#14464C" stroke-width="3"/>
+    <text x="222" y="336" font-size="26" font-weight="700">9 %</text>
+    <text x="60" y="400" font-size="22" opacity=".85">Täglich oder mehrmals pro Woche: 45 %</text>
+    <text x="60" y="432" font-size="22" opacity=".85">KI erleichtert die Arbeit: 55,6 %</text>
+    <!-- Trennlinie -->
+    <path d="M60 480H1220" stroke="#14464C" stroke-width="3" stroke-dasharray="3 10" stroke-linecap="round" opacity=".5"/>
+    <!-- drei Kacheln unten -->
+    <g>
+      <rect x="60" y="510" width="360" height="170" rx="16" fill="#FBEFD3" stroke="#14464C" stroke-width="4"/>
+      <text x="90" y="590" font-size="64" font-weight="700" fill="#E4572E">41,8 %</text>
+      <text x="90" y="632" font-size="22">fürchten Nachteile,</text>
+      <text x="90" y="660" font-size="22">wenn sie auf KI verzichten</text>
+      <rect x="460" y="510" width="360" height="170" rx="16" fill="#FBEFD3" stroke="#14464C" stroke-width="4"/>
+      <text x="490" y="590" font-size="64" font-weight="700" fill="#E4572E">39,3 %</text>
+      <text x="490" y="632" font-size="22">erwarten höhere</text>
+      <text x="490" y="660" font-size="22">Anforderungen an ihre Arbeit</text>
+      <rect x="860" y="510" width="360" height="170" rx="16" fill="#FBEFD3" stroke="#14464C" stroke-width="4"/>
+      <text x="890" y="590" font-size="64" font-weight="700" fill="#E4572E">30,4 %</text>
+      <text x="890" y="632" font-size="22">nennen Arbeitsverdichtung</text>
+      <text x="890" y="660" font-size="22">als größte Sorge</text>
+    </g>
+    <!-- rechts oben: Kreis Regeln -->
+    <text x="700" y="190" font-size="26" font-weight="700">Gibt es Regeln an der Schule?</text>
+    <rect x="700" y="215" width="520" height="40" rx="8" fill="#FFF6E5" stroke="#14464C" stroke-width="3"/>
+    <rect x="700" y="215" width="149" height="40" rx="8" fill="#1F6F78"/>
+    <rect x="849" y="215" width="298" height="40" fill="#F2A33A"/>
+    <rect x="1147" y="215" width="73" height="40" rx="8" fill="#BBDDE6"/>
+    <rect x="700" y="215" width="520" height="40" rx="8" fill="none" stroke="#14464C" stroke-width="3"/>
+    <text x="700" y="296" font-size="22"><tspan fill="#1F6F78" font-weight="700">■</tspan> ja 28,3 %   <tspan fill="#F2A33A" font-weight="700">■</tspan> nein 57,4 %   <tspan fill="#7FB6C2" font-weight="700">■</tspan> weiß nicht 14,3 %</text>
+  </g>
+</svg>

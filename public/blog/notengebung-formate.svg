@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="Vier Prüfformate nach KI: mündlich, beaufsichtigt, Prozess statt Produkt, offene KI-Nutzung mit Dokumentation">
+  <rect width="1280" height="720" fill="#FFF6E5"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#14464C">
+    <text x="640" y="80" font-size="40" font-weight="700" text-anchor="middle">Vier Wege, Leistung wieder sichtbar zu machen</text>
+    <g stroke="#14464C" stroke-width="4">
+      <rect x="50" y="130" width="280" height="520" rx="18" fill="#E6F2F1"/>
+      <rect x="360" y="130" width="280" height="520" rx="18" fill="#E6F2F1"/>
+      <rect x="670" y="130" width="280" height="520" rx="18" fill="#E6F2F1"/>
+      <rect x="980" y="130" width="250" height="520" rx="18" fill="#E6F2F1"/>
+    </g>
+    <!-- 1 mündlich: Sprechblase -->
+    <g stroke="#14464C" stroke-width="5">
+      <path d="M110 190 H270 Q290 190 290 210 V290 Q290 310 270 310 H190 L150 350 L155 310 H110 Q90 310 90 290 V210 Q90 190 110 190Z" fill="#FFF6E5"/>
+    </g>
+    <g stroke="#1F6F78" stroke-width="6" stroke-linecap="round" opacity=".7"><path d="M120 235h140M120 270h90"/></g>
+    <text x="190" y="440" font-size="30" font-weight="700" text-anchor="middle">Mündlich</text>
+    <text x="190" y="486" font-size="21" text-anchor="middle">Erklären und</text>
+    <text x="190" y="514" font-size="21" text-anchor="middle">auf Nachfragen</text>
+    <text x="190" y="542" font-size="21" text-anchor="middle">antworten</text>
+    <!-- 2 beaufsichtigt: Stoppuhr + Stift -->
+    <g stroke="#14464C" stroke-width="5" stroke-linecap="round">
+      <circle cx="500" cy="270" r="62" fill="#FFF6E5"/>
+      <path d="M500 270V232M500 270l26 15M488 195h24"/>
+      <path d="M420 350 L585 320" stroke-width="10" stroke="#F2A33A"/>
+    </g>
+    <text x="500" y="440" font-size="30" font-weight="700" text-anchor="middle">Beaufsichtigt</text>
+    <text x="500" y="486" font-size="21" text-anchor="middle">Schreiben im</text>
+    <text x="500" y="514" font-size="21" text-anchor="middle">Unterricht, ohne</text>
+    <text x="500" y="542" font-size="21" text-anchor="middle">Hilfsmittel</text>
+    <!-- 3 Prozess: Treppe -->
+    <g stroke="#14464C" stroke-width="5" stroke-linejoin="round">
+      <path d="M730 340 H780 V300 H830 V260 H880 V220 H900 V340Z" fill="#F2A33A"/>
+      <path d="M890 220V180" stroke-width="5"/><path d="M890 180L925 192L890 204Z" fill="#E4572E"/>
+    </g>
+    <path d="M755 262l0 0" stroke="#14464C" stroke-width="3"/>
+    <text x="810" y="440" font-size="30" font-weight="700" text-anchor="middle">Prozess</text>
+    <text x="810" y="486" font-size="21" text-anchor="middle">Entwürfe und</text>
+    <text x="810" y="514" font-size="21" text-anchor="middle">Gespräche zählen,</text>
+    <text x="810" y="542" font-size="21" text-anchor="middle">nicht nur das Ergebnis</text>
+    <!-- 4 offen mit KI: Laptop -->
+    <g stroke="#14464C" stroke-width="5" stroke-linejoin="round">
+      <rect x="1030" y="200" width="150" height="110" rx="10" fill="#26506E"/>
+      <path d="M1000 330 H1210 L1195 312 H1015Z" fill="#14464C"/>
+      <circle cx="1105" cy="255" r="24" fill="#F2A33A"/>
+    </g>
+    <path d="M1095 255l8 9 15-18" stroke="#14464C" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="1105" y="440" font-size="30" font-weight="700" text-anchor="middle">Offen mit KI</text>
+    <text x="1105" y="486" font-size="21" text-anchor="middle">Nutzung ist erlaubt,</text>
+    <text x="1105" y="514" font-size="21" text-anchor="middle">Prüfen und Begründen</text>
+    <text x="1105" y="542" font-size="21" text-anchor="middle">werden bewertet</text>
+    <text x="640" y="695" font-size="20" text-anchor="middle" opacity=".7">Meist eine Mischung statt eines einzelnen Formats</text>
+  </g>
+</svg>

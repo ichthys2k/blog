@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="Ein Laptop spart eine Uhr ein, doch am Schreibtisch wächst gleichzeitig der Stapel neuer Aufgaben">
+  <rect width="1280" height="720" fill="#E6F2F1"/>
+  <circle cx="640" cy="260" r="300" fill="#F7E3BC" opacity=".5"/>
+  <rect x="0" y="580" width="1280" height="140" fill="#C98B45"/>
+  <rect x="0" y="580" width="1280" height="18" fill="#B5782F"/>
+  <!-- Laptop links -->
+  <path d="M140 580 L180 430 H480 L520 580Z" fill="#23364A"/>
+  <path d="M156 568 L192 444 H468 L504 568Z" fill="#26506E"/>
+  <rect x="110" y="580" width="440" height="16" rx="8" fill="#14464C"/>
+  <circle cx="330" cy="505" r="32" fill="#F2A33A" opacity=".9"/>
+  <path d="M316 505l10 10 20-22" stroke="#14464C" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Uhr, die gespart wird -->
+  <g>
+    <circle cx="330" cy="290" r="82" fill="#FFF6E5" stroke="#14464C" stroke-width="6"/>
+    <circle cx="330" cy="290" r="66" fill="none" stroke="#1F6F78" stroke-width="4" stroke-dasharray="3 12" stroke-linecap="round"/>
+    <path d="M330 290V240M330 290l36 20" stroke="#14464C" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="330" cy="290" r="9" fill="#14464C"/>
+    <path d="M330 372v50" stroke="#14464C" stroke-width="4" stroke-dasharray="3 9" stroke-linecap="round"/>
+  </g>
+  <!-- gestrichelter Weg: Zeit wird zur Erwartung -->
+  <path d="M420 230 C 560 120 720 120 840 210" stroke="#14464C" stroke-width="5" fill="none" stroke-dasharray="4 14" stroke-linecap="round"/>
+  <path d="M822 188L846 216L810 224" stroke="#14464C" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Stapel rechts: alter Stapel gestrichelt, neuer höher -->
+  <rect x="780" y="480" width="360" height="100" rx="4" fill="none" stroke="#14464C" stroke-width="4" stroke-dasharray="10 10" opacity=".45"/>
+  <g stroke="#14464C" stroke-width="4">
+    <rect x="800" y="520" width="320" height="60" rx="4" fill="#BBDDE6"/>
+    <rect x="810" y="474" width="300" height="46" rx="4" fill="#FFF6E5"/>
+    <rect x="795" y="428" width="320" height="46" rx="4" fill="#FBEFD3"/>
+    <rect x="812" y="384" width="296" height="44" rx="4" fill="#FFF6E5"/>
+    <rect x="800" y="340" width="316" height="44" rx="4" fill="#FBEFD3"/>
+    <rect x="816" y="298" width="290" height="42" rx="4" fill="#FFF6E5" transform="rotate(-3 960 320)"/>
+    <rect x="806" y="256" width="300" height="42" rx="4" fill="#FBEFD3" transform="rotate(4 956 276)"/>
+  </g>
+  <g stroke="#1F6F78" stroke-width="5" stroke-linecap="round" opacity=".7"><path d="M840 546h130M840 498h150M830 452h160M846 406h120M830 362h150"/></g>
+  <!-- Pfeil nach oben: Erwartung steigt -->
+  <path d="M1180 560V250" stroke="#E4572E" stroke-width="10" stroke-linecap="round"/>
+  <path d="M1150 285l30-40 30 40" stroke="#E4572E" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="1180" y="615" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#14464C" text-anchor="middle">Erwartung</text>
+  <text x="330" y="640" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#14464C" text-anchor="middle">gesparte Zeit</text>
+</svg>

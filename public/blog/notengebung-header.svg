@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="Links eine Hausarbeit mit Fragezeichen, Schüler und Roboter zeigen beide darauf; rechts ein Gespräch mit zwei Sprechblasen">
+  <rect width="1280" height="720" fill="#E6F2F1"/>
+  <circle cx="400" cy="300" r="260" fill="#F7E3BC" opacity=".5"/>
+  <rect x="0" y="590" width="1280" height="130" fill="#C98B45"/>
+  <rect x="0" y="590" width="1280" height="18" fill="#B5782F"/>
+  <!-- Mittellinie -->
+  <path d="M740 80V560" stroke="#14464C" stroke-width="4" stroke-dasharray="3 14" stroke-linecap="round" opacity=".5"/>
+  <!-- linke Seite: Hausarbeit -->
+  <rect x="230" y="150" width="280" height="370" rx="8" fill="#FFF6E5" stroke="#14464C" stroke-width="5" transform="rotate(-3 370 335)"/>
+  <g stroke="#1F6F78" stroke-width="6" stroke-linecap="round" opacity=".7" transform="rotate(-3 370 335)"><path d="M265 215h160M265 255h200M265 295h180M265 335h200M265 375h140"/></g>
+  <circle cx="370" cy="450" r="46" fill="#F2A33A" stroke="#14464C" stroke-width="5"/>
+  <text x="370" y="470" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="700" fill="#14464C" text-anchor="middle">?</text>
+  <!-- Schüler -->
+  <g>
+    <circle cx="120" cy="400" r="40" fill="#F7D6B0" stroke="#14464C" stroke-width="5"/>
+    <path d="M50 590 C50 480 190 480 190 590Z" fill="#26506E" stroke="#14464C" stroke-width="5"/>
+    <path d="M178 520 L240 470" stroke="#14464C" stroke-width="10" stroke-linecap="round"/>
+    <path d="M100 392h8M132 392h8" stroke="#14464C" stroke-width="5" stroke-linecap="round"/>
+    <path d="M104 416 Q120 428 138 416" stroke="#14464C" stroke-width="4" fill="none" stroke-linecap="round"/>
+  </g>
+  <!-- Roboter -->
+  <g>
+    <rect x="530" y="390" width="130" height="110" rx="16" fill="#BBDDE6" stroke="#14464C" stroke-width="5"/>
+    <rect x="510" y="500" width="170" height="90" rx="12" fill="#1F6F78" stroke="#14464C" stroke-width="5"/>
+    <path d="M595 390V360" stroke="#14464C" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="595" cy="352" r="10" fill="#F2A33A" stroke="#14464C" stroke-width="4"/>
+    <circle cx="565" cy="440" r="14" fill="#FFF6E5" stroke="#14464C" stroke-width="4"/>
+    <circle cx="625" cy="440" r="14" fill="#FFF6E5" stroke="#14464C" stroke-width="4"/>
+    <path d="M565 478h60" stroke="#14464C" stroke-width="5" stroke-linecap="round"/>
+    <path d="M530 530 L490 480" stroke="#14464C" stroke-width="10" stroke-linecap="round"/>
+  </g>
+  <!-- rechte Seite: Gespräch -->
+  <g stroke="#14464C" stroke-width="5">
+    <path d="M800 170 H1020 Q1040 170 1040 190 V290 Q1040 310 1020 310 H900 L860 350 L865 310 H800 Q780 310 780 290 V190 Q780 170 800 170Z" fill="#FFF6E5"/>
+    <path d="M1240 330 H1020 Q1000 330 1000 350 V450 Q1000 470 1020 470 H1130 L1170 510 L1165 470 H1240 Q1260 470 1260 450 V350 Q1260 330 1240 330Z" fill="#FBEFD3" transform="translate(-40 0)"/>
+  </g>
+  <g stroke="#1F6F78" stroke-width="6" stroke-linecap="round" opacity=".7"><path d="M815 215h180M815 255h130"/><path d="M990 380h150M990 420h110"/></g>
+  <!-- Stoppuhr -->
+  <circle cx="1100" cy="190" r="58" fill="#FFF6E5" stroke="#14464C" stroke-width="5"/>
+  <path d="M1100 190V155M1100 190l24 14M1088 120h24" stroke="#14464C" stroke-width="6" stroke-linecap="round"/>
+  <!-- Beschriftung -->
+  <text x="370" y="650" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#14464C" text-anchor="middle">Wer hat das geschrieben?</text>
+  <text x="1000" y="650" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#14464C" text-anchor="middle">Wer kann es erklären?</text>
+</svg>

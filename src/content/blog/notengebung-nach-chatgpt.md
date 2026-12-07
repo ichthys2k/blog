@@ -2,7 +2,10 @@
 title: "Notengebung nach ChatGPT: Was sich bei Leistungsbewertung ändern muss"
 date: "2026-12-17"
 excerpt: "Rund 41 % der befragten Lehrkräfte sagen, KI habe die Leistungsbewertung stark verändert. Warum die Hausarbeit als Prüfungsform wackelt und was an ihre Stelle treten könnte."
+image: "/blog/notengebung-header.svg"
 ---
+
+![Links eine Hausarbeit mit Fragezeichen, Schüler und Roboter zeigen darauf, rechts ein Gespräch mit zwei Sprechblasen](/blog/notengebung-header.svg)
 
 Eine Hausarbeit abzugeben, hieß bisher: Ich habe das selbst geschrieben. Dieses Versprechen war nie perfekt (Abschreiben gab es schon immer), aber es hat meistens funktioniert. Heute kann niemand mehr sicher sagen, ob ein Text von der Schülerin oder von einem Chatbot kommt. Und das ändert mehr als nur ein paar Aufgabenstellungen.
 
@@ -30,6 +33,8 @@ Nichts davon ist neu, aber alles gewinnt jetzt an Bedeutung:
 - **Beaufsichtigtes Schreiben.** Klausuren und Schreibzeiten im Unterricht sind wieder wertvoller, weil sie zeigen, was ohne Hilfsmittel geht.
 - **Prozess statt Produkt.** Wenn Entwürfe, Zwischenstände und Gespräche über den Text mit in die Bewertung eingehen, wird das Ergebnis weniger wichtig als der Weg dorthin.
 - **Offene KI-Nutzung mit Dokumentation.** Manche Aufgaben können bewusst mit KI gelöst werden. Bewertet wird dann, wie gut jemand prompt, prüft, korrigiert und begründet. Meine [KI-Treppe](/blog/ki-treppe-0-wie-ich-mit-ki-arbeite/) geht in diese Richtung.
+
+![Vier Prüfformate: mündlich, beaufsichtigt, Prozess statt Produkt, offen mit KI](/blog/notengebung-formate.svg)
 
 ## Nicht alles ist ein Problem
 
